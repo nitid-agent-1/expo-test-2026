@@ -7,6 +7,10 @@
     "source": "9c5c43a1",
     "text": "Leer un poema"
   },
+  "home.familyPlanning": {
+    "source": "3d943ba1",
+    "text": "Mi planificación familiar"
+  },
   "home.about": {
     "source": "147cb283",
     "text": "Acerca de esta app"
@@ -176,6 +180,46 @@
     "text": "Sin respuesta"
   },
   "summary.backHome": {
+    "source": "eec78426",
+    "text": "Volver al inicio"
+  },
+  "familyPlanning.question": {
+    "source": "5c1a8f02",
+    "text": "¿Cuándo crees que te gustaría quedar embarazada?"
+  },
+  "familyPlanning.answers.yearOrMore": {
+    "source": "d389ef43",
+    "text": "En un año o más"
+  },
+  "familyPlanning.answers.yearOrLess": {
+    "source": "e4843230",
+    "text": "En un año o menos"
+  },
+  "familyPlanning.answers.never": {
+    "source": "6300ef80",
+    "text": "Nunca"
+  },
+  "familyPlanning.answers.notSure": {
+    "source": "dca5fa43",
+    "text": "No estoy segura"
+  },
+  "familyPlanning.tapHint": {
+    "source": "5b303026",
+    "text": "Toca una respuesta para volver a escucharla en voz alta."
+  },
+  "familyPlanning.help.body": {
+    "source": "5ca849b1",
+    "text": "Elige la respuesta que mejor se ajuste a ti. Toca una respuesta para volver a escucharla en voz alta. Cuando estés lista, toca el botón «Next»."
+  },
+  "familyPlanning.done.title": {
+    "source": "3afdda2c",
+    "text": "¡Gracias!"
+  },
+  "familyPlanning.done.body": {
+    "source": "7a0d18c1",
+    "text": "Pronto habrá más preguntas."
+  },
+  "familyPlanning.done.backHome": {
     "source": "eec78426",
     "text": "Volver al inicio"
   }

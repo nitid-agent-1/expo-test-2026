@@ -113,6 +113,24 @@ export class NarrationEngine {
     if (this.script) this.start(this.script);
   }
 
+  /**
+   * Stop the current screen's narration and wait at its start, without leaving
+   * the screen. restart() plays it again from the top.
+   */
+  stopScreen() {
+    this.clearTimers();
+    if (this.clipActive) this.player?.pause();
+    this.clipActive = false;
+    this.interrupt = null;
+    if (this.page) {
+      this.page.finished = true;
+      this.page.index = 0;
+      this.page.done = 0;
+    }
+    this.progress.set(0);
+    this.setState({ activeSection: null, running: false });
+  }
+
   /** Stop narrating (the screen lost focus). */
   stop() {
     this.reset();

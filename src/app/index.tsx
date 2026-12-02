@@ -20,6 +20,9 @@ export default function HomeScreen() {
         <NarrationSection id="home.readPoem">
           <PrimaryButton title={copy.home.readPoem} onPress={() => router.push('/poem')} />
         </NarrationSection>
+        <NarrationSection id="home.familyPlanning">
+          <PrimaryButton title={copy.home.familyPlanning} onPress={() => router.push('/family-planning')} />
+        </NarrationSection>
         <NarrationSection id="home.about">
           <PrimaryButton title={copy.home.about} variant="outline" onPress={() => router.push('/about')} />
         </NarrationSection>

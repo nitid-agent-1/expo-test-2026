@@ -35,8 +35,12 @@ type NarrationContextValue = {
   setLanguage: (code: string) => void;
   /** The user's play/pause choice. Applies across screens; every launch starts playing. */
   paused: boolean;
+  /** Turn narration on or off app-wide (the Family Planning "Sound On/Off" button). */
+  setPaused: (paused: boolean) => void;
   /** Pause if narrating; otherwise play (resuming where it stopped, or replaying a finished screen). */
   togglePlayback: () => void;
+  /** Stop the current screen's narration and wait at its start (restart() plays it again). */
+  stopScreen: () => void;
   /** Narrate the current screen from the top (and un-pause). */
   restart: () => void;
   /** True while a screen reader is on; narration is held so the two don't talk over each other. */
@@ -124,6 +128,7 @@ export function NarrationProvider({ children }: { children: ReactNode }) {
     setPaused(false);
   }, [engine]);
 
+  const stopScreen = useCallback(() => engine.stopScreen(), [engine]);
   const start = useCallback((script: NarrationScript) => engine.start(script), [engine]);
   const stop = useCallback(() => engine.stop(), [engine]);
   const say = useCallback((segment: NarrationSegment) => engine.say(segment), [engine]);
@@ -134,14 +139,16 @@ export function NarrationProvider({ children }: { children: ReactNode }) {
       language: settings.language,
       setLanguage,
       paused,
+      setPaused,
       togglePlayback,
+      stopScreen,
       restart,
       screenReaderOn,
       start,
       stop,
       say,
     }),
-    [engine, settings, paused, setLanguage, togglePlayback, restart, screenReaderOn, start, stop, say],
+    [engine, settings, paused, setLanguage, togglePlayback, stopScreen, restart, screenReaderOn, start, stop, say],
   );
 
   return <NarrationContext.Provider value={value}>{children}</NarrationContext.Provider>;

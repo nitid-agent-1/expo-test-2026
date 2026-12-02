@@ -5,11 +5,13 @@
     "poem": "Poem",
     "questions": "Questions",
     "summary": "Summary",
-    "language": "Language"
+    "language": "Language",
+    "familyPlanningHelp": "Help"
   },
   "home": {
     "title": "Hello, world!",
     "readPoem": "Read a poem",
+    "familyPlanning": "My Family Planning",
     "about": "About this app"
   },
   "about": {
@@ -84,5 +86,39 @@
     "pickerHint": "The text on screen stays in English. This chooses the language you hear.",
     "clipCount": "{{recorded}} of {{total}} clips recorded",
     "screenReaderOn": "Narration is paused while VoiceOver or TalkBack is on."
+  },
+  "familyPlanning": {
+    "question": "When do you think you might want to get pregnant?",
+    "answers": {
+      "yearOrMore": "In a year or more",
+      "yearOrLess": "In a year or less",
+      "never": "Never",
+      "notSure": "Not sure"
+    },
+    "tapHint": "Tap answer to hear the answer read aloud again.",
+    "help": {
+      "body": "Choose the answer that fits you best. Tap an answer to hear it read aloud again. When you are ready, tap Next."
+    },
+    "done": {
+      "title": "Thank you!",
+      "body": "More questions are coming soon.",
+      "backHome": "Back to Home"
+    },
+    "ui": {
+      "appTitle": "My Family Planning",
+      "home": "Home",
+      "soundOn": "Sound On",
+      "soundOff": "Sound Off",
+      "soundOnHint": "Narration is on. Double-tap to turn it off.",
+      "soundOffHint": "Narration is off. Double-tap to turn it on.",
+      "back": "Back",
+      "next": "Next",
+      "help": "Help",
+      "close": "Close",
+      "stop": "Stop reading this screen",
+      "play": "Read this screen from the start",
+      "narrationProgress": "Narration progress",
+      "progress": "Progress: {{percent}}%"
+    }
   }
 }

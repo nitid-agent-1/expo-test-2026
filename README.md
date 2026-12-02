@@ -9,7 +9,13 @@ npm install
 npx expo start
 ```
 
-Screens live in `src/app/`: `index.tsx` (Hello world) links to `about.tsx`.
+Screens live in `src/app/`. Home (`index.tsx`) links to the poem quiz
+(`poem.tsx` → `questions.tsx` → `summary.tsx`), to **My Family Planning**
+(`family-planning.tsx` → `family-planning-done.tsx`, with a Help sheet in
+`family-planning-help.tsx`) and to `about.tsx`. The My Family Planning branch
+follows its Figma design: it hides the app header and draws its own (Home,
+Sound On/Off, Back, stop/play with a narration waveform, Help) in Poppins; its
+colours are in `src/constants/familyPlanning.ts`.
 
 ## Checks
 

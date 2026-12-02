@@ -33,19 +33,23 @@ type Props = {
   children: ReactNode;
   style?: StyleProp<ViewStyle>;
   contentContainerStyle?: StyleProp<ViewStyle>;
+  /** Set when the screen has no native header above the scroll view (it draws its own). */
+  noNativeHeader?: boolean;
 };
 
 /**
  * A ScrollView that scrolls a narrated section into view when it starts
  * glowing. Content sits below the translucent iOS header.
  */
-export function NarrationScrollView({ children, style, contentContainerStyle }: Props) {
+export function NarrationScrollView({ children, style, contentContainerStyle, noNativeHeader }: Props) {
   const safeArea = useSafeAreaInsets();
   const scrollRef = useRef<ComponentRef<typeof ScrollView>>(null);
   const contentRef = useRef<ViewNode>(null);
   // How far the content has scrolled past its resting position (0 at the top).
   const scrolledBy = useRef(0);
-  const insets = useRef({ top: safeArea.top + NAV_BAR_ESTIMATE, bottom: safeArea.bottom });
+  const insets = useRef(
+    noNativeHeader ? { top: 0, bottom: 0 } : { top: safeArea.top + NAV_BAR_ESTIMATE, bottom: safeArea.bottom },
+  );
   const height = useRef(0);
 
   // Who is allowed to move the page: the user (dragging, or tapping the status bar) and the narration (reveal).

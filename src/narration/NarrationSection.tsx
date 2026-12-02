@@ -11,10 +11,12 @@ type Props = {
   id: string;
   children: ReactNode;
   style?: StyleProp<ViewStyle>;
+  /** Outline colour while narrated (defaults to the app accent). */
+  glowColor?: string;
 };
 
 /** Wraps a block of the screen and draws a glowing outline around it while it is narrated. */
-export function NarrationSection({ id, children, style }: Props) {
+export function NarrationSection({ id, children, style, glowColor }: Props) {
   const { activeSection, running } = useNarrationState();
   const active = activeSection === id;
   const scroll = useScrollReveal();
@@ -34,7 +36,14 @@ export function NarrationSection({ id, children, style }: Props) {
   return (
     <View ref={ref} style={style}>
       {children}
-      <Animated.View pointerEvents="none" style={[styles.glow, { opacity: glow }]} />
+      <Animated.View
+        pointerEvents="none"
+        style={[
+          styles.glow,
+          { opacity: glow },
+          glowColor ? { borderColor: glowColor, shadowColor: glowColor, backgroundColor: 'transparent' } : null,
+        ]}
+      />
     </View>
   );
 }

@@ -1,4 +1,5 @@
 import type { CopyKey } from '@/copy';
+import { FAMILY_PLANNING_ANSWERS } from '@/constants/familyPlanning';
 import { FEELING_IDS, type FeelingId, LIKE_OPTIONS, type LikeAnswer } from '@/constants/quiz';
 
 const LIKE_ANSWERS = LIKE_OPTIONS.map((o) => o.value);
@@ -13,6 +14,7 @@ export type NarrationScript = NarrationSegment[];
 export const homeScript: NarrationScript = [
   { section: 'home.title', keys: ['home.title'] },
   { section: 'home.readPoem', keys: ['home.readPoem'] },
+  { section: 'home.familyPlanning', keys: ['home.familyPlanning'] },
   { section: 'home.about', keys: ['home.about'] },
 ];
 
@@ -51,3 +53,21 @@ export function summaryScript(liked: LikeAnswer | undefined, feelings: FeelingId
     { section: 'summary.backHome', keys: ['summary.backHome'] },
   ];
 }
+
+// My Family Planning branch.
+export const familyPlanningScript: NarrationScript = [
+  { section: 'familyPlanning.question', keys: ['familyPlanning.question'] },
+  ...FAMILY_PLANNING_ANSWERS.map(
+    (id): NarrationSegment => ({ section: `familyPlanning.answers.${id}`, keys: [`familyPlanning.answers.${id}`] }),
+  ),
+  { section: 'familyPlanning.tapHint', keys: ['familyPlanning.tapHint'] },
+];
+
+export const familyPlanningHelpScript: NarrationScript = [
+  { section: 'familyPlanning.help.body', keys: ['familyPlanning.help.body'] },
+];
+
+export const familyPlanningDoneScript: NarrationScript = [
+  { section: 'familyPlanning.done.message', keys: ['familyPlanning.done.title', 'familyPlanning.done.body'] },
+  { section: 'familyPlanning.done.backHome', keys: ['familyPlanning.done.backHome'] },
+];

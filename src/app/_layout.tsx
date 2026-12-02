@@ -1,3 +1,11 @@
+import {
+  Poppins_400Regular,
+  Poppins_400Regular_Italic,
+  Poppins_500Medium,
+  Poppins_600SemiBold,
+  Poppins_700Bold,
+  useFonts,
+} from '@expo-google-fonts/poppins';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 
@@ -7,6 +15,16 @@ import { HeaderControls } from '@/narration/HeaderControls';
 import { NarrationProvider } from '@/narration/NarrationProvider';
 
 export default function RootLayout() {
+  // Poppins is used by the My Family Planning screens. Render nothing for the moment it takes to load.
+  const [fontsLoaded, fontError] = useFonts({
+    Poppins_400Regular,
+    Poppins_400Regular_Italic,
+    Poppins_500Medium,
+    Poppins_600SemiBold,
+    Poppins_700Bold,
+  });
+  if (!fontsLoaded && !fontError) return null;
+
   return (
     <NarrationProvider>
       <Stack
@@ -22,6 +40,18 @@ export default function RootLayout() {
         <Stack.Screen
           name="summary"
           options={{ title: copy.nav.summary, headerBackVisible: false, gestureEnabled: false }}
+        />
+        <Stack.Screen name="family-planning" options={{ headerShown: false }} />
+        <Stack.Screen name="family-planning-done" options={{ headerShown: false, gestureEnabled: false }} />
+        <Stack.Screen
+          name="family-planning-help"
+          options={{
+            title: copy.nav.familyPlanningHelp,
+            presentation: 'formSheet',
+            sheetAllowedDetents: [0.45, 1],
+            sheetGrabberVisible: true,
+            headerRight: () => null,
+          }}
         />
         <Stack.Screen
           name="language"

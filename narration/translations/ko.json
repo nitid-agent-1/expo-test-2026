@@ -7,6 +7,10 @@
     "source": "9c5c43a1",
     "text": "시 읽기"
   },
+  "home.familyPlanning": {
+    "source": "3d943ba1",
+    "text": "나의 가족계획"
+  },
   "home.about": {
     "source": "147cb283",
     "text": "이 앱에 대하여"
@@ -176,6 +180,46 @@
     "text": "답변 없음"
   },
   "summary.backHome": {
+    "source": "eec78426",
+    "text": "홈으로 돌아가기"
+  },
+  "familyPlanning.question": {
+    "source": "5c1a8f02",
+    "text": "언제쯤 임신하고 싶다고 생각하세요?"
+  },
+  "familyPlanning.answers.yearOrMore": {
+    "source": "d389ef43",
+    "text": "1년 이상 후에"
+  },
+  "familyPlanning.answers.yearOrLess": {
+    "source": "e4843230",
+    "text": "1년 이내에"
+  },
+  "familyPlanning.answers.never": {
+    "source": "6300ef80",
+    "text": "임신을 원하지 않아요"
+  },
+  "familyPlanning.answers.notSure": {
+    "source": "dca5fa43",
+    "text": "잘 모르겠어요"
+  },
+  "familyPlanning.tapHint": {
+    "source": "5b303026",
+    "text": "답을 누르면 다시 소리 내어 읽어 드려요."
+  },
+  "familyPlanning.help.body": {
+    "source": "5ca849b1",
+    "text": "자신에게 가장 잘 맞는 답을 고르세요. 답을 누르면 다시 소리 내어 읽어 드려요. 준비가 되면 ‘Next’ 버튼을 누르세요."
+  },
+  "familyPlanning.done.title": {
+    "source": "3afdda2c",
+    "text": "감사합니다!"
+  },
+  "familyPlanning.done.body": {
+    "source": "7a0d18c1",
+    "text": "곧 더 많은 질문이 추가될 예정이에요."
+  },
+  "familyPlanning.done.backHome": {
     "source": "eec78426",
     "text": "홈으로 돌아가기"
   }

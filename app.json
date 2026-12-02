@@ -34,7 +34,8 @@
           "enableBackgroundPlayback": false,
           "enableBackgroundRecording": false
         }
-      ]
+      ],
+      "expo-font"
     ],
     "scheme": "expotest2026",
     "experiments": {
