@@ -6,13 +6,23 @@
 // ElevenLabs API key in ELEVENLABS_API_KEY (or injected by a proxy).
 //
 // Usage: node scripts/elevenlabs-clips.mjs [--all] [--only <key>] <voice id> <lang> [lang...]
-//   --all   regenerate every clip, not just missing or stale ones
-//           (use it to replace placeholder clips)
+//   By default voices clips that are missing, stale, or robotic placeholders
+//   (listed in narration/placeholders.json), and keeps every other clip.
+//   --all   regenerate every clip, including ones already voiced
 
 import { mkdirSync, renameSync, unlinkSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-import { AUDIO_DIR, clipName, generate, loadCopy, loadTranslations, scan } from './narration.mjs';
+import {
+  AUDIO_DIR,
+  clipName,
+  generate,
+  loadCopy,
+  loadPlaceholders,
+  loadTranslations,
+  savePlaceholders,
+  scan,
+} from './narration.mjs';
 
 const MODEL = 'eleven_multilingual_v2';
 // Mono speech at 64 kbps keeps clips small.
@@ -22,7 +32,9 @@ const args = process.argv.slice(2);
 const all = args.includes('--all');
 const onlyIdx = args.indexOf('--only');
 const only = onlyIdx >= 0 ? args[onlyIdx + 1] : null;
-const [voiceId, ...langs] = args.filter((a, i) => !a.startsWith('--') && i !== onlyIdx + 1);
+// Positional arguments: everything except flags and the value that follows --only.
+const [voiceId, ...langs] = args.filter((a, i) => !a.startsWith('--') && (onlyIdx < 0 || i !== onlyIdx + 1));
+console.log(`voice ${voiceId}, languages: ${langs.join(', ')}`);
 if (!voiceId || !langs.length) {
   console.error('Usage: node scripts/elevenlabs-clips.mjs [--all] [--only <key>] <voice id> <lang> [lang...]');
   process.exit(1);
@@ -50,6 +62,7 @@ async function speak(text) {
 }
 
 const copy = loadCopy();
+const placeholders = loadPlaceholders();
 let chars = 0;
 try {
   for (const lang of langs) {
@@ -58,7 +71,10 @@ try {
     const translations = loadTranslations(lang, copy);
     const { ok, stale, missing } = scan(lang, copy);
     const existing = new Map([...ok.map((c) => [c.key, [c.file]]), ...stale.map((c) => [c.key, c.files])]);
-    const todo = (all ? copy : [...stale, ...missing]).filter((c) => !only || c.key === only);
+    const robotic = new Set(placeholders[lang] ?? []);
+    const todo = (all ? copy : [...stale, ...missing, ...ok.filter((c) => robotic.has(c.key))]).filter(
+      (c) => !only || c.key === only,
+    );
     let made = 0;
     for (const entry of todo) {
       const t = translations.get(entry.key);
@@ -73,6 +89,7 @@ try {
       writeFileSync(tmp, audio);
       for (const old of existing.get(entry.key) ?? []) if (old !== name) unlinkSync(join(dir, old));
       renameSync(tmp, join(dir, name));
+      if (placeholders[lang]) placeholders[lang] = placeholders[lang].filter((k) => k !== entry.key);
       chars += t.text.length;
       made += 1;
       console.log(`${lang}/${entry.key}`);
@@ -80,6 +97,7 @@ try {
     console.log(`${lang}: made ${made} clip(s)`);
   }
 } finally {
+  savePlaceholders(placeholders);
   generate();
   console.log(`about ${chars} characters used`);
 }

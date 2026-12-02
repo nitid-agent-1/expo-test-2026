@@ -1,0 +1,41 @@
+{
+  "en": [
+    "familyPlanning.answers.never",
+    "familyPlanning.answers.notSure",
+    "familyPlanning.answers.yearOrLess",
+    "familyPlanning.answers.yearOrMore",
+    "familyPlanning.done.backHome",
+    "familyPlanning.done.body",
+    "familyPlanning.done.title",
+    "familyPlanning.help.body",
+    "familyPlanning.question",
+    "familyPlanning.tapHint",
+    "home.familyPlanning"
+  ],
+  "es": [
+    "familyPlanning.answers.never",
+    "familyPlanning.answers.notSure",
+    "familyPlanning.answers.yearOrLess",
+    "familyPlanning.answers.yearOrMore",
+    "familyPlanning.done.backHome",
+    "familyPlanning.done.body",
+    "familyPlanning.done.title",
+    "familyPlanning.help.body",
+    "familyPlanning.question",
+    "familyPlanning.tapHint",
+    "home.familyPlanning"
+  ],
+  "ko": [
+    "familyPlanning.answers.never",
+    "familyPlanning.answers.notSure",
+    "familyPlanning.answers.yearOrLess",
+    "familyPlanning.answers.yearOrMore",
+    "familyPlanning.done.backHome",
+    "familyPlanning.done.body",
+    "familyPlanning.done.title",
+    "familyPlanning.help.body",
+    "familyPlanning.question",
+    "familyPlanning.tapHint",
+    "home.familyPlanning"
+  ]
+}

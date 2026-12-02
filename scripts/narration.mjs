@@ -22,6 +22,25 @@ const COPY_FILE = join(root, 'src/copy/en.json');
 const LANGUAGES_FILE = join(root, 'src/narration/languages.json');
 const NOT_NARRATED_FILE = join(root, 'src/narration/not-narrated.json');
 const TRANSLATIONS_DIR = join(root, 'narration/translations');
+const PLACEHOLDERS_FILE = join(root, 'narration/placeholders.json');
+
+/**
+ * Keys whose clip is a robotic text-to-speech placeholder, per language, so the
+ * ElevenLabs script knows to replace them. Written by placeholder-clips.mjs and
+ * elevenlabs-clips.mjs.
+ */
+function loadPlaceholders() {
+  return existsSync(PLACEHOLDERS_FILE) ? readJson(PLACEHOLDERS_FILE) : {};
+}
+function savePlaceholders(table) {
+  const sorted = Object.fromEntries(
+    Object.keys(table)
+      .sort()
+      .filter((lang) => table[lang].length)
+      .map((lang) => [lang, [...new Set(table[lang])].sort()]),
+  );
+  writeFileSync(PLACEHOLDERS_FILE, JSON.stringify(sorted, null, 2) + '\n');
+}
 const AUDIO_DIR = join(root, 'assets/narration');
 const GENERATED_FILE = join(root, 'src/narration/clips.generated.ts');
 const SHEETS_DIR = join(root, 'narration-sheets');
@@ -114,8 +133,10 @@ function status(strict) {
   console.log(`${copy.length} narrated copy keys in src/copy/en.json\n`);
   for (const { code, name } of languages) {
     const r = scan(code, copy);
+    const placeholders = new Set(loadPlaceholders()[code] ?? []);
+    const robotic = r.ok.filter((c) => placeholders.has(c.key)).length;
     console.log(
-      `${name} (${code}): ${r.ok.length} in sync, ${r.stale.length} stale, ${r.missing.length} missing, ${r.unknown.length} unknown`,
+      `${name} (${code}): ${r.ok.length} in sync (${robotic} placeholder), ${r.stale.length} stale, ${r.missing.length} missing, ${r.unknown.length} unknown`,
     );
     if (code !== 'en') {
       const t = [...loadTranslations(code, copy).entries()];
@@ -189,7 +210,18 @@ function sheet(lang) {
   console.log(`Wrote ${out.replace(root + '/', '')}: save each clip into assets/narration/${lang}/ with the name in "file name".`);
 }
 
-export { AUDIO_DIR, clipName, generate, LANGUAGES_FILE, loadCopy, loadTranslations, readJson, scan };
+export {
+  AUDIO_DIR,
+  clipName,
+  generate,
+  LANGUAGES_FILE,
+  loadCopy,
+  loadPlaceholders,
+  loadTranslations,
+  readJson,
+  savePlaceholders,
+  scan,
+};
 
 const isMain = process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href;
 if (isMain) {

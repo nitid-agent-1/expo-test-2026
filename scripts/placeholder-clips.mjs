@@ -13,7 +13,18 @@ import { mkdirSync, rmSync, unlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
-import { AUDIO_DIR, clipName, generate, LANGUAGES_FILE, loadCopy, loadTranslations, readJson, scan } from './narration.mjs';
+import {
+  AUDIO_DIR,
+  clipName,
+  generate,
+  LANGUAGES_FILE,
+  loadCopy,
+  loadPlaceholders,
+  loadTranslations,
+  readJson,
+  savePlaceholders,
+  scan,
+} from './narration.mjs';
 
 const [lang, voiceArg] = process.argv.slice(2);
 if (!lang) {
@@ -35,6 +46,8 @@ mkdirSync(work, { recursive: true });
 const copy = loadCopy();
 const translations = loadTranslations(lang, copy);
 const { stale, missing } = scan(lang, copy);
+const placeholders = loadPlaceholders();
+placeholders[lang] ??= [];
 let made = 0;
 for (const entry of [...stale, ...missing]) {
   const t = translations.get(entry.key);
@@ -49,8 +62,10 @@ for (const entry of [...stale, ...missing]) {
   writeFileSync(textFile, t.text.replace(/\n/g, ',\n'));
   execFileSync('espeak-ng', ['-v', voice, '-s', '160', '-f', textFile, '-w', wav]);
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', wav, '-ac', '1', '-c:a', 'aac', '-b:a', '48k', join(dir, clipName(entry.key, entry.hash))]);
+  placeholders[lang].push(entry.key);
   made += 1;
 }
+savePlaceholders(placeholders);
 console.log(`${lang}: made ${made} clip(s) with voice ${voice}`);
 rmSync(work, { recursive: true, force: true });
 generate();

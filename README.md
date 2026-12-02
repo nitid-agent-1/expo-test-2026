@@ -73,9 +73,11 @@ npm run narration:generate      # regenerate src/narration/clips.generated.ts af
 npm run narration:placeholders -- es  # robotic test clips for missing/stale keys (needs espeak-ng and ffmpeg)
 ```
 
-To voice clips with ElevenLabs (needs an API key with Text to Speech
-access in `ELEVENLABS_API_KEY`; `--all` also replaces placeholder clips):
+To voice clips with ElevenLabs (needs an API key with Text to Speech access
+in `ELEVENLABS_API_KEY`). By default it voices clips that are missing, stale,
+or robotic placeholders (tracked in `narration/placeholders.json`) and keeps
+everything already voiced; `--all` re-voices every clip:
 
 ```bash
-npm run narration:elevenlabs -- --all XrExE9yKIg1WjnnlVkGX en es ko   # Matilda, eleven_multilingual_v2
+npm run narration:elevenlabs -- XrExE9yKIg1WjnnlVkGX en es ko   # Matilda, eleven_multilingual_v2
 ```
