@@ -8,6 +8,10 @@
 //       Fill in transcript lines that are missing (or stale) in
 //       narration/translations/<lang>.json by translating the English. Saved as
 //       drafts ("draft": true, "by": "khaya"). Existing current lines are kept.
+//   Both commands take --keys <prefix,...> to limit them to some lines, e.g.
+//   --keys familyPlanning.,home.familyPlanning (a prefix ending in "." matches
+//   every key under it).
+//
 //   node scripts/khaya.mjs tts [--voice female|male_low|male_high] [--all] <lang> [lang...]
 //       Voice transcript lines whose clip is missing, stale or a placeholder, as
 //       assets/narration/<lang>/<key>.<fingerprint>.mp3. The clips are listed in
@@ -72,18 +76,27 @@ async function call(path, body, accept) {
 }
 
 function parseArgs(argv) {
-  const flags = { all: false, voice: 'female' };
+  const flags = { all: false, voice: 'female', keys: null };
   const langs = [];
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === '--all') flags.all = true;
     else if (argv[i] === '--voice') flags.voice = argv[++i];
+    else if (argv[i] === '--keys') flags.keys = argv[++i].split(',').filter(Boolean);
     else langs.push(argv[i]);
   }
   return { flags, langs };
 }
 
-async function translate(langs) {
+/** Narrated copy, optionally limited to keys matching --keys prefixes. */
+function selectedCopy(keys) {
   const copy = loadCopy();
+  if (!keys) return copy;
+  return copy.filter((c) => keys.some((k) => (k.endsWith('.') ? c.key.startsWith(k) : c.key === k)));
+}
+
+async function translate(langs, { keys }) {
+  const all = loadCopy();
+  const copy = selectedCopy(keys);
   let credits = 0;
   for (const lang of langs) {
     if (!isWritten(lang)) throw new Error(`${lang} is marked "written": false, so it has no transcript to translate.`);
@@ -103,7 +116,7 @@ async function translate(langs) {
       }
       table[c.key] = { source: c.hash, text: parts.join('\n'), draft: true, by: 'khaya' };
       // Save as we go, in copy order, so an interrupted run keeps its progress.
-      const ordered = Object.fromEntries(copy.filter((x) => x.key in table).map((x) => [x.key, table[x.key]]));
+      const ordered = Object.fromEntries(all.filter((x) => x.key in table).map((x) => [x.key, table[x.key]]));
       writeFileSync(file, JSON.stringify(ordered, null, 2) + '\n');
       console.log(`  ${c.key}`);
     }
@@ -111,8 +124,8 @@ async function translate(langs) {
   console.log(`about ${credits} credits used`);
 }
 
-async function tts(langs, { all, voice }) {
-  const copy = loadCopy();
+async function tts(langs, { all, voice, keys }) {
+  const copy = selectedCopy(keys);
   const placeholders = loadPlaceholders();
   let credits = 0;
   try {
@@ -161,7 +174,9 @@ async function tts(langs, { all, voice }) {
 const [command, ...rest] = process.argv.slice(2);
 const { flags, langs } = parseArgs(rest);
 if (!langs.length || !['translate', 'tts'].includes(command)) {
-  console.error('Usage: node scripts/khaya.mjs <translate | tts [--voice female|male_low|male_high] [--all]> <lang> [lang...]');
+  console.error(
+    'Usage: node scripts/khaya.mjs <translate | tts [--voice female|male_low|male_high] [--all]> [--keys prefix,...] <lang> [lang...]',
+  );
   process.exit(1);
 }
-await (command === 'translate' ? translate(langs) : tts(langs, flags));
+await (command === 'translate' ? translate(langs, flags) : tts(langs, flags));

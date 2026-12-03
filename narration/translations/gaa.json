@@ -1,0 +1,98 @@
+{
+  "home.title": {
+    "source": "315f5bdb",
+    "text": "Miŋa bo, je lɛ mli!",
+    "draft": true,
+    "by": "khaya"
+  },
+  "home.readPoem": {
+    "source": "9c5c43a1",
+    "text": "Kanemɔ lala",
+    "draft": true,
+    "by": "khaya"
+  },
+  "home.familyPlanning": {
+    "source": "3d943ba1",
+    "text": "Mi Weku Gbɛjianɔtoo",
+    "draft": true,
+    "by": "khaya"
+  },
+  "home.about": {
+    "source": "147cb283",
+    "text": "App nɛɛ he",
+    "draft": true,
+    "by": "khaya"
+  },
+  "poem.imageAlt": {
+    "source": "31c50b8a",
+    "text": "John Tenniel mfoniri ni kɔɔ Jabberwock, ni ji adebɔɔ ko ni tamɔ drako ni yɔɔ mlai kakadaji lɛ he lɛ, ni miiba yɛ gbekɛ nuu ko ni hiɛ klante yɛ koo ko ni mli ewo duŋ mli lɛ nɔ .",
+    "draft": true,
+    "by": "khaya"
+  },
+  "poem.imageCaption": {
+    "source": "f6690e24",
+    "text": "Nɔkwɛmɔnɔ ni John Tenniel fee (18171)",
+    "draft": true,
+    "by": "khaya"
+  },
+  "poem.title": {
+    "source": "cf4debeb",
+    "text": "Jabberwoky",
+    "draft": true,
+    "by": "khaya"
+  },
+  "poem.byline": {
+    "source": "976cde4a",
+    "text": "Lewis Carroll · Afo mli 14 yɛ 7 mli",
+    "draft": true,
+    "by": "khaya"
+  },
+  "poem.stanza1": {
+    "source": "cb855457",
+    "text": "Twillig, kɛ sithy ŋmeii lɛ\nAfee gyre kɛ gimble yɛ wabe lɛ mli:\nMemsy fɛɛ ji borojeces,\nNi momo lɛ je shishi.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "poem.stanza2": {
+    "source": "da501c30",
+    "text": "Ha Jabberwock, mibi nuu lɛ he ajɔ lɛ!\nŊoo lɛ ji nɔ ni kɔ̃ɔ!\nKwɛmɔ Jubjub okpo lɛ he fɛo, ni otsi ohe kɛjɛ he\nBanderspatch ni yɔɔ fɛo!",
+    "draft": true,
+    "by": "khaya"
+  },
+  "poem.stanza3": {
+    "source": "1fa67fa8",
+    "text": "Eŋɔ eklante lɛ ewo enine mli;\nBe saŋŋ sɛɛ lɛ, nuu lɛ tao lɛ\nNakai nɔŋŋ eji yɛ Tutum tso lɛ he\nNi edamɔ shi be fioo ko yɛ ejwɛŋmɔ mli.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "poem.stanza4": {
+    "source": "d121980f",
+    "text": "Ni, taakɛ esusu yɛ faŋŋ mli akɛ edamɔ shi lɛ, nakai nɔŋŋ hu .\nJabberwock lɛ, kɛ la hiŋmɛii,\nEsa akɛ atsɔ tso ni mli tse lɛ nɔ\nNi egbɛ eshwa tamɔ bɔ ni eba lɛ!",
+    "draft": true,
+    "by": "khaya"
+  },
+  "poem.next": {
+    "source": "1ff57a29",
+    "text": "Nɔ ni nyiɛ sɛɛ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "questions.liked.prompt": {
+    "source": "29ed45e7",
+    "text": "1. Ani osumɔɔ lala lɛ lo?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "questions.liked.yes": {
+    "source": "85a39ab3",
+    "text": "Hɛɛ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "questions.liked.no": {
+    "source": "1ea442a1",
+    "text": "Daabi",
+    "draft": true,
+    "by": "khaya"
+  }
+}
