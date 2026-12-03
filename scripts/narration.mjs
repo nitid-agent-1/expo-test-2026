@@ -71,14 +71,30 @@ function loadCopy() {
     .map(([key, text]) => ({ key, text, hash: fingerprint(text) }));
 }
 
+/** A language's entry in src/narration/languages.json (undefined if it is not listed). */
+function languageInfo(code) {
+  return readJson(LANGUAGES_FILE).find((l) => l.code === code);
+}
+
+/**
+ * Whether a language has a written form. Languages marked "written": false in
+ * languages.json have no transcripts: their clips are recorded from the meaning
+ * of the English text.
+ */
+function isWritten(code) {
+  return code === 'en' || languageInfo(code)?.written !== false;
+}
+
 /**
  * The transcript a narrator reads for each key in a language: the English copy
  * for 'en', otherwise narration/translations/<lang>.json. Each translation
  * records the English fingerprint it was made from ("source"), so a changed
- * English string marks its translation stale as well as its clip.
+ * English string marks its translation stale as well as its clip. A language
+ * with no written form returns the English text with the state 'unwritten'.
  */
 function loadTranslations(lang, copy) {
   if (lang === 'en') return new Map(copy.map((c) => [c.key, { text: c.text, state: 'ok' }]));
+  if (!isWritten(lang)) return new Map(copy.map((c) => [c.key, { text: c.text, state: 'unwritten' }]));
   const file = join(TRANSLATIONS_DIR, `${lang}.json`);
   const table = existsSync(file) ? readJson(file) : {};
   return new Map(
@@ -91,6 +107,26 @@ function loadTranslations(lang, copy) {
 }
 
 const clipName = (key, hash, ext = 'm4a') => `${key}.${hash}.${ext}`;
+
+/** Where each line is heard, for the recording sheet. The first matching key prefix wins. */
+const CONTEXT = [
+  ['home.', 'Home screen'],
+  ['poem.imageAlt', 'Poem screen: describes the illustration'],
+  ['poem.', 'Poem screen'],
+  ['questions.liked.selected.', 'Questions screen: plays after the user taps this answer'],
+  ['questions.feelings.selected.', 'Questions screen: plays after the user ticks this answer'],
+  ['questions.feelings.deselected.', 'Questions screen: plays after the user un-ticks this answer'],
+  ['questions.', 'Questions screen'],
+  ['summary.', 'Summary screen: lines play one after another (a question, then the answer given)'],
+  ['familyPlanning.effectiveness.answers.', 'My Family Planning, question 2: an answer (also replayed when tapped)'],
+  ['familyPlanning.effectiveness.', 'My Family Planning, question 2'],
+  ['familyPlanning.answers.', 'My Family Planning, question 1: an answer (also replayed when tapped)'],
+  ['familyPlanning.tapHint', 'My Family Planning question screens: instruction below the answers'],
+  ['familyPlanning.help.', 'My Family Planning Help sheet'],
+  ['familyPlanning.done.', 'My Family Planning, Thank-you screen'],
+  ['familyPlanning.', 'My Family Planning, question 1'],
+];
+const whereHeard = (key) => CONTEXT.find(([prefix]) => key === prefix || key.startsWith(prefix))?.[1] ?? '';
 const CLIP_RE = new RegExp(`^(.+)\\.([0-9a-f]{8})\\.(${AUDIO_EXTS.join('|')})$`);
 
 /** Classify every copy key and every audio file for one language. */
@@ -138,7 +174,9 @@ function status(strict) {
     console.log(
       `${name} (${code}): ${r.ok.length} in sync (${robotic} placeholder), ${r.stale.length} stale, ${r.missing.length} missing, ${r.unknown.length} unknown`,
     );
-    if (code !== 'en') {
+    if (!isWritten(code)) {
+      console.log('  no written form: clips are recorded from the meaning of the English text');
+    } else if (code !== 'en') {
       const t = [...loadTranslations(code, copy).entries()];
       const missingT = t.filter(([, v]) => v.state === 'missing').map(([k]) => k);
       const staleT = t.filter(([, v]) => v.state === 'stale').map(([k]) => k);
@@ -146,7 +184,9 @@ function status(strict) {
       for (const k of staleT) console.log(`  stale translation  ${k}  (English changed since it was translated)`);
       if (staleT.length || (strict && missingT.length)) failed = true;
     }
-    for (const s of r.stale) console.log(`  stale    ${s.key}  (expected ${clipName(s.key, s.hash)}, found ${s.files.join(', ')})`);
+    for (const s of r.stale) {
+      console.log(`  stale    ${s.key}  (expected ${clipName(s.key, s.hash, 'mp3')} or another audio ending, found ${s.files.join(', ')})`);
+    }
     for (const u of r.unknown) console.log(`  unknown  ${u.file}  (${u.reason})`);
     if (r.stale.length || r.unknown.length || (strict && r.missing.length)) failed = true;
   }
@@ -197,23 +237,37 @@ function sheet(lang) {
     ...missing.map((c) => [c.key, 'to record']),
   ]);
   const csv = (v) => `"${String(v).replace(/"/g, '""')}"`;
+  const written = isWritten(lang);
+  const name = languageInfo(lang)?.name ?? lang;
   const translations = loadTranslations(lang, copy);
-  const rows = [['key', 'status', 'file name', 'English text', 'text to read'].map(csv).join(',')];
+  const header = written
+    ? ['key', 'status', 'file name', 'English text', 'text to read', "where it's heard"]
+    : ['key', 'status', 'file name', `English meaning (say this in ${name})`, "where it's heard"];
+  const rows = [header.map(csv).join(',')];
   for (const c of copy) {
-    const t = translations.get(c.key);
-    const read = t.state === 'ok' ? t.text : t.state === 'stale' ? `[translation out of date] ${t.text}` : '[needs translation]';
-    rows.push([c.key, state.get(c.key), clipName(c.key, c.hash), c.text, read].map(csv).join(','));
+    const file = clipName(c.key, c.hash, 'mp3');
+    if (written) {
+      const t = translations.get(c.key);
+      const read = t.state === 'ok' ? t.text : t.state === 'stale' ? `[translation out of date] ${t.text}` : '[needs translation]';
+      rows.push([c.key, state.get(c.key), file, c.text, read, whereHeard(c.key)].map(csv).join(','));
+    } else {
+      rows.push([c.key, state.get(c.key), file, c.text, whereHeard(c.key)].map(csv).join(','));
+    }
   }
   mkdirSync(SHEETS_DIR, { recursive: true });
   const out = join(SHEETS_DIR, `${lang}.csv`);
   writeFileSync(out, rows.join('\n') + '\n');
-  console.log(`Wrote ${out.replace(root + '/', '')}: save each clip into assets/narration/${lang}/ with the name in "file name".`);
+  console.log(`Wrote ${out.replace(root + '/', '')}.`);
+  console.log(
+    `Save each clip into assets/narration/${lang}/ named as in "file name". MP3 is preferred; .m4a, .aac or .wav work too (same name, different ending).`,
+  );
 }
 
 export {
   AUDIO_DIR,
   clipName,
   generate,
+  isWritten,
   LANGUAGES_FILE,
   loadCopy,
   loadPlaceholders,

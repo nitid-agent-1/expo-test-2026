@@ -17,6 +17,7 @@ import {
   AUDIO_DIR,
   clipName,
   generate,
+  isWritten,
   loadCopy,
   loadPlaceholders,
   loadTranslations,
@@ -37,6 +38,13 @@ const [voiceId, ...langs] = args.filter((a, i) => !a.startsWith('--') && (onlyId
 console.log(`voice ${voiceId}, languages: ${langs.join(', ')}`);
 if (!voiceId || !langs.length) {
   console.error('Usage: node scripts/elevenlabs-clips.mjs [--all] [--only <key>] <voice id> <lang> [lang...]');
+  process.exit(1);
+}
+const unwritten = langs.filter((l) => !isWritten(l));
+if (unwritten.length) {
+  console.error(
+    `No written form for ${unwritten.join(', ')}: text-to-speech needs a transcript, so those clips must be recorded by a speaker.`,
+  );
   process.exit(1);
 }
 const apiKey = process.env.ELEVENLABS_API_KEY ?? 'proxy-injected';

@@ -68,10 +68,27 @@ including the poem (an original translation of Carroll's invented words), are
 drafts that should be reviewed by native speakers, and their clips are robotic
 placeholders like the English ones.
 
-To add a language: add it to `src/narration/languages.json`, write
-`narration/translations/<code>.json`, run the sheet command below, record the
-clips with the listed file names into `assets/narration/<code>/`, then run
-`narration:generate`.
+To add a language:
+
+1. Add it to `src/narration/languages.json`. The `code` is also its audio
+   folder name; use the three-letter ISO 639-3 code for languages without a
+   two-letter one. For a language with **no written form**, add
+   `"written": false`: it then needs no transcript, the recording sheet asks the
+   speaker to say the English meaning in that language, and `narration:status`
+   checks only its audio.
+2. For a written language, add its transcript in
+   `narration/translations/<code>.json`.
+3. Run `npm run narration:sheet -- <code>` and give
+   `narration-sheets/<code>.csv` to the voice actor. It lists each line's key,
+   status (to record / re-record / recorded), the exact file name, the English
+   text (and the text to read, for written languages) and where it is heard.
+4. Save the delivered clips in `assets/narration/<code>/` with those names
+   (MP3 preferred; `.m4a`, `.aac` or `.wav` with the same name also work).
+5. Run `npm run narration:status` to catch misnamed, missing or out-of-date
+   clips, then **`npm run narration:generate`**. The app only plays clips listed
+   in the generated `src/narration/clips.generated.ts`, so skipping this step
+   leaves new clips silent.
+6. Commit the audio and `clips.generated.ts`, then build.
 
 ```bash
 npm run narration:status        # in sync / stale / missing / unknown clips per language

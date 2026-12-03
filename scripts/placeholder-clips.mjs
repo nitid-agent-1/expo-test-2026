@@ -17,6 +17,7 @@ import {
   AUDIO_DIR,
   clipName,
   generate,
+  isWritten,
   LANGUAGES_FILE,
   loadCopy,
   loadPlaceholders,
@@ -34,6 +35,10 @@ if (!lang) {
 const info = readJson(LANGUAGES_FILE).find((l) => l.code === lang);
 if (!info) {
   console.error(`"${lang}" is not in src/narration/languages.json`);
+  process.exit(1);
+}
+if (!isWritten(lang)) {
+  console.error(`${info.name} (${lang}) has no written form, so there is no text to make placeholder clips from.`);
   process.exit(1);
 }
 const voice = voiceArg ?? info.placeholderVoice ?? lang;

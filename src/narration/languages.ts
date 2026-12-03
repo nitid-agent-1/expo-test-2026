@@ -13,6 +13,12 @@ export type NarrationLanguageInfo = {
   name: string;
   /** espeak-ng voice used only by scripts/placeholder-clips.mjs for test clips. */
   placeholderVoice?: string;
+  /**
+   * false for a language with no written form: it has no transcript in
+   * narration/translations/, and its clips are recorded from the meaning of the
+   * English text. Defaults to true.
+   */
+  written?: boolean;
 };
 
 export const NARRATION_LANGUAGES: readonly NarrationLanguageInfo[] = languages;
