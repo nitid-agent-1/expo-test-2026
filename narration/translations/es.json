@@ -1,242 +1,302 @@
 {
   "home.title": {
     "source": "315f5bdb",
-    "text": "¡Hola, mundo!"
+    "text": "¡Hola, mundo!",
+    "draft": true
   },
   "home.readPoem": {
     "source": "9c5c43a1",
-    "text": "Leer un poema"
+    "text": "Leer un poema",
+    "draft": true
   },
   "home.familyPlanning": {
     "source": "3d943ba1",
-    "text": "Mi planificación familiar"
+    "text": "Mi planificación familiar",
+    "draft": true
   },
   "home.about": {
     "source": "147cb283",
-    "text": "Acerca de esta app"
+    "text": "Acerca de esta app",
+    "draft": true
   },
   "poem.imageAlt": {
     "source": "31c50b8a",
-    "text": "Grabado de John Tenniel del Jabberwock: una criatura alada, parecida a un dragón y de largas garras, que se alza sobre un muchacho con una espada en un bosque oscuro."
+    "text": "Grabado de John Tenniel del Jabberwock: una criatura alada, parecida a un dragón y de largas garras, que se alza sobre un muchacho con una espada en un bosque oscuro.",
+    "draft": true
   },
   "poem.imageCaption": {
     "source": "f6690e24",
-    "text": "Ilustración de John Tenniel (1871)"
+    "text": "Ilustración de John Tenniel (1871)",
+    "draft": true
   },
   "poem.title": {
     "source": "cf4debeb",
-    "text": "Jabberwocky"
+    "text": "Jabberwocky",
+    "draft": true
   },
   "poem.byline": {
     "source": "976cde4a",
-    "text": "Lewis Carroll · estrofas 1 a 4 de 7"
+    "text": "Lewis Carroll · estrofas 1 a 4 de 7",
+    "draft": true
   },
   "poem.stanza1": {
     "source": "cb855457",
-    "text": "Era la cenahora, y los flexosos tovos\ngiraban y gimbaban en el prado;\nmiserbles estaban los borogovos,\ny los momos ratos chilbramaban."
+    "text": "Era la cenahora, y los flexosos tovos\ngiraban y gimbaban en el prado;\nmiserbles estaban los borogovos,\ny los momos ratos chilbramaban.",
+    "draft": true
   },
   "poem.stanza2": {
     "source": "da501c30",
-    "text": "«¡Cuidado con el Jabberwock, hijo mío!\n¡Sus fauces que muerden, sus garras que atrapan!\n¡Cuidado con el pájaro Jubjub, y huye\ndel frumioso Bandersnatch!»"
+    "text": "«¡Cuidado con el Jabberwock, hijo mío!\n¡Sus fauces que muerden, sus garras que atrapan!\n¡Cuidado con el pájaro Jubjub, y huye\ndel frumioso Bandersnatch!»",
+    "draft": true
   },
   "poem.stanza3": {
     "source": "1fa67fa8",
-    "text": "Tomó en su mano su espada vorpal;\nlargo tiempo buscó al manxomo enemigo;\nluego descansó junto al árbol Tumtum\ny se quedó un rato pensativo."
+    "text": "Tomó en su mano su espada vorpal;\nlargo tiempo buscó al manxomo enemigo;\nluego descansó junto al árbol Tumtum\ny se quedó un rato pensativo.",
+    "draft": true
   },
   "poem.stanza4": {
     "source": "d121980f",
-    "text": "Y mientras, en ufoso pensar, se detenía,\nel Jabberwock, con ojos de llama,\nllegó silbando por el bosque tulgoso,\n¡y burbujeaba al avanzar!"
+    "text": "Y mientras, en ufoso pensar, se detenía,\nel Jabberwock, con ojos de llama,\nllegó silbando por el bosque tulgoso,\n¡y burbujeaba al avanzar!",
+    "draft": true
   },
   "poem.next": {
     "source": "1ff57a29",
-    "text": "Siguiente"
+    "text": "Siguiente",
+    "draft": true
   },
   "questions.liked.prompt": {
     "source": "29ed45e7",
-    "text": "1. ¿Te gustó el poema?"
+    "text": "1. ¿Te gustó el poema?",
+    "draft": true
   },
   "questions.liked.yes": {
     "source": "85a39ab3",
-    "text": "Sí"
+    "text": "Sí",
+    "draft": true
   },
   "questions.liked.no": {
     "source": "1ea442a1",
-    "text": "No"
+    "text": "No",
+    "draft": true
   },
   "questions.liked.selected.yes": {
     "source": "b09d3af7",
-    "text": "Seleccionaste «Sí»."
+    "text": "Seleccionaste «Sí».",
+    "draft": true
   },
   "questions.liked.selected.no": {
     "source": "83070bd1",
-    "text": "Seleccionaste «No»."
+    "text": "Seleccionaste «No».",
+    "draft": true
   },
   "questions.feelings.prompt": {
     "source": "87a6e6aa",
-    "text": "2. ¿Cómo te sientes hoy?"
+    "text": "2. ¿Cómo te sientes hoy?",
+    "draft": true
   },
   "questions.feelings.hint": {
     "source": "bef67421",
-    "text": "Elige todas las que correspondan."
+    "text": "Elige todas las que correspondan.",
+    "draft": true
   },
   "questions.feelings.happy": {
     "source": "725accb5",
-    "text": "Feliz"
+    "text": "Feliz",
+    "draft": true
   },
   "questions.feelings.calm": {
     "source": "38f6b83e",
-    "text": "Tranquilo"
+    "text": "Tranquilo",
+    "draft": true
   },
   "questions.feelings.tired": {
     "source": "3c4ce44c",
-    "text": "Cansado"
+    "text": "Cansado",
+    "draft": true
   },
   "questions.feelings.curious": {
     "source": "bcbd76ed",
-    "text": "Curioso"
+    "text": "Curioso",
+    "draft": true
   },
   "questions.feelings.anxious": {
     "source": "5a77fd03",
-    "text": "Ansioso"
+    "text": "Ansioso",
+    "draft": true
   },
   "questions.feelings.excited": {
     "source": "e8dbecf2",
-    "text": "Emocionado"
+    "text": "Emocionado",
+    "draft": true
   },
   "questions.feelings.selected.happy": {
     "source": "2fa1e4bd",
-    "text": "Seleccionaste «Feliz»."
+    "text": "Seleccionaste «Feliz».",
+    "draft": true
   },
   "questions.feelings.selected.calm": {
     "source": "4da1e245",
-    "text": "Seleccionaste «Tranquilo»."
+    "text": "Seleccionaste «Tranquilo».",
+    "draft": true
   },
   "questions.feelings.selected.tired": {
     "source": "1f320949",
-    "text": "Seleccionaste «Cansado»."
+    "text": "Seleccionaste «Cansado».",
+    "draft": true
   },
   "questions.feelings.selected.curious": {
     "source": "c69435f8",
-    "text": "Seleccionaste «Curioso»."
+    "text": "Seleccionaste «Curioso».",
+    "draft": true
   },
   "questions.feelings.selected.anxious": {
     "source": "b54d3013",
-    "text": "Seleccionaste «Ansioso»."
+    "text": "Seleccionaste «Ansioso».",
+    "draft": true
   },
   "questions.feelings.selected.excited": {
     "source": "209d3fc5",
-    "text": "Seleccionaste «Emocionado»."
+    "text": "Seleccionaste «Emocionado».",
+    "draft": true
   },
   "questions.feelings.deselected.happy": {
     "source": "85622344",
-    "text": "Quitaste la selección de «Feliz»."
+    "text": "Quitaste la selección de «Feliz».",
+    "draft": true
   },
   "questions.feelings.deselected.calm": {
     "source": "ce09a28a",
-    "text": "Quitaste la selección de «Tranquilo»."
+    "text": "Quitaste la selección de «Tranquilo».",
+    "draft": true
   },
   "questions.feelings.deselected.tired": {
     "source": "a3030ea0",
-    "text": "Quitaste la selección de «Cansado»."
+    "text": "Quitaste la selección de «Cansado».",
+    "draft": true
   },
   "questions.feelings.deselected.curious": {
     "source": "5a45f9e7",
-    "text": "Quitaste la selección de «Curioso»."
+    "text": "Quitaste la selección de «Curioso».",
+    "draft": true
   },
   "questions.feelings.deselected.anxious": {
     "source": "430f5d90",
-    "text": "Quitaste la selección de «Ansioso»."
+    "text": "Quitaste la selección de «Ansioso».",
+    "draft": true
   },
   "questions.feelings.deselected.excited": {
     "source": "661417eb",
-    "text": "Quitaste la selección de «Emocionado»."
+    "text": "Quitaste la selección de «Emocionado».",
+    "draft": true
   },
   "questions.done": {
     "source": "11a6767d",
-    "text": "Listo"
+    "text": "Listo",
+    "draft": true
   },
   "questions.doneHint": {
     "source": "0dc5f746",
-    "text": "Responde ambas preguntas para continuar."
+    "text": "Responde ambas preguntas para continuar.",
+    "draft": true
   },
   "summary.title": {
     "source": "6081f6c2",
-    "text": "¡Gracias por responder!"
+    "text": "¡Gracias por responder!",
+    "draft": true
   },
   "summary.subtitle": {
     "source": "93295ee8",
-    "text": "Esto es lo que nos dijiste."
+    "text": "Esto es lo que nos dijiste.",
+    "draft": true
   },
   "summary.likedQuestion": {
     "source": "d1385bba",
-    "text": "¿Te gustó el poema?"
+    "text": "¿Te gustó el poema?",
+    "draft": true
   },
   "summary.feelingsQuestion": {
     "source": "66d0467f",
-    "text": "¿Cómo te sientes hoy?"
+    "text": "¿Cómo te sientes hoy?",
+    "draft": true
   },
   "summary.noAnswer": {
     "source": "7e49c68d",
-    "text": "Sin respuesta"
+    "text": "Sin respuesta",
+    "draft": true
   },
   "summary.backHome": {
     "source": "eec78426",
-    "text": "Volver al inicio"
+    "text": "Volver al inicio",
+    "draft": true
   },
   "familyPlanning.question": {
     "source": "5c1a8f02",
-    "text": "¿Cuándo crees que te gustaría quedar embarazada?"
+    "text": "¿Cuándo crees que te gustaría quedar embarazada?",
+    "draft": true
   },
   "familyPlanning.answers.yearOrMore": {
     "source": "d389ef43",
-    "text": "En un año o más"
+    "text": "En un año o más",
+    "draft": true
   },
   "familyPlanning.answers.yearOrLess": {
     "source": "e4843230",
-    "text": "En un año o menos"
+    "text": "En un año o menos",
+    "draft": true
   },
   "familyPlanning.answers.never": {
     "source": "6300ef80",
-    "text": "Nunca"
+    "text": "Nunca",
+    "draft": true
   },
   "familyPlanning.answers.notSure": {
     "source": "dca5fa43",
-    "text": "No estoy segura"
+    "text": "No estoy segura",
+    "draft": true
   },
   "familyPlanning.tapHint": {
     "source": "5b303026",
-    "text": "Toca una respuesta para volver a escucharla en voz alta."
+    "text": "Toca una respuesta para volver a escucharla en voz alta.",
+    "draft": true
   },
   "familyPlanning.effectiveness.question": {
     "source": "366e42aa",
-    "text": "¿Qué tan importante es para ti que tu método sea muy eficaz para prevenir el embarazo?"
+    "text": "¿Qué tan importante es para ti que tu método sea muy eficaz para prevenir el embarazo?",
+    "draft": true
   },
   "familyPlanning.effectiveness.answers.veryImportant": {
     "source": "a280694e",
-    "text": "Muy importante"
+    "text": "Muy importante",
+    "draft": true
   },
   "familyPlanning.effectiveness.answers.somewhatImportant": {
     "source": "7aa1b843",
-    "text": "Algo importante"
+    "text": "Algo importante",
+    "draft": true
   },
   "familyPlanning.effectiveness.answers.notImportant": {
     "source": "3e5286f8",
-    "text": "Nada importante"
+    "text": "Nada importante",
+    "draft": true
   },
   "familyPlanning.help.body": {
     "source": "5ca849b1",
-    "text": "Elige la respuesta que mejor se ajuste a ti. Toca una respuesta para volver a escucharla en voz alta. Cuando estés lista, toca el botón «Next»."
+    "text": "Elige la respuesta que mejor se ajuste a ti. Toca una respuesta para volver a escucharla en voz alta. Cuando estés lista, toca el botón «Next».",
+    "draft": true
   },
   "familyPlanning.done.title": {
     "source": "3afdda2c",
-    "text": "¡Gracias!"
+    "text": "¡Gracias!",
+    "draft": true
   },
   "familyPlanning.done.body": {
     "source": "7a0d18c1",
-    "text": "Pronto habrá más preguntas."
+    "text": "Pronto habrá más preguntas.",
+    "draft": true
   },
   "familyPlanning.done.backHome": {
     "source": "eec78426",
-    "text": "Volver al inicio"
+    "text": "Volver al inicio",
+    "draft": true
   }
 }

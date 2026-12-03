@@ -193,4 +193,16 @@ export const CLIPS: Record<string, ClipTable> = {
     "familyPlanning.done.body": { source: require('../../assets/narration/ko/familyPlanning.done.body.7a0d18c1.mp3'), weight: 21 },
     "familyPlanning.done.backHome": { source: require('../../assets/narration/ko/familyPlanning.done.backHome.eec78426.mp3'), weight: 8 },
   },
+  "twi": {
+  },
+  "fat": {
+  },
+  "ewe": {
+  },
+  "dag": {
+  },
+  "gaa": {
+  },
+  "ada": {
+  },
 };

@@ -89,7 +89,8 @@ function isWritten(code) {
  * The transcript a narrator reads for each key in a language: the English copy
  * for 'en', otherwise narration/translations/<lang>.json. Each translation
  * records the English fingerprint it was made from ("source"), so a changed
- * English string marks its translation stale as well as its clip. A language
+ * English string marks its translation stale as well as its clip. An entry
+ * with "draft": true has not been checked by a native speaker yet. A language
  * with no written form returns the English text with the state 'unwritten'.
  */
 function loadTranslations(lang, copy) {
@@ -101,7 +102,7 @@ function loadTranslations(lang, copy) {
     copy.map((c) => {
       const t = table[c.key];
       if (!t) return [c.key, { text: '', state: 'missing' }];
-      return [c.key, { text: t.text, state: t.source === c.hash ? 'ok' : 'stale' }];
+      return [c.key, { text: t.text, state: t.source === c.hash ? 'ok' : 'stale', draft: t.draft === true }];
     }),
   );
 }
@@ -180,7 +181,10 @@ function status(strict) {
       const t = [...loadTranslations(code, copy).entries()];
       const missingT = t.filter(([, v]) => v.state === 'missing').map(([k]) => k);
       const staleT = t.filter(([, v]) => v.state === 'stale').map(([k]) => k);
-      console.log(`  translations: ${t.length - missingT.length - staleT.length} current, ${staleT.length} stale, ${missingT.length} missing`);
+      const drafts = t.filter(([, v]) => v.draft).length;
+      console.log(
+        `  translations: ${t.length - missingT.length - staleT.length} current (${drafts} draft), ${staleT.length} stale, ${missingT.length} missing`,
+      );
       for (const k of staleT) console.log(`  stale translation  ${k}  (English changed since it was translated)`);
       if (staleT.length || (strict && missingT.length)) failed = true;
     }
@@ -241,7 +245,7 @@ function sheet(lang) {
   const name = languageInfo(lang)?.name ?? lang;
   const translations = loadTranslations(lang, copy);
   const header = written
-    ? ['key', 'status', 'file name', 'English text', 'text to read', "where it's heard"]
+    ? ['key', 'status', 'file name', 'English text', 'text to read', 'translation check', "where it's heard"]
     : ['key', 'status', 'file name', `English meaning (say this in ${name})`, "where it's heard"];
   const rows = [header.map(csv).join(',')];
   for (const c of copy) {
@@ -249,7 +253,8 @@ function sheet(lang) {
     if (written) {
       const t = translations.get(c.key);
       const read = t.state === 'ok' ? t.text : t.state === 'stale' ? `[translation out of date] ${t.text}` : '[needs translation]';
-      rows.push([c.key, state.get(c.key), file, c.text, read, whereHeard(c.key)].map(csv).join(','));
+      const check = t.state === 'missing' ? '' : t.draft ? 'draft: check and correct before recording' : 'reviewed';
+      rows.push([c.key, state.get(c.key), file, c.text, read, check, whereHeard(c.key)].map(csv).join(','));
     } else {
       rows.push([c.key, state.get(c.key), file, c.text, whereHeard(c.key)].map(csv).join(','));
     }

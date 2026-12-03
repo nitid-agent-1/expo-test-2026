@@ -1,0 +1,302 @@
+{
+  "home.title": {
+    "source": "315f5bdb",
+    "text": "Ɛte sɛn, wiase!",
+    "draft": true
+  },
+  "home.readPoem": {
+    "source": "9c5c43a1",
+    "text": "Kenkan anwensɛm bi",
+    "draft": true
+  },
+  "home.familyPlanning": {
+    "source": "3d943ba1",
+    "text": "Me Abusua Nhyehyɛe",
+    "draft": true
+  },
+  "home.about": {
+    "source": "147cb283",
+    "text": "Nsɛm a ɛfa app yi ho",
+    "draft": true
+  },
+  "poem.imageAlt": {
+    "source": "31c50b8a",
+    "text": "John Tenniel mfonini a ɛkyerɛ Jabberwock no: abɔde bi a ɔwɔ ntaban, ɔte sɛ ɔtweaseɛ kɛseɛ, na ne nsapɔw yɛ tenten. Ɔgyina abarimaa bi a okura afoa so wɔ kwaeɛ a ɛyɛ sum mu.",
+    "draft": true
+  },
+  "poem.imageCaption": {
+    "source": "f6690e24",
+    "text": "Mfonini a John Tenniel yɛeɛ (1871)",
+    "draft": true
+  },
+  "poem.title": {
+    "source": "cf4debeb",
+    "text": "Jabberwocky",
+    "draft": true
+  },
+  "poem.byline": {
+    "source": "976cde4a",
+    "text": "Lewis Carroll · nkyekyɛmu 1 kɔsi 4, wɔ 7 mu",
+    "draft": true
+  },
+  "poem.stanza1": {
+    "source": "cb855457",
+    "text": "Ɛyɛɛ anwummerɛ, na toves a wɔn ho yɛ torotoro no\nDii kyinkyini, tutuu fam wɔ sare no so:\nBorogoves no nyinaa ho yɛɛ mmrɛ,\nNa mome raths no su firii akyirikyiri.",
+    "draft": true
+  },
+  "poem.stanza2": {
+    "source": "da501c30",
+    "text": "«Hwɛ yie wɔ Jabberwock no ho, me ba!\nNe se a ɛka, ne nsapɔw a ɛkyere!\nHwɛ yie wɔ Jubjub anomaa no ho, na guan\nfiri Bandersnatch a ne bo afuw no ho!»",
+    "draft": true
+  },
+  "poem.stanza3": {
+    "source": "1fa67fa8",
+    "text": "Ɔfaa n’afoa vorpal no kuraa;\nƆhwehwɛɛ ne tamfo no bere tenten—\nAfei ɔhomee wɔ Tumtum dua no ase\nNa ogyinaa hɔ dwennwenee kakra.",
+    "draft": true
+  },
+  "poem.stanza4": {
+    "source": "d121980f",
+    "text": "Na bere a ogyina hɔ dwennwen no,\nJabberwock no, a n’aniwa te sɛ ogya,\nBaa a ɔrebɔ huu wɔ kwaeɛ sum no mu,\nNa ɔbɔɔ mu nteam bɛeɛ!",
+    "draft": true
+  },
+  "poem.next": {
+    "source": "1ff57a29",
+    "text": "Deɛ ɛdi hɔ",
+    "draft": true
+  },
+  "questions.liked.prompt": {
+    "source": "29ed45e7",
+    "text": "1. Anwensɛm no ani gyee wo?",
+    "draft": true
+  },
+  "questions.liked.yes": {
+    "source": "85a39ab3",
+    "text": "Aane",
+    "draft": true
+  },
+  "questions.liked.no": {
+    "source": "1ea442a1",
+    "text": "Daabi",
+    "draft": true
+  },
+  "questions.liked.selected.yes": {
+    "source": "b09d3af7",
+    "text": "Woapaw “Aane”.",
+    "draft": true
+  },
+  "questions.liked.selected.no": {
+    "source": "83070bd1",
+    "text": "Woapaw “Daabi”.",
+    "draft": true
+  },
+  "questions.feelings.prompt": {
+    "source": "87a6e6aa",
+    "text": "2. Wote nka sɛn nnɛ?",
+    "draft": true
+  },
+  "questions.feelings.hint": {
+    "source": "bef67421",
+    "text": "Paw deɛ ɛfa wo ho nyinaa.",
+    "draft": true
+  },
+  "questions.feelings.happy": {
+    "source": "725accb5",
+    "text": "M'ani agye",
+    "draft": true
+  },
+  "questions.feelings.calm": {
+    "source": "38f6b83e",
+    "text": "Me ho atɔ me",
+    "draft": true
+  },
+  "questions.feelings.tired": {
+    "source": "3c4ce44c",
+    "text": "Mabrɛ",
+    "draft": true
+  },
+  "questions.feelings.curious": {
+    "source": "bcbd76ed",
+    "text": "Mepɛ sɛ mehunu",
+    "draft": true
+  },
+  "questions.feelings.anxious": {
+    "source": "5a77fd03",
+    "text": "Mewɔ dadwene mu",
+    "draft": true
+  },
+  "questions.feelings.excited": {
+    "source": "e8dbecf2",
+    "text": "Me ho pere me",
+    "draft": true
+  },
+  "questions.feelings.selected.happy": {
+    "source": "2fa1e4bd",
+    "text": "Woapaw “M'ani agye”.",
+    "draft": true
+  },
+  "questions.feelings.selected.calm": {
+    "source": "4da1e245",
+    "text": "Woapaw “Me ho atɔ me”.",
+    "draft": true
+  },
+  "questions.feelings.selected.tired": {
+    "source": "1f320949",
+    "text": "Woapaw “Mabrɛ”.",
+    "draft": true
+  },
+  "questions.feelings.selected.curious": {
+    "source": "c69435f8",
+    "text": "Woapaw “Mepɛ sɛ mehunu”.",
+    "draft": true
+  },
+  "questions.feelings.selected.anxious": {
+    "source": "b54d3013",
+    "text": "Woapaw “Mewɔ dadwene mu”.",
+    "draft": true
+  },
+  "questions.feelings.selected.excited": {
+    "source": "209d3fc5",
+    "text": "Woapaw “Me ho pere me”.",
+    "draft": true
+  },
+  "questions.feelings.deselected.happy": {
+    "source": "85622344",
+    "text": "Woayi “M'ani agye” afiri mu.",
+    "draft": true
+  },
+  "questions.feelings.deselected.calm": {
+    "source": "ce09a28a",
+    "text": "Woayi “Me ho atɔ me” afiri mu.",
+    "draft": true
+  },
+  "questions.feelings.deselected.tired": {
+    "source": "a3030ea0",
+    "text": "Woayi “Mabrɛ” afiri mu.",
+    "draft": true
+  },
+  "questions.feelings.deselected.curious": {
+    "source": "5a45f9e7",
+    "text": "Woayi “Mepɛ sɛ mehunu” afiri mu.",
+    "draft": true
+  },
+  "questions.feelings.deselected.anxious": {
+    "source": "430f5d90",
+    "text": "Woayi “Mewɔ dadwene mu” afiri mu.",
+    "draft": true
+  },
+  "questions.feelings.deselected.excited": {
+    "source": "661417eb",
+    "text": "Woayi “Me ho pere me” afiri mu.",
+    "draft": true
+  },
+  "questions.done": {
+    "source": "11a6767d",
+    "text": "Awie",
+    "draft": true
+  },
+  "questions.doneHint": {
+    "source": "0dc5f746",
+    "text": "Bua nsɛmmisa abien no nyinaa ansa na woakɔ so.",
+    "draft": true
+  },
+  "summary.title": {
+    "source": "6081f6c2",
+    "text": "Yɛda wo ase sɛ woabua!",
+    "draft": true
+  },
+  "summary.subtitle": {
+    "source": "93295ee8",
+    "text": "Deɛ woka kyerɛɛ yɛn ni.",
+    "draft": true
+  },
+  "summary.likedQuestion": {
+    "source": "d1385bba",
+    "text": "Anwensɛm no ani gyee wo?",
+    "draft": true
+  },
+  "summary.feelingsQuestion": {
+    "source": "66d0467f",
+    "text": "Wote nka sɛn nnɛ?",
+    "draft": true
+  },
+  "summary.noAnswer": {
+    "source": "7e49c68d",
+    "text": "Mmuaeɛ biara nni hɔ",
+    "draft": true
+  },
+  "summary.backHome": {
+    "source": "eec78426",
+    "text": "San kɔ Fie",
+    "draft": true
+  },
+  "familyPlanning.question": {
+    "source": "5c1a8f02",
+    "text": "Bere bɛn na wususu sɛ wobɛpɛ sɛ wonyinsɛn?",
+    "draft": true
+  },
+  "familyPlanning.answers.yearOrMore": {
+    "source": "d389ef43",
+    "text": "Afe baako anaa deɛ ɛboro saa akyi",
+    "draft": true
+  },
+  "familyPlanning.answers.yearOrLess": {
+    "source": "e4843230",
+    "text": "Ansa na afe baako atwam",
+    "draft": true
+  },
+  "familyPlanning.answers.never": {
+    "source": "6300ef80",
+    "text": "Mempɛ da",
+    "draft": true
+  },
+  "familyPlanning.answers.notSure": {
+    "source": "dca5fa43",
+    "text": "Mennim pɔtee",
+    "draft": true
+  },
+  "familyPlanning.tapHint": {
+    "source": "5b303026",
+    "text": "Mia mmuaeɛ bi so na tie sɛ wɔkenkan bio.",
+    "draft": true
+  },
+  "familyPlanning.effectiveness.question": {
+    "source": "366e42aa",
+    "text": "Ɛho hia wo sɛn sɛ ɔkwan a wode siw nyinsɛn ano no yɛ adwuma yie paa?",
+    "draft": true
+  },
+  "familyPlanning.effectiveness.answers.veryImportant": {
+    "source": "a280694e",
+    "text": "Ɛho hia paa",
+    "draft": true
+  },
+  "familyPlanning.effectiveness.answers.somewhatImportant": {
+    "source": "7aa1b843",
+    "text": "Ɛho hia kakra",
+    "draft": true
+  },
+  "familyPlanning.effectiveness.answers.notImportant": {
+    "source": "3e5286f8",
+    "text": "Ɛho nhia",
+    "draft": true
+  },
+  "familyPlanning.help.body": {
+    "source": "5ca849b1",
+    "text": "Paw mmuaeɛ a ɛfa wo ho yie. Mia mmuaeɛ bi so na tie sɛ wɔkenkan bio. Sɛ woasiesie wo ho a, mia «Next» so.",
+    "draft": true
+  },
+  "familyPlanning.done.title": {
+    "source": "3afdda2c",
+    "text": "Meda wo ase!",
+    "draft": true
+  },
+  "familyPlanning.done.body": {
+    "source": "7a0d18c1",
+    "text": "Nsɛmmisa foforɔ reba nnansa yi ara.",
+    "draft": true
+  },
+  "familyPlanning.done.backHome": {
+    "source": "eec78426",
+    "text": "San kɔ Fie",
+    "draft": true
+  }
+}

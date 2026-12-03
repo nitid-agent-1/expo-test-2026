@@ -77,7 +77,11 @@ To add a language:
    speaker to say the English meaning in that language, and `narration:status`
    checks only its audio.
 2. For a written language, add its transcript in
-   `narration/translations/<code>.json`.
+   `narration/translations/<code>.json`. Entries marked `"draft": true` have
+   not been checked by a native speaker; `narration:status` counts them and the
+   recording sheet asks the voice actor to check and correct them before
+   recording. The Spanish, Korean, Twi, Fante and Ewe transcripts are all
+   drafts written by Claude; Dagbani, Ga and Dangme have none yet.
 3. Run `npm run narration:sheet -- <code>` and give
    `narration-sheets/<code>.csv` to the voice actor. It lists each line's key,
    status (to record / re-record / recorded), the exact file name, the English

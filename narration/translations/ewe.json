@@ -1,0 +1,302 @@
+{
+  "home.title": {
+    "source": "315f5bdb",
+    "text": "Woezɔ, xexeme!",
+    "draft": true
+  },
+  "home.readPoem": {
+    "source": "9c5c43a1",
+    "text": "Xlẽ hakpanya aɖe",
+    "draft": true
+  },
+  "home.familyPlanning": {
+    "source": "3d943ba1",
+    "text": "Nye Ƒome Ɖoɖowɔwɔ",
+    "draft": true
+  },
+  "home.about": {
+    "source": "147cb283",
+    "text": "Nu siwo ku ɖe app sia ŋu",
+    "draft": true
+  },
+  "poem.imageAlt": {
+    "source": "31c50b8a",
+    "text": "John Tenniel ƒe nutata si ɖe Jabberwock fia: nuwɔwɔ aɖe si si aʋala le, si le abe dragon ene, eye eƒe fewo didi. Eli tsitre ɖe ŋutsuvi aɖe si lé yi la ŋu le ave viviti aɖe me.",
+    "draft": true
+  },
+  "poem.imageCaption": {
+    "source": "f6690e24",
+    "text": "John Tenniel ƒe nutata (1871)",
+    "draft": true
+  },
+  "poem.title": {
+    "source": "cf4debeb",
+    "text": "Jabberwocky",
+    "draft": true
+  },
+  "poem.byline": {
+    "source": "976cde4a",
+    "text": "Lewis Carroll · akpa 1 va ɖo 4, le 7 me",
+    "draft": true
+  },
+  "poem.stanza1": {
+    "source": "cb855457",
+    "text": "Fiẽ ɖo, eye toves siwo ŋu le ɖiɖim la\nNɔ trɔtrɔm, nɔ anyigba kum le gbe la me:\nBorogoves la katã ŋu nɔ fafam,\nEye mome raths la nɔ ɣli dom le adzame.",
+    "draft": true
+  },
+  "poem.stanza2": {
+    "source": "da501c30",
+    "text": "«Kpɔ nyuie le Jabberwock la ŋu, vinye!\nEƒe aɖu siwo ɖua nu, eƒe fe siwo léa nu!\nKpɔ nyuie le Jubjub xevi la ŋu, eye nàsi\nle Bandersnatch dziku la gbɔ!»",
+    "draft": true
+  },
+  "poem.stanza3": {
+    "source": "1fa67fa8",
+    "text": "Elé eƒe vorpal yi la ɖe asi;\nEdi eƒe futɔ la ɣeyiɣi didi aɖe—\nEmegbe egbɔ ɖe Tumtum ati la te\nEye wòli tsitre hena susu ʋɛ aɖe.",
+    "draft": true
+  },
+  "poem.stanza4": {
+    "source": "d121980f",
+    "text": "Eye esi wòli tsitre le susum la,\nJabberwock la, si ƒe ŋkuwo le abe dzo ene,\nVa kple ɣli le ave viviti la me,\nEye wònɔ ɣli dom esi wòvanɔ!",
+    "draft": true
+  },
+  "poem.next": {
+    "source": "1ff57a29",
+    "text": "Yi ŋgɔ",
+    "draft": true
+  },
+  "questions.liked.prompt": {
+    "source": "29ed45e7",
+    "text": "1. Èlɔ̃ hakpanya la?",
+    "draft": true
+  },
+  "questions.liked.yes": {
+    "source": "85a39ab3",
+    "text": "Ɛ̃",
+    "draft": true
+  },
+  "questions.liked.no": {
+    "source": "1ea442a1",
+    "text": "Ao",
+    "draft": true
+  },
+  "questions.liked.selected.yes": {
+    "source": "b09d3af7",
+    "text": "Ètia “Ɛ̃”.",
+    "draft": true
+  },
+  "questions.liked.selected.no": {
+    "source": "83070bd1",
+    "text": "Ètia “Ao”.",
+    "draft": true
+  },
+  "questions.feelings.prompt": {
+    "source": "87a6e6aa",
+    "text": "2. Aleke nèle egbea?",
+    "draft": true
+  },
+  "questions.feelings.hint": {
+    "source": "bef67421",
+    "text": "Tia esiwo katã sɔ na wò.",
+    "draft": true
+  },
+  "questions.feelings.happy": {
+    "source": "725accb5",
+    "text": "Dzidzɔ le menye",
+    "draft": true
+  },
+  "questions.feelings.calm": {
+    "source": "38f6b83e",
+    "text": "Mele dzi faa",
+    "draft": true
+  },
+  "questions.feelings.tired": {
+    "source": "3c4ce44c",
+    "text": "Ɖeɖi te ŋunye",
+    "draft": true
+  },
+  "questions.feelings.curious": {
+    "source": "bcbd76ed",
+    "text": "Medi be manya nu",
+    "draft": true
+  },
+  "questions.feelings.anxious": {
+    "source": "5a77fd03",
+    "text": "Tame le ʋuʋum nam",
+    "draft": true
+  },
+  "questions.feelings.excited": {
+    "source": "e8dbecf2",
+    "text": "Dzi le dzonyem",
+    "draft": true
+  },
+  "questions.feelings.selected.happy": {
+    "source": "2fa1e4bd",
+    "text": "Ètia “Dzidzɔ le menye”.",
+    "draft": true
+  },
+  "questions.feelings.selected.calm": {
+    "source": "4da1e245",
+    "text": "Ètia “Mele dzi faa”.",
+    "draft": true
+  },
+  "questions.feelings.selected.tired": {
+    "source": "1f320949",
+    "text": "Ètia “Ɖeɖi te ŋunye”.",
+    "draft": true
+  },
+  "questions.feelings.selected.curious": {
+    "source": "c69435f8",
+    "text": "Ètia “Medi be manya nu”.",
+    "draft": true
+  },
+  "questions.feelings.selected.anxious": {
+    "source": "b54d3013",
+    "text": "Ètia “Tame le ʋuʋum nam”.",
+    "draft": true
+  },
+  "questions.feelings.selected.excited": {
+    "source": "209d3fc5",
+    "text": "Ètia “Dzi le dzonyem”.",
+    "draft": true
+  },
+  "questions.feelings.deselected.happy": {
+    "source": "85622344",
+    "text": "Èɖe “Dzidzɔ le menye” ɖa.",
+    "draft": true
+  },
+  "questions.feelings.deselected.calm": {
+    "source": "ce09a28a",
+    "text": "Èɖe “Mele dzi faa” ɖa.",
+    "draft": true
+  },
+  "questions.feelings.deselected.tired": {
+    "source": "a3030ea0",
+    "text": "Èɖe “Ɖeɖi te ŋunye” ɖa.",
+    "draft": true
+  },
+  "questions.feelings.deselected.curious": {
+    "source": "5a45f9e7",
+    "text": "Èɖe “Medi be manya nu” ɖa.",
+    "draft": true
+  },
+  "questions.feelings.deselected.anxious": {
+    "source": "430f5d90",
+    "text": "Èɖe “Tame le ʋuʋum nam” ɖa.",
+    "draft": true
+  },
+  "questions.feelings.deselected.excited": {
+    "source": "661417eb",
+    "text": "Èɖe “Dzi le dzonyem” ɖa.",
+    "draft": true
+  },
+  "questions.done": {
+    "source": "11a6767d",
+    "text": "Wòvɔ",
+    "draft": true
+  },
+  "questions.doneHint": {
+    "source": "0dc5f746",
+    "text": "Ɖo nyabiase eveawo siaa ŋu hafi nàyi ŋgɔ.",
+    "draft": true
+  },
+  "summary.title": {
+    "source": "6081f6c2",
+    "text": "Akpe na wò ŋuɖoɖowo!",
+    "draft": true
+  },
+  "summary.subtitle": {
+    "source": "93295ee8",
+    "text": "Esiwo nègblɔ na mí lae nye esi.",
+    "draft": true
+  },
+  "summary.likedQuestion": {
+    "source": "d1385bba",
+    "text": "Èlɔ̃ hakpanya la?",
+    "draft": true
+  },
+  "summary.feelingsQuestion": {
+    "source": "66d0467f",
+    "text": "Aleke nèle egbea?",
+    "draft": true
+  },
+  "summary.noAnswer": {
+    "source": "7e49c68d",
+    "text": "Ŋuɖoɖo aɖeke meli o",
+    "draft": true
+  },
+  "summary.backHome": {
+    "source": "eec78426",
+    "text": "Trɔ yi Gɔmedzeƒe",
+    "draft": true
+  },
+  "familyPlanning.question": {
+    "source": "5c1a8f02",
+    "text": "Ɣekaɣi nèbu be àdi be yeafɔ fu?",
+    "draft": true
+  },
+  "familyPlanning.answers.yearOrMore": {
+    "source": "d389ef43",
+    "text": "Le ƒe ɖeka alo wu megbe",
+    "draft": true
+  },
+  "familyPlanning.answers.yearOrLess": {
+    "source": "e4843230",
+    "text": "Hafi ƒe ɖeka nava yi",
+    "draft": true
+  },
+  "familyPlanning.answers.never": {
+    "source": "6300ef80",
+    "text": "Gbeɖe",
+    "draft": true
+  },
+  "familyPlanning.answers.notSure": {
+    "source": "dca5fa43",
+    "text": "Nyemeka ɖe edzi o",
+    "draft": true
+  },
+  "familyPlanning.tapHint": {
+    "source": "5b303026",
+    "text": "Zi ŋuɖoɖo aɖe dzi be nàse wòaxlẽe ɖe dzi ake.",
+    "draft": true
+  },
+  "familyPlanning.effectiveness.question": {
+    "source": "366e42aa",
+    "text": "Ale kae wòle vevie na wò be mɔnu si nèzãna atsɔ axe mɔ ɖe fufɔfɔ nu la nawɔ dɔ nyuie ŋutɔ?",
+    "draft": true
+  },
+  "familyPlanning.effectiveness.answers.veryImportant": {
+    "source": "a280694e",
+    "text": "Ele vevie ŋutɔ",
+    "draft": true
+  },
+  "familyPlanning.effectiveness.answers.somewhatImportant": {
+    "source": "7aa1b843",
+    "text": "Ele vevie vie",
+    "draft": true
+  },
+  "familyPlanning.effectiveness.answers.notImportant": {
+    "source": "3e5286f8",
+    "text": "Mele vevie o",
+    "draft": true
+  },
+  "familyPlanning.help.body": {
+    "source": "5ca849b1",
+    "text": "Tia ŋuɖoɖo si sɔ na wò wu. Zi ŋuɖoɖo aɖe dzi be nàse wòaxlẽe ake. Ne èklɔ, zi «Next» dzi.",
+    "draft": true
+  },
+  "familyPlanning.done.title": {
+    "source": "3afdda2c",
+    "text": "Akpe!",
+    "draft": true
+  },
+  "familyPlanning.done.body": {
+    "source": "7a0d18c1",
+    "text": "Nyabiase bubuwo gbɔna kpuie.",
+    "draft": true
+  },
+  "familyPlanning.done.backHome": {
+    "source": "eec78426",
+    "text": "Trɔ yi Gɔmedzeƒe",
+    "draft": true
+  }
+}
