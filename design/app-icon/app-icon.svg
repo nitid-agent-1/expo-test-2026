@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B7A3B"/><stop offset="1" stop-color="#00672D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <!-- speech bubble -->
+  <rect x="207" y="262" width="610" height="430" rx="130" fill="#FFFFFF"/>
+  <path d="M318 662 L286 806 L452 686 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="24" stroke-linejoin="round"/>
+  <!-- waveform -->
+  <g fill="#00672D">
+    <rect x="290" y="422" width="42" height="132" rx="21"/>
+    <rect x="360" y="372" width="42" height="232" rx="21"/>
+    <rect x="430" y="327" width="42" height="322" rx="21" fill="#0294E1"/>
+    <rect x="500" y="397" width="42" height="182" rx="21"/>
+    <rect x="570" y="352" width="42" height="272" rx="21"/>
+    <rect x="640" y="407" width="42" height="162" rx="21"/>
+    <rect x="710" y="442" width="42" height="92" rx="21"/>
+  </g>
+</svg>
