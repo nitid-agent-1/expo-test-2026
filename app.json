@@ -13,6 +13,9 @@
         "light": "./assets/icon.png",
         "dark": "./assets/ios-icon-dark.png",
         "tinted": "./assets/ios-icon-tinted.png"
+      },
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
       }
     },
     "android": {
@@ -23,7 +26,8 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.nitid.expotest2026"
+      "package": "com.nitid.expotest2026",
+      "permissions": ["android.permission.MODIFY_AUDIO_SETTINGS"]
     },
     "web": {
       "favicon": "./assets/favicon.png"
