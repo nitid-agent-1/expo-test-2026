@@ -207,6 +207,22 @@
     "source": "5b303026",
     "text": "답을 누르면 다시 소리 내어 읽어 드려요."
   },
+  "familyPlanning.effectiveness.question": {
+    "source": "366e42aa",
+    "text": "선택한 피임 방법이 임신을 막는 데 매우 효과적인 것이 얼마나 중요한가요?"
+  },
+  "familyPlanning.effectiveness.answers.veryImportant": {
+    "source": "a280694e",
+    "text": "매우 중요해요"
+  },
+  "familyPlanning.effectiveness.answers.somewhatImportant": {
+    "source": "7aa1b843",
+    "text": "어느 정도 중요해요"
+  },
+  "familyPlanning.effectiveness.answers.notImportant": {
+    "source": "3e5286f8",
+    "text": "중요하지 않아요"
+  },
   "familyPlanning.help.body": {
     "source": "5ca849b1",
     "text": "자신에게 가장 잘 맞는 답을 고르세요. 답을 누르면 다시 소리 내어 읽어 드려요. 준비가 되면 ‘Next’ 버튼을 누르세요."

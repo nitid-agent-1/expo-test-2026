@@ -4,12 +4,14 @@ import { StyleSheet, Text, View } from 'react-native';
 import { PrimaryButton } from '@/components/PrimaryButton';
 import { colors } from '@/constants/theme';
 import { copy } from '@/copy';
+import { useFamilyPlanningAnswers } from '@/family/FamilyPlanningAnswers';
 import { NarrationSection } from '@/narration/NarrationSection';
 import { homeScript } from '@/narration/scripts';
 import { useScreenNarration } from '@/narration/useScreenNarration';
 
 export default function HomeScreen() {
   useScreenNarration(homeScript);
+  const { reset: resetFamilyPlanning } = useFamilyPlanningAnswers();
 
   return (
     <View style={styles.container}>
@@ -21,7 +23,11 @@ export default function HomeScreen() {
           <PrimaryButton title={copy.home.readPoem} onPress={() => router.push('/poem')} />
         </NarrationSection>
         <NarrationSection id="home.familyPlanning">
-          <PrimaryButton title={copy.home.familyPlanning} onPress={() => router.push('/family-planning')} />
+          <PrimaryButton title={copy.home.familyPlanning} onPress={() => {
+              // Starting the questionnaire from Home begins with no answers.
+              resetFamilyPlanning();
+              router.push('/family-planning');
+            }} />
         </NarrationSection>
         <NarrationSection id="home.about">
           <PrimaryButton title={copy.home.about} variant="outline" onPress={() => router.push('/about')} />

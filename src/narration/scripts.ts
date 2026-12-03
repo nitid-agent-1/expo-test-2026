@@ -1,5 +1,5 @@
 import type { CopyKey } from '@/copy';
-import { FAMILY_PLANNING_ANSWERS } from '@/constants/familyPlanning';
+import { FAMILY_PLANNING_ANSWERS, IMPORTANCE_LEVELS } from '@/constants/familyPlanning';
 import { FEELING_IDS, type FeelingId, LIKE_OPTIONS, type LikeAnswer } from '@/constants/quiz';
 
 const LIKE_ANSWERS = LIKE_OPTIONS.map((o) => o.value);
@@ -61,6 +61,18 @@ export const familyPlanningScript: NarrationScript = [
     (id): NarrationSegment => ({ section: `familyPlanning.answers.${id}`, keys: [`familyPlanning.answers.${id}`] }),
   ),
   { section: 'familyPlanning.tapHint', keys: ['familyPlanning.tapHint'] },
+];
+
+export const effectivenessScript: NarrationScript = [
+  { section: 'familyPlanning.effectiveness.question', keys: ['familyPlanning.effectiveness.question'] },
+  ...IMPORTANCE_LEVELS.map(
+    ({ id }): NarrationSegment => ({
+      section: `familyPlanning.effectiveness.answers.${id}`,
+      keys: [`familyPlanning.effectiveness.answers.${id}`],
+    }),
+  ),
+  // The same hint clip as question 1, in this screen's own section.
+  { section: 'familyPlanning.effectiveness.tapHint', keys: ['familyPlanning.tapHint'] },
 ];
 
 export const familyPlanningHelpScript: NarrationScript = [

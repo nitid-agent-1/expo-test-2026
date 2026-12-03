@@ -3,7 +3,7 @@
 import type { ClipTable } from './engine';
 
 /** Number of copy keys that are narrated (see src/narration/not-narrated.json). */
-export const NARRATED_KEY_COUNT = 56;
+export const NARRATED_KEY_COUNT = 60;
 
 /** In-sync clips per language. `weight` is the length of the clip's transcript, used by the progress bar. */
 export const CLIPS: Record<string, ClipTable> = {
@@ -60,6 +60,10 @@ export const CLIPS: Record<string, ClipTable> = {
     "familyPlanning.answers.never": { source: require('../../assets/narration/en/familyPlanning.answers.never.6300ef80.mp3'), weight: 5 },
     "familyPlanning.answers.notSure": { source: require('../../assets/narration/en/familyPlanning.answers.notSure.dca5fa43.mp3'), weight: 8 },
     "familyPlanning.tapHint": { source: require('../../assets/narration/en/familyPlanning.tapHint.5b303026.mp3'), weight: 47 },
+    "familyPlanning.effectiveness.question": { source: require('../../assets/narration/en/familyPlanning.effectiveness.question.366e42aa.m4a'), weight: 79 },
+    "familyPlanning.effectiveness.answers.veryImportant": { source: require('../../assets/narration/en/familyPlanning.effectiveness.answers.veryImportant.a280694e.m4a'), weight: 14 },
+    "familyPlanning.effectiveness.answers.somewhatImportant": { source: require('../../assets/narration/en/familyPlanning.effectiveness.answers.somewhatImportant.7aa1b843.m4a'), weight: 18 },
+    "familyPlanning.effectiveness.answers.notImportant": { source: require('../../assets/narration/en/familyPlanning.effectiveness.answers.notImportant.3e5286f8.m4a'), weight: 13 },
     "familyPlanning.help.body": { source: require('../../assets/narration/en/familyPlanning.help.body.5ca849b1.mp3'), weight: 110 },
     "familyPlanning.done.title": { source: require('../../assets/narration/en/familyPlanning.done.title.3afdda2c.mp3'), weight: 10 },
     "familyPlanning.done.body": { source: require('../../assets/narration/en/familyPlanning.done.body.7a0d18c1.mp3'), weight: 31 },
@@ -118,6 +122,10 @@ export const CLIPS: Record<string, ClipTable> = {
     "familyPlanning.answers.never": { source: require('../../assets/narration/es/familyPlanning.answers.never.6300ef80.mp3'), weight: 5 },
     "familyPlanning.answers.notSure": { source: require('../../assets/narration/es/familyPlanning.answers.notSure.dca5fa43.mp3'), weight: 15 },
     "familyPlanning.tapHint": { source: require('../../assets/narration/es/familyPlanning.tapHint.5b303026.mp3'), weight: 56 },
+    "familyPlanning.effectiveness.question": { source: require('../../assets/narration/es/familyPlanning.effectiveness.question.366e42aa.m4a'), weight: 86 },
+    "familyPlanning.effectiveness.answers.veryImportant": { source: require('../../assets/narration/es/familyPlanning.effectiveness.answers.veryImportant.a280694e.m4a'), weight: 14 },
+    "familyPlanning.effectiveness.answers.somewhatImportant": { source: require('../../assets/narration/es/familyPlanning.effectiveness.answers.somewhatImportant.7aa1b843.m4a'), weight: 15 },
+    "familyPlanning.effectiveness.answers.notImportant": { source: require('../../assets/narration/es/familyPlanning.effectiveness.answers.notImportant.3e5286f8.m4a'), weight: 15 },
     "familyPlanning.help.body": { source: require('../../assets/narration/es/familyPlanning.help.body.5ca849b1.mp3'), weight: 143 },
     "familyPlanning.done.title": { source: require('../../assets/narration/es/familyPlanning.done.title.3afdda2c.mp3'), weight: 9 },
     "familyPlanning.done.body": { source: require('../../assets/narration/es/familyPlanning.done.body.7a0d18c1.mp3'), weight: 27 },
@@ -176,6 +184,10 @@ export const CLIPS: Record<string, ClipTable> = {
     "familyPlanning.answers.never": { source: require('../../assets/narration/ko/familyPlanning.answers.never.6300ef80.mp3'), weight: 11 },
     "familyPlanning.answers.notSure": { source: require('../../assets/narration/ko/familyPlanning.answers.notSure.dca5fa43.mp3'), weight: 7 },
     "familyPlanning.tapHint": { source: require('../../assets/narration/ko/familyPlanning.tapHint.5b303026.mp3'), weight: 23 },
+    "familyPlanning.effectiveness.question": { source: require('../../assets/narration/ko/familyPlanning.effectiveness.question.366e42aa.m4a'), weight: 41 },
+    "familyPlanning.effectiveness.answers.veryImportant": { source: require('../../assets/narration/ko/familyPlanning.effectiveness.answers.veryImportant.a280694e.m4a'), weight: 7 },
+    "familyPlanning.effectiveness.answers.somewhatImportant": { source: require('../../assets/narration/ko/familyPlanning.effectiveness.answers.somewhatImportant.7aa1b843.m4a'), weight: 10 },
+    "familyPlanning.effectiveness.answers.notImportant": { source: require('../../assets/narration/ko/familyPlanning.effectiveness.answers.notImportant.3e5286f8.m4a'), weight: 8 },
     "familyPlanning.help.body": { source: require('../../assets/narration/ko/familyPlanning.help.body.5ca849b1.mp3'), weight: 69 },
     "familyPlanning.done.title": { source: require('../../assets/narration/ko/familyPlanning.done.title.3afdda2c.mp3'), weight: 6 },
     "familyPlanning.done.body": { source: require('../../assets/narration/ko/familyPlanning.done.body.7a0d18c1.mp3'), weight: 21 },

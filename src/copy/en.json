@@ -96,6 +96,14 @@
       "notSure": "Not sure"
     },
     "tapHint": "Tap answer to hear the answer read aloud again.",
+    "effectiveness": {
+      "question": "How important is it that your method is very effective at preventing pregnancy?",
+      "answers": {
+        "veryImportant": "Very important",
+        "somewhatImportant": "Somewhat important",
+        "notImportant": "Not important"
+      }
+    },
     "help": {
       "body": "Choose the answer that fits you best. Tap an answer to hear it read aloud again. When you are ready, tap Next."
     },
@@ -118,7 +126,8 @@
       "stop": "Stop reading this screen",
       "play": "Read this screen from the start",
       "narrationProgress": "Narration progress",
-      "progress": "Progress: {{percent}}%"
+      "progress": "Progress: {{percent}}%",
+      "levelOf": "{{label}}, {{level}} of 3"
     }
   }
 }
