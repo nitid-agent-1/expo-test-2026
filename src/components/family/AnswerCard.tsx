@@ -1,10 +1,16 @@
+import { SymbolView } from 'expo-symbols';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { fp } from '@/constants/familyPlanning';
 
 type Props = { label: string; selected: boolean; onPress: () => void };
 
-/** A single-choice answer: light green card with a radio indicator in the left margin. */
+const CHECK_SIZE = 26;
+
+/**
+ * A single-choice answer card. Unselected: light green with an empty space before
+ * the text. Selected: dark green, white text, and a white check circle in that space.
+ */
 export function AnswerCard({ label, selected, onPress }: Props) {
   return (
     <Pressable
@@ -13,7 +19,15 @@ export function AnswerCard({ label, selected, onPress }: Props) {
       accessibilityLabel={label}
       onPress={onPress}
       style={({ pressed }) => [styles.card, selected && styles.cardSelected, pressed && styles.pressed]}>
-      <View style={[styles.radio, selected && styles.radioSelected]}>{selected && <View style={styles.dot} />}</View>
+      <View style={styles.indicator}>
+        {selected && (
+          <SymbolView
+            name={{ ios: 'checkmark.circle.fill', android: 'check_circle', web: 'check_circle' }}
+            size={CHECK_SIZE}
+            tintColor={fp.white}
+          />
+        )}
+      </View>
       <Text style={[styles.label, selected && styles.labelSelected]}>{label}</Text>
     </Pressable>
   );
@@ -24,9 +38,9 @@ const styles = StyleSheet.create({
     minHeight: 50,
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 20,
+    gap: 12,
     paddingVertical: 12,
-    paddingHorizontal: 18,
+    paddingHorizontal: 16,
     borderRadius: 6,
     borderWidth: 1.5,
     borderColor: fp.greenBorder,
@@ -34,18 +48,7 @@ const styles = StyleSheet.create({
   },
   cardSelected: { backgroundColor: fp.green, borderColor: fp.green },
   pressed: { opacity: 0.85 },
-  radio: {
-    width: 22,
-    height: 22,
-    borderRadius: 11,
-    borderWidth: 2,
-    borderColor: fp.green,
-    backgroundColor: fp.white,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  radioSelected: { borderColor: fp.white },
-  dot: { width: 10, height: 10, borderRadius: 5, backgroundColor: fp.green },
+  indicator: { width: CHECK_SIZE, height: CHECK_SIZE, alignItems: 'center', justifyContent: 'center' },
   label: { flexShrink: 1, fontFamily: fp.font.semibold, fontSize: 17, color: fp.text },
   labelSelected: { color: fp.white },
 });

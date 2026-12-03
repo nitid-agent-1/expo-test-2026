@@ -11,12 +11,15 @@ type Props = {
   id: string;
   children: ReactNode;
   style?: StyleProp<ViewStyle>;
-  /** Outline colour while narrated (defaults to the app accent). */
-  glowColor?: string;
+  /**
+   * How the section is marked while narrated: 'glow' (the app's teal outline) or
+   * 'halo' (the My Family Planning design: a soft two-tone blue ring just outside the element).
+   */
+  variant?: 'glow' | 'halo';
 };
 
-/** Wraps a block of the screen and draws a glowing outline around it while it is narrated. */
-export function NarrationSection({ id, children, style, glowColor }: Props) {
+/** Wraps a block of the screen and marks it while it is narrated. */
+export function NarrationSection({ id, children, style, variant = 'glow' }: Props) {
   const { activeSection, running } = useNarrationState();
   const active = activeSection === id;
   const scroll = useScrollReveal();
@@ -36,14 +39,14 @@ export function NarrationSection({ id, children, style, glowColor }: Props) {
   return (
     <View ref={ref} style={style}>
       {children}
-      <Animated.View
-        pointerEvents="none"
-        style={[
-          styles.glow,
-          { opacity: glow },
-          glowColor ? { borderColor: glowColor, shadowColor: glowColor, backgroundColor: 'transparent' } : null,
-        ]}
-      />
+      {variant === 'halo' ? (
+        <Animated.View pointerEvents="none" style={[styles.halo, { opacity: glow }]}>
+          <View style={styles.haloOuter} />
+          <View style={styles.haloInner} />
+        </Animated.View>
+      ) : (
+        <Animated.View pointerEvents="none" style={[styles.glow, { opacity: glow }]} />
+      )}
     </View>
   );
 }
@@ -63,5 +66,28 @@ const styles = StyleSheet.create({
     shadowOpacity: 0.55,
     shadowRadius: 10,
     shadowOffset: { width: 0, height: 0 },
+  },
+  // Sampled from the My Family Planning Figma export: a 5pt #B9DFF3 ring against the
+  // element, with a 3pt #E4F4FD ring outside it.
+  halo: { position: 'absolute', top: -8, right: -8, bottom: -8, left: -8 },
+  haloOuter: {
+    position: 'absolute',
+    top: 0,
+    right: 0,
+    bottom: 0,
+    left: 0,
+    borderRadius: 13,
+    borderWidth: 3,
+    borderColor: '#E4F4FD',
+  },
+  haloInner: {
+    position: 'absolute',
+    top: 3,
+    right: 3,
+    bottom: 3,
+    left: 3,
+    borderRadius: 10,
+    borderWidth: 5,
+    borderColor: '#B9DFF3',
   },
 });

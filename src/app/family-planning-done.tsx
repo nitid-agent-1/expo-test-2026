@@ -19,13 +19,13 @@ export default function FamilyPlanningDoneScreen() {
       <FamilyTopBar />
       <FamilySubBar showHelp={false} />
       <View style={[styles.body, { paddingBottom: Math.max(insets.bottom, 24) }]}>
-        <NarrationSection id="familyPlanning.done.message" glowColor={fp.blue} style={styles.message}>
+        <NarrationSection id="familyPlanning.done.message" variant="halo" style={styles.message}>
           <Text style={styles.title} accessibilityRole="header">
             {copy.familyPlanning.done.title}
           </Text>
           <Text style={styles.text}>{copy.familyPlanning.done.body}</Text>
         </NarrationSection>
-        <NarrationSection id="familyPlanning.done.backHome" glowColor={fp.blue}>
+        <NarrationSection id="familyPlanning.done.backHome" variant="halo">
           <Pressable
             accessibilityRole="button"
             onPress={() => router.dismissTo('/')}

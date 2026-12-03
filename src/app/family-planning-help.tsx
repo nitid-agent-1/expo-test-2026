@@ -12,7 +12,7 @@ export default function FamilyPlanningHelpScreen() {
 
   return (
     <ScrollView style={styles.scroll} contentContainerStyle={styles.content}>
-      <NarrationSection id="familyPlanning.help.body" glowColor={fp.blue}>
+      <NarrationSection id="familyPlanning.help.body" variant="halo">
         <Text style={styles.body}>{copy.familyPlanning.help.body}</Text>
       </NarrationSection>
       <Pressable
