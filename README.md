@@ -1,4 +1,11 @@
-# expo-test-2026
+# Audio App Prototype
+
+The app's display name is **Audio App Prototype**. The project's technical
+identifiers keep the original name: the repository and npm package
+(`expo-test-2026`), the EAS project slug (`@nitid/expo-test-2026`) and the
+iOS bundle ID / Android package (`com.nitid.expotest2026`). Changing the slug
+would unlink the EAS project, and changing the bundle ID would make it a new
+app with new signing credentials.
 
 A minimal "Hello, world" Expo app (SDK 58, React Native 0.88, React 19.3, Expo Router, TypeScript).
 

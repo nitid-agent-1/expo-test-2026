@@ -13,7 +13,7 @@ export default function AboutScreen() {
   return (
     <View style={styles.container}>
       <Text style={styles.eyebrow}>{copy.about.appNameLabel}</Text>
-      <Text style={styles.appName}>{Constants.expoConfig?.name ?? 'expo-test-2026'}</Text>
+      <Text style={styles.appName}>{Constants.expoConfig?.name ?? 'Audio App Prototype'}</Text>
       <View style={styles.table}>
         {rows.map((row) => (
           <View key={row.label} style={styles.row}>
