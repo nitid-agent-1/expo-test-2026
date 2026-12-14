@@ -8,9 +8,9 @@ export const NARRATED_KEY_COUNT = 17;
 /** In-sync clips per language. `weight` is the length of the clip's transcript, used by the progress bar. */
 export const CLIPS: Record<string, ClipTable> = {
   "en": {
-    "start.title": { source: require('../../assets/narration/en/start.title.23d947e5.m4a'), weight: 24 },
-    "start.selectLanguage": { source: require('../../assets/narration/en/start.selectLanguage.2d8f9954.m4a'), weight: 15 },
-    "start.begin": { source: require('../../assets/narration/en/start.begin.09b538d1.m4a'), weight: 5 },
+    "start.title": { source: require('../../assets/narration/en/start.title.23d947e5.mp3'), weight: 24 },
+    "start.selectLanguage": { source: require('../../assets/narration/en/start.selectLanguage.2d8f9954.mp3'), weight: 15 },
+    "start.begin": { source: require('../../assets/narration/en/start.begin.09b538d1.mp3'), weight: 5 },
     "familyPlanning.question": { source: require('../../assets/narration/en/familyPlanning.question.5c1a8f02.mp3'), weight: 49 },
     "familyPlanning.answers.yearOrMore": { source: require('../../assets/narration/en/familyPlanning.answers.yearOrMore.d389ef43.mp3'), weight: 17 },
     "familyPlanning.answers.yearOrLess": { source: require('../../assets/narration/en/familyPlanning.answers.yearOrLess.e4843230.mp3'), weight: 17 },
@@ -27,9 +27,9 @@ export const CLIPS: Record<string, ClipTable> = {
     "familyPlanning.done.backHome": { source: require('../../assets/narration/en/familyPlanning.done.backHome.eec78426.mp3'), weight: 12 },
   },
   "es": {
-    "start.title": { source: require('../../assets/narration/es/start.title.23d947e5.m4a'), weight: 20 },
-    "start.selectLanguage": { source: require('../../assets/narration/es/start.selectLanguage.2d8f9954.m4a'), weight: 15 },
-    "start.begin": { source: require('../../assets/narration/es/start.begin.09b538d1.m4a'), weight: 8 },
+    "start.title": { source: require('../../assets/narration/es/start.title.23d947e5.mp3'), weight: 20 },
+    "start.selectLanguage": { source: require('../../assets/narration/es/start.selectLanguage.2d8f9954.mp3'), weight: 15 },
+    "start.begin": { source: require('../../assets/narration/es/start.begin.09b538d1.mp3'), weight: 8 },
     "familyPlanning.question": { source: require('../../assets/narration/es/familyPlanning.question.5c1a8f02.mp3'), weight: 48 },
     "familyPlanning.answers.yearOrMore": { source: require('../../assets/narration/es/familyPlanning.answers.yearOrMore.d389ef43.mp3'), weight: 15 },
     "familyPlanning.answers.yearOrLess": { source: require('../../assets/narration/es/familyPlanning.answers.yearOrLess.e4843230.mp3'), weight: 17 },
@@ -46,9 +46,9 @@ export const CLIPS: Record<string, ClipTable> = {
     "familyPlanning.done.backHome": { source: require('../../assets/narration/es/familyPlanning.done.backHome.eec78426.mp3'), weight: 16 },
   },
   "ko": {
-    "start.title": { source: require('../../assets/narration/ko/start.title.23d947e5.m4a'), weight: 10 },
-    "start.selectLanguage": { source: require('../../assets/narration/ko/start.selectLanguage.2d8f9954.m4a'), weight: 9 },
-    "start.begin": { source: require('../../assets/narration/ko/start.begin.09b538d1.m4a'), weight: 4 },
+    "start.title": { source: require('../../assets/narration/ko/start.title.23d947e5.mp3'), weight: 10 },
+    "start.selectLanguage": { source: require('../../assets/narration/ko/start.selectLanguage.2d8f9954.mp3'), weight: 9 },
+    "start.begin": { source: require('../../assets/narration/ko/start.begin.09b538d1.mp3'), weight: 4 },
     "familyPlanning.question": { source: require('../../assets/narration/ko/familyPlanning.question.5c1a8f02.mp3'), weight: 19 },
     "familyPlanning.answers.yearOrMore": { source: require('../../assets/narration/ko/familyPlanning.answers.yearOrMore.d389ef43.mp3'), weight: 8 },
     "familyPlanning.answers.yearOrLess": { source: require('../../assets/narration/ko/familyPlanning.answers.yearOrLess.e4843230.mp3'), weight: 6 },
