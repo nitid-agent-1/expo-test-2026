@@ -11,9 +11,11 @@
 //   node scripts/narration.mjs status [--strict]   report in-sync / stale / missing / unknown clips
 //   node scripts/narration.mjs generate            write src/narration/clips.generated.ts
 //   node scripts/narration.mjs sheet <lang>        write a recording sheet (CSV) for <lang>
+//   node scripts/narration.mjs prune               delete clips, transcript lines and placeholder
+//                                                  entries for keys that are no longer narrated
 
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
@@ -111,14 +113,9 @@ const clipName = (key, hash, ext = 'm4a') => `${key}.${hash}.${ext}`;
 
 /** Where each line is heard, for the recording sheet. The first matching key prefix wins. */
 const CONTEXT = [
-  ['home.', 'Home screen'],
-  ['poem.imageAlt', 'Poem screen: describes the illustration'],
-  ['poem.', 'Poem screen'],
-  ['questions.liked.selected.', 'Questions screen: plays after the user taps this answer'],
-  ['questions.feelings.selected.', 'Questions screen: plays after the user ticks this answer'],
-  ['questions.feelings.deselected.', 'Questions screen: plays after the user un-ticks this answer'],
-  ['questions.', 'Questions screen'],
-  ['summary.', 'Summary screen: lines play one after another (a question, then the answer given)'],
+  ['start.title', 'Start screen: heading'],
+  ['start.selectLanguage', 'Start screen: label above the language picker'],
+  ['start.begin', 'Start screen: button that starts the questionnaire'],
   ['familyPlanning.effectiveness.answers.', 'My Family Planning, question 2: an answer (also replayed when tapped)'],
   ['familyPlanning.effectiveness.', 'My Family Planning, question 2'],
   ['familyPlanning.answers.', 'My Family Planning, question 1: an answer (also replayed when tapped)'],
@@ -268,6 +265,44 @@ function sheet(lang) {
   );
 }
 
+/**
+ * Remove narration for keys that are no longer narrated copy: their clips in
+ * every language folder, their transcript lines, and their placeholder entries.
+ * Files whose names don't follow <key>.<fingerprint>.<ext> are left alone and
+ * reported, since they may be misnamed recordings.
+ */
+function prune() {
+  const copy = loadCopy();
+  const known = new Set(copy.map((c) => c.key));
+  const languages = readJson(LANGUAGES_FILE);
+  let clips = 0;
+  let lines = 0;
+  for (const { code } of languages) {
+    const dir = join(AUDIO_DIR, code);
+    for (const u of scan(code, copy).unknown) {
+      const m = CLIP_RE.exec(u.file);
+      if (m && !known.has(m[1])) {
+        unlinkSync(join(dir, u.file));
+        clips += 1;
+      } else {
+        console.log(`  left alone: ${code}/${u.file} (${u.reason})`);
+      }
+    }
+    const file = join(TRANSLATIONS_DIR, `${code}.json`);
+    if (existsSync(file)) {
+      const table = readJson(file);
+      const kept = Object.fromEntries(Object.entries(table).filter(([k]) => known.has(k)));
+      lines += Object.keys(table).length - Object.keys(kept).length;
+      writeFileSync(file, JSON.stringify(kept, null, 2) + '\n');
+    }
+  }
+  const placeholders = loadPlaceholders();
+  for (const code of Object.keys(placeholders)) placeholders[code] = placeholders[code].filter((k) => known.has(k));
+  savePlaceholders(placeholders);
+  console.log(`Removed ${clips} clip(s) and ${lines} transcript line(s) for keys that are no longer narrated.`);
+  generate();
+}
+
 export {
   AUDIO_DIR,
   clipName,
@@ -288,8 +323,9 @@ if (isMain) {
   if (command === 'status') status(arg === '--strict');
   else if (command === 'generate') generate();
   else if (command === 'sheet') sheet(arg);
+  else if (command === 'prune') prune();
   else {
-    console.error('Usage: node scripts/narration.mjs <status [--strict] | generate | sheet <lang>>');
+    console.error('Usage: node scripts/narration.mjs <status [--strict] | generate | sheet <lang> | prune>');
     process.exitCode = 1;
   }
 }

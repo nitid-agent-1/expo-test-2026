@@ -16,13 +16,23 @@ npm install
 npx expo start
 ```
 
-Screens live in `src/app/`. Home (`index.tsx`) links to the poem quiz
-(`poem.tsx` → `questions.tsx` → `summary.tsx`), to **My Family Planning**
-(`family-planning.tsx` → `family-planning-done.tsx`, with a Help sheet in
-`family-planning-help.tsx`) and to `about.tsx`. The My Family Planning branch
-follows its Figma design: it hides the app header and draws its own (Home,
-Sound On/Off, Back, stop/play with a narration waveform, Help) in Poppins; its
-colours are in `src/constants/familyPlanning.ts`.
+Screens live in `src/app/`, built from the My Family Planning Figma designs:
+
+- `index.tsx`: the start screen, "Before we get started…". The user picks a
+  narration language (only languages with recorded questionnaire narration are
+  listed) and taps **Begin**. **Reset App** clears the answers, the language
+  choice and Sound Off after a confirmation.
+- `family-planning.tsx` → `family-planning-effectiveness.tsx` →
+  `family-planning-done.tsx`: the questionnaire, with a Help sheet in
+  `family-planning-help.tsx`.
+
+Every screen draws the design's own header (Home, Sound On/Off; Back, stop/play
+with a narration waveform, Help) in Poppins. Colours and the phone and tablet
+size sets are in `src/constants/familyPlanning.ts`: screens 700pt or wider
+(iPad) use the Figma tablet sizes, phones use scaled-down ones.
+
+The earlier prototype (poem quiz, About screen) is kept in git history under the
+tag `preview-2026-12-14-twi`.
 
 ## Checks
 
@@ -34,7 +44,7 @@ npm run typecheck
 
 All on-screen text lives in `src/copy/en.json` and is read through `copy` in
 `src/copy/index.ts`. The screens are always in English. Each string's key is its
-dotted path, for example `poem.stanza1` or `questions.feelings.happy`.
+dotted path, for example `start.title` or `familyPlanning.answers.never`.
 
 Narration audio is recorded per language and saved under
 `assets/narration/<lang>/<key>.<fingerprint>.m4a`. The fingerprint is the first
@@ -43,30 +53,27 @@ its clips in every language as stale. Narration languages are listed in
 `src/narration/languages.json`.
 
 Each screen narrates itself when it opens (`src/narration/scripts.ts` lists the
-sections and clips, in order), and the section being read glows. Tapping an
-answer plays its own confirmation clip ("You selected “Happy”."), then the
-screen carries on from the clip it interrupted. The header shows the narration
-language (globe button), a progress bar for the current screen, Restart (start
-the screen from the top) and Play/Pause. Pause holds the exact spot; it applies
-across screens, and a new screen opened while paused starts from its top when
-played. Narration starts automatically at launch; only the language is
-remembered between launches. The narration logic
+sections and clips, in order), and the section being read gets a blue halo.
+Tapping an answer reads it aloud again, then the screen carries on from the clip
+it interrupted. The control bar's stop/play button stops the screen or plays it
+from the top, and its waveform fills as the screen is read. Sound Off (top
+right) holds narration across screens until turned back on. The narration logic
 lives in `src/narration/engine.ts`. Narration pauses while VoiceOver or
-TalkBack is on. Keys listed in `src/narration/not-narrated.json` (header
-titles, About, the narration controls) are never narrated.
+TalkBack is on. Keys listed in `src/narration/not-narrated.json` (interface
+labels) are never narrated. `npm run narration:prune` removes clips,
+transcript lines and placeholder entries for copy that no longer exists.
 
-The clips in `assets/narration/` are robotic text-to-speech placeholders for
-testing. Replace them with real recordings using the same
-file names.
+Clips come from several sources: ElevenLabs (voice Matilda) for English,
+Spanish and Korean, Khaya AI (female voice) for Twi, and robotic text-to-speech
+placeholders for lines not voiced yet. `narration/placeholders.json` lists the
+synthetic and robotic clips that recorded narration should replace, and
+`narration:status` counts them.
 
-Narration languages: English, Spanish (`es`) and Korean (`ko`). Each non-English
-language has a transcript in `narration/translations/<code>.json`: the text the
-narrator reads for every key, plus the English fingerprint it was translated
-from (`source`). When an English string changes, `narration:status` flags both
-the translation and the clip as stale. The Spanish and Korean translations,
-including the poem (an original translation of Carroll's invented words), are
-drafts that should be reviewed by native speakers, and their clips are robotic
-placeholders like the English ones.
+Each non-English language has a transcript in
+`narration/translations/<code>.json`: the text the narrator reads for every key,
+plus the English fingerprint it was translated from (`source`). When an English
+string changes, `narration:status` flags both the translation and the clip as
+stale.
 
 To add a language:
 

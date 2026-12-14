@@ -3,34 +3,49 @@ import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { FamilySubBar, FamilyTopBar } from '@/components/family/FamilyChrome';
-import { fp } from '@/constants/familyPlanning';
+import { fp, useFpLayout } from '@/constants/familyPlanning';
 import { copy } from '@/copy';
 import { NarrationSection } from '@/narration/NarrationSection';
 import { familyPlanningDoneScript } from '@/narration/scripts';
 import { useScreenNarration } from '@/narration/useScreenNarration';
 
-/** Placeholder after the first question, until the next questions exist. */
+/** Placeholder after the last question, until the next questions exist. */
 export default function FamilyPlanningDoneScreen() {
   useScreenNarration(familyPlanningDoneScript);
   const insets = useSafeAreaInsets();
+  const L = useFpLayout();
 
   return (
     <View style={styles.screen}>
       <FamilyTopBar />
       <FamilySubBar showHelp={false} />
-      <View style={[styles.body, { paddingBottom: Math.max(insets.bottom, 24) }]}>
-        <NarrationSection id="familyPlanning.done.message" variant="halo" style={styles.message}>
-          <Text style={styles.title} accessibilityRole="header">
+      <View
+        style={[
+          styles.body,
+          {
+            paddingBottom: Math.max(insets.bottom, 24),
+            paddingHorizontal: L.gutter,
+            paddingTop: L.contentTop,
+            gap: L.sectionGap,
+            maxWidth: L.maxContentWidth,
+          },
+        ]}>
+        <NarrationSection id="familyPlanning.done.message" style={styles.message}>
+          <Text style={[styles.title, { fontSize: L.heading, lineHeight: L.headingLine }]} accessibilityRole="header">
             {copy.familyPlanning.done.title}
           </Text>
-          <Text style={styles.text}>{copy.familyPlanning.done.body}</Text>
+          <Text style={[styles.text, { fontSize: L.bodyText, lineHeight: L.bodyLine }]}>{copy.familyPlanning.done.body}</Text>
         </NarrationSection>
-        <NarrationSection id="familyPlanning.done.backHome" variant="halo">
+        <NarrationSection id="familyPlanning.done.backHome">
           <Pressable
             accessibilityRole="button"
             onPress={() => router.dismissTo('/')}
-            style={({ pressed }) => [styles.button, pressed && styles.pressed]}>
-            <Text style={styles.buttonLabel}>{copy.familyPlanning.done.backHome}</Text>
+            style={({ pressed }) => [
+              styles.button,
+              { minHeight: L.buttonHeight, borderRadius: L.buttonRadius },
+              pressed && styles.pressed,
+            ]}>
+            <Text style={[styles.buttonLabel, { fontSize: L.buttonLabel }]}>{copy.familyPlanning.done.backHome}</Text>
           </Pressable>
         </NarrationSection>
       </View>
@@ -40,17 +55,15 @@ export default function FamilyPlanningDoneScreen() {
 
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: fp.white },
-  body: { flex: 1, paddingHorizontal: 18, paddingTop: 48, gap: 32 },
+  body: { flex: 1, width: '100%', alignSelf: 'center' },
   message: { gap: 12 },
-  title: { fontFamily: fp.font.bold, fontSize: 28, lineHeight: 34, color: fp.text },
-  text: { fontFamily: fp.font.regular, fontSize: 18, lineHeight: 26, color: fp.text },
+  title: { fontFamily: fp.font.bold, color: fp.text },
+  text: { fontFamily: fp.font.regular, color: fp.text },
   button: {
-    minHeight: 48,
-    borderRadius: 6,
     backgroundColor: fp.green,
     alignItems: 'center',
     justifyContent: 'center',
   },
   pressed: { opacity: 0.8 },
-  buttonLabel: { fontFamily: fp.font.semibold, fontSize: 18, color: fp.white },
+  buttonLabel: { fontFamily: fp.font.semibold, color: fp.white },
 });

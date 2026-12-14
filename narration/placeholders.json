@@ -1,4 +1,19 @@
 {
+  "en": [
+    "start.begin",
+    "start.selectLanguage",
+    "start.title"
+  ],
+  "es": [
+    "start.begin",
+    "start.selectLanguage",
+    "start.title"
+  ],
+  "ko": [
+    "start.begin",
+    "start.selectLanguage",
+    "start.title"
+  ],
   "twi": [
     "familyPlanning.answers.never",
     "familyPlanning.answers.notSure",
@@ -14,6 +29,8 @@
     "familyPlanning.help.body",
     "familyPlanning.question",
     "familyPlanning.tapHint",
-    "home.familyPlanning"
+    "start.begin",
+    "start.selectLanguage",
+    "start.title"
   ]
 }

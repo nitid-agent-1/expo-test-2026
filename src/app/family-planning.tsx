@@ -36,7 +36,7 @@ export default function FamilyPlanningScreen() {
       onNext={() => router.push('/family-planning-effectiveness')}
       percent={FAMILY_PLANNING_PROGRESS.pregnancyTiming}>
       {FAMILY_PLANNING_ANSWERS.map((id) => (
-        <NarrationSection key={id} id={`familyPlanning.answers.${id}`} variant="halo">
+        <NarrationSection key={id} id={`familyPlanning.answers.${id}`}>
           <AnswerCard label={familyPlanningAnswerLabel(id)} selected={answer === id} onPress={() => choose(id)} />
         </NarrationSection>
       ))}

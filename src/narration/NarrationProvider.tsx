@@ -19,8 +19,9 @@ import type { NarrationScript, NarrationSegment } from './scripts';
 
 const STORAGE_KEY = 'narration.settings.v1';
 
-type Settings = { language: string };
-const DEFAULT_SETTINGS: Settings = { language: NARRATION_LANGUAGES[0]?.code ?? 'en' };
+/** `languageChosen`: the user has picked a language on the start screen (Begin needs one). */
+type Settings = { language: string; languageChosen: boolean };
+const DEFAULT_SETTINGS: Settings = { language: NARRATION_LANGUAGES[0]?.code ?? 'en', languageChosen: false };
 
 /**
  * Only treat the app as away when it is in the background. At launch iOS reports
@@ -32,7 +33,12 @@ const isForeground = (state: string | null | undefined) => state !== 'background
 type NarrationContextValue = {
   engine: NarrationEngine;
   language: string;
+  /** Choose the narration language (marks it as chosen). */
   setLanguage: (code: string) => void;
+  /** Whether a language has been chosen on the start screen. Remembered between launches. */
+  languageChosen: boolean;
+  /** Back to first-launch settings: default language, nothing chosen, sound on. */
+  resetSettings: () => void;
   /** The user's play/pause choice. Applies across screens; every launch starts playing. */
   paused: boolean;
   /** Turn narration on or off app-wide (the Family Planning "Sound On/Off" button). */
@@ -83,7 +89,11 @@ export function NarrationProvider({ children }: { children: ReactNode }) {
         // Only the language is remembered; older versions also saved a paused/muted flag, which is ignored.
         const saved = JSON.parse(raw) as Partial<Settings>;
         const known = NARRATION_LANGUAGES.some((l) => l.code === saved.language);
-        setSettings({ language: known && saved.language ? saved.language : DEFAULT_SETTINGS.language });
+        setSettings({
+          language: known && saved.language ? saved.language : DEFAULT_SETTINGS.language,
+          // Earlier versions had no explicit choice; a saved language from them counts as chosen.
+          languageChosen: known && (saved.languageChosen ?? true),
+        });
       })
       .catch(() => {})
       .finally(() => setLoaded(true));
@@ -115,7 +125,14 @@ export function NarrationProvider({ children }: { children: ReactNode }) {
     });
   }, []);
 
-  const setLanguage = useCallback((code: string) => save((s) => ({ ...s, language: code })), [save]);
+  const setLanguage = useCallback(
+    (code: string) => save(() => ({ language: code, languageChosen: true })),
+    [save],
+  );
+  const resetSettings = useCallback(() => {
+    save(() => DEFAULT_SETTINGS);
+    setPaused(false);
+  }, [save]);
 
   const togglePlayback = useCallback(() => {
     if (engine.state.get().running) setPaused(true);
@@ -138,6 +155,8 @@ export function NarrationProvider({ children }: { children: ReactNode }) {
       engine,
       language: settings.language,
       setLanguage,
+      languageChosen: settings.languageChosen,
+      resetSettings,
       paused,
       setPaused,
       togglePlayback,
@@ -148,7 +167,7 @@ export function NarrationProvider({ children }: { children: ReactNode }) {
       stop,
       say,
     }),
-    [engine, settings, paused, setLanguage, togglePlayback, stopScreen, restart, screenReaderOn, start, stop, say],
+    [engine, settings, paused, setLanguage, resetSettings, togglePlayback, stopScreen, restart, screenReaderOn, start, stop, say],
   );
 
   return <NarrationContext.Provider value={value}>{children}</NarrationContext.Provider>;

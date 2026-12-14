@@ -1,3 +1,4 @@
+import { CLIPS } from './clips.generated';
 import languages from './languages.json';
 
 /**
@@ -22,3 +23,11 @@ export type NarrationLanguageInfo = {
 };
 
 export const NARRATION_LANGUAGES: readonly NarrationLanguageInfo[] = languages;
+
+/**
+ * Languages offered on the start screen: those with recorded narration for the
+ * questionnaire (a clip for its first question). Others appear once recorded.
+ */
+export const LANGUAGES_WITH_AUDIO: readonly NarrationLanguageInfo[] = NARRATION_LANGUAGES.filter(
+  (l) => CLIPS[l.code]?.['familyPlanning.question'] !== undefined,
+);

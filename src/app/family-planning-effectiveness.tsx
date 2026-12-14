@@ -38,7 +38,7 @@ export default function EffectivenessScreen() {
       onNext={() => router.push('/family-planning-done')}
       percent={FAMILY_PLANNING_PROGRESS.effectiveness}>
       {IMPORTANCE_LEVELS.map(({ id, dots }) => (
-        <NarrationSection key={id} id={`familyPlanning.effectiveness.answers.${id}`} variant="halo">
+        <NarrationSection key={id} id={`familyPlanning.effectiveness.answers.${id}`}>
           <ImportanceCard label={effectivenessAnswerLabel(id)} level={dots} selected={answer === id} onPress={() => choose(id)} />
         </NarrationSection>
       ))}
