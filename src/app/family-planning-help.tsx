@@ -14,9 +14,18 @@ export default function FamilyPlanningHelpScreen() {
   return (
     <ScrollView
       style={styles.scroll}
-      contentContainerStyle={[styles.content, { padding: L.gutter, gap: L.tablet ? 40 : 24, maxWidth: L.maxContentWidth }]}>
+      contentContainerStyle={[
+        styles.content,
+        {
+          padding: L.gutter,
+          gap: L.tablet ? 40 : 24,
+          maxWidth: L.maxContentWidth,
+        },
+      ]}>
       <NarrationSection id="familyPlanning.help.body">
-        <Text style={[styles.body, { fontSize: L.bodyText, lineHeight: L.bodyLine }]}>{copy.familyPlanning.help.body}</Text>
+        <Text style={[styles.body, { fontSize: L.bodyText, lineHeight: L.bodyLine }]}>
+          {copy.familyPlanning.help.body}
+        </Text>
       </NarrationSection>
       <Pressable
         accessibilityRole="button"

@@ -22,9 +22,18 @@ Screens live in `src/app/`, built from the My Family Planning Figma designs:
   narration language (only languages with recorded questionnaire narration are
   listed) and taps **Begin**. **Reset App** clears the answers, the language
   choice and Sound Off after a confirmation.
-- `family-planning.tsx` → `family-planning-effectiveness.tsx` →
-  `family-planning-done.tsx`: the questionnaire, with a Help sheet in
-  `family-planning-help.tsx`.
+- `intro.tsx`: "Now we'd like to ask you a few questions…", with a Sound On/Off
+  choice.
+- `question/[id].tsx`: every question, `/question/q1` to `/question/q31`. The
+  questions themselves (text, answer style, progress %, summary group, and when
+  to skip) are defined in `src/constants/questionnaire.ts`. Questions 23–29 are
+  only asked for the methods chosen in question 22, and question 31 only if
+  "Migraines" was chosen in question 30. With `?edit=1` (from the summary), Next
+  returns to the summary.
+- `summary.tsx`: every answer grouped by topic, with **Edit Your Response**
+  links, **Start Over** (clears the answers, back to question 1) and **Back to
+  Main Menu**.
+- `family-planning-help.tsx`: the Help sheet.
 
 Every screen draws the design's own header (Home, Sound On/Off; Back, stop/play
 with a narration waveform, Help) in Poppins. Colours and the phone and tablet

@@ -31,16 +31,19 @@ export default function RootLayout() {
         {/* Every screen draws the design's own header; only the Help sheet uses a native title bar. */}
         <Stack screenOptions={{ headerShown: false }}>
           <Stack.Screen name="index" />
-          <Stack.Screen name="family-planning" />
-          <Stack.Screen name="family-planning-effectiveness" />
-          <Stack.Screen name="family-planning-done" options={{ gestureEnabled: false }} />
+          <Stack.Screen name="intro" />
+          <Stack.Screen name="question/[id]" />
+          <Stack.Screen name="summary" />
           <Stack.Screen
             name="family-planning-help"
             options={{
               headerShown: true,
               title: copy.nav.familyPlanningHelp,
               headerTintColor: fp.green,
-              headerTitleStyle: { color: fp.text, fontFamily: fp.font.semibold },
+              headerTitleStyle: {
+                color: fp.text,
+                fontFamily: fp.font.semibold,
+              },
               presentation: 'formSheet',
               sheetAllowedDetents: [0.45, 1],
               sheetGrabberVisible: true,

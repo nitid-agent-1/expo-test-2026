@@ -32,7 +32,11 @@ export function AnswerCard({ label, selected, onPress }: Props) {
       <View style={[styles.indicator, { width: L.check, height: L.check }]}>
         {selected && (
           <SymbolView
-            name={{ ios: 'checkmark.circle.fill', android: 'check_circle', web: 'check_circle' }}
+            name={{
+              ios: 'checkmark.circle.fill',
+              android: 'check_circle',
+              web: 'check_circle',
+            }}
             size={L.check}
             tintColor={fp.white}
           />

@@ -24,13 +24,101 @@
         "notImportant": "Not important"
       }
     },
+    "intro": {
+      "title": "Now we’d like to ask you a few questions...",
+      "body": "This section will help you identify what’s important to you about your family planning method. By thinking through what matters to you, you’ll be able to find the best fit for you.",
+      "soundQuestion": "Would you like the questions and answers automatically read aloud?",
+      "soundOff": "No, Sound Off",
+      "soundOn": "Yes, Sound On",
+      "time": "This will take less than 5 minutes."
+    },
+    "questions": {
+      "q3": "Do you care about how often you use your method? (for example every day, monthly, every 5 years)",
+      "q4": "How do you feel about using a method every time you have sex?",
+      "q5": "How do you feel about using a method every day?",
+      "q6": "How do you feel about using a method every 1 or 3 months?",
+      "q7": "How do you feel about using a method every year or even less often?",
+      "q8": "How do you feel about using permanent birth control methods?",
+      "q9": "How much do you care about how the method is used? (for example by mouth, in the uterus, an injection)",
+      "q10": "How do you feel about using a method by mouth?",
+      "q11": "How do you feel about using a method by injection?",
+      "q12": "How do you feel about having a method placed in your womb?",
+      "q13": "How do you feel about using a method placed under the skin of your arm?",
+      "q14": "How do you feel about a method cutting or blocking your tubes?",
+      "q15": "How do you feel about spotting or irregular bleeding?",
+      "q16": "How do you feel about not having your bleeding?",
+      "q17": "How do you feel about heavier bleeding / more menstrual pain?",
+      "q18": "How do you feel about weight gain?",
+      "q19": "How do you feel about fewer pimples?",
+      "q20": "How do you feel about lower menstrual pain?",
+      "q21": "How do you feel about less menstrual bleeding?",
+      "q22": "Please select all the methods you’ve used in the past below.",
+      "q22Subtitle": "It’s helpful to know about what methods you have used in the past, and how you felt about them.",
+      "q23": "How did you feel about using an internal condom?",
+      "q24": "How did you feel about using a male condom?",
+      "q25": "How did you feel about getting the injection?",
+      "q26": "How did you feel about taking the pill?",
+      "q27": "How did you feel about using the implant?",
+      "q28": "How did you feel about using an IUD?",
+      "q29": "How did you feel about sterilization?",
+      "q30": "Do any of the following apply to you? (Check all that apply)",
+      "q31": "Have you ever had any of the following before getting a migraine? (Check all that apply)"
+    },
+    "scale": {
+      "careALot": "I care a lot",
+      "careALittle": "I care a little",
+      "dontCare": "I don’t care",
+      "loveIt": "Love it",
+      "fineEitherWay": "Fine either way",
+      "bothersMe": "Bothers me a little",
+      "dontWantIt": "Don’t want it",
+      "likedIt": "Liked it",
+      "itWasOk": "It was ok",
+      "didntLikeIt": "Didn’t like it"
+    },
+    "methods": {
+      "internalCondom": "Internal Condom",
+      "maleCondom": "Male Condom",
+      "pill": "The Pill",
+      "injection": "The Injection",
+      "implant": "The Implant",
+      "iud": "IUD",
+      "sterilization": "Sterilization",
+      "never": "I’ve never used a method"
+    },
+    "conditions": {
+      "bloodClots": "Blood clots",
+      "highBloodPressure": "High blood pressure",
+      "over35": "Over the age of 35",
+      "smoker": "Smoker",
+      "migraines": "Migraines",
+      "none": "None of these"
+    },
+    "migraineSigns": {
+      "brightLights": "Bright lights in your eyes",
+      "spots": "Spots in your vision",
+      "numbness": "Numbness or tingling",
+      "speaking": "Problems speaking",
+      "weakness": "Weakness",
+      "none": "None of these"
+    },
+    "summary": {
+      "title": "Your Family Planning Summary",
+      "intro": "Here is a summary of the information you shared with us.",
+      "youSaid": "You said",
+      "groups": {
+        "pregnancy": "Pregnancy Prevention",
+        "frequency": "How Often You Use It",
+        "howUsed": "How the Method Is Used",
+        "changes": "Changes",
+        "pastMethods": "Methods You’ve Used",
+        "providerConcerns": "Provider Concerns"
+      },
+      "startOver": "Start Over",
+      "mainMenu": "Back to Main Menu"
+    },
     "help": {
       "body": "Choose the answer that fits you best. Tap an answer to hear it read aloud again. When you are ready, tap Next."
-    },
-    "done": {
-      "title": "Thank you!",
-      "body": "More questions are coming soon.",
-      "backHome": "Back to Home"
     },
     "ui": {
       "appTitle": "My Family Planning",
@@ -47,14 +135,19 @@
       "play": "Read this screen from the start",
       "narrationProgress": "Narration progress",
       "progress": "Progress: {{percent}}%",
-      "levelOf": "{{label}}, {{level}} of 3",
+      "levelOf": "{{label}}, {{level}} of {{max}}",
       "selectPlaceholder": "Select",
       "chooseLanguageHint": "Shows the narration languages",
       "resetApp": "Reset App",
       "resetTitle": "Reset the app?",
       "resetBody": "This clears your answers and your language choice.",
       "resetConfirm": "Reset",
-      "cancel": "Cancel"
+      "cancel": "Cancel",
+      "youSaidPrefix": "You said: ",
+      "notAnswered": "Not answered yet",
+      "editResponse": "Edit Your Response",
+      "answerQuestion": "Answer this question",
+      "checked": "checked"
     }
   }
 }

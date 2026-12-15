@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="191" height="191" viewBox="0 0 191 191" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="dashicons:no">
+<g id="Vector">
+<use xlink:href="#stroke0_0_8" fill="#D4F3E3"/>
+<mask id="stroke1_0_8" fill="white">
+<use xlink:href="#stroke0_0_8"/>
+</mask>
+<path d="M115.744 95.4998L149.456 129.211L129.21 149.457L95.4983 115.746L61.6913 149.553L41.4453 129.307L75.2523 95.4998L41.4453 61.6928L61.6913 41.4468L95.4983 75.2538L129.305 41.5423L149.551 61.7883L115.744 95.4998Z" stroke-width="6" stroke="black" mask="url(#stroke1_0_8)"/>
+</g>
+</g>
+<defs>
+<path id="stroke0_0_8" d="M115.744 95.4998L149.456 129.211L129.21 149.457L95.4983 115.746L61.6913 149.553L41.4453 129.307L75.2523 95.4998L41.4453 61.6928L61.6913 41.4468L95.4983 75.2538L129.305 41.5423L149.551 61.7883L115.744 95.4998Z"/>
+</defs>
+</svg>

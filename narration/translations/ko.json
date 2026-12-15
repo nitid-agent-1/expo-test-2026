@@ -69,19 +69,389 @@
     "text": "자신에게 가장 잘 맞는 답을 고르세요. 답을 누르면 다시 소리 내어 읽어 드려요. 준비가 되면 ‘Next’ 버튼을 누르세요.",
     "draft": true
   },
-  "familyPlanning.done.title": {
-    "source": "3afdda2c",
-    "text": "감사합니다!",
+  "familyPlanning.intro.title": {
+    "source": "c71cabe0",
+    "text": "이제 몇 가지 질문을 드릴게요...",
     "draft": true
   },
-  "familyPlanning.done.body": {
-    "source": "7a0d18c1",
-    "text": "곧 더 많은 질문이 추가될 예정이에요.",
+  "familyPlanning.intro.body": {
+    "source": "e0ab6b5e",
+    "text": "이 부분은 가족계획 방법에서 나에게 중요한 것이 무엇인지 알아보는 데 도움이 돼요. 무엇이 중요한지 생각해 보면 나에게 가장 잘 맞는 방법을 찾을 수 있어요.",
     "draft": true
   },
-  "familyPlanning.done.backHome": {
-    "source": "eec78426",
-    "text": "홈으로 돌아가기",
+  "familyPlanning.intro.soundQuestion": {
+    "source": "236ff599",
+    "text": "질문과 답을 자동으로 소리 내어 읽어 드릴까요?",
+    "draft": true
+  },
+  "familyPlanning.intro.soundOff": {
+    "source": "4adcbeb2",
+    "text": "아니요, 소리 끄기",
+    "draft": true
+  },
+  "familyPlanning.intro.soundOn": {
+    "source": "97a4aa6a",
+    "text": "네, 소리 켜기",
+    "draft": true
+  },
+  "familyPlanning.intro.time": {
+    "source": "76d5d6af",
+    "text": "5분도 걸리지 않아요.",
+    "draft": true
+  },
+  "familyPlanning.questions.q3": {
+    "source": "e7611a6f",
+    "text": "방법을 얼마나 자주 사용하는지가 중요한가요? (예: 매일, 매달, 5년마다)",
+    "draft": true
+  },
+  "familyPlanning.questions.q4": {
+    "source": "ca7fd4bc",
+    "text": "성관계를 할 때마다 방법을 사용하는 것은 어떠세요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q5": {
+    "source": "7774cd70",
+    "text": "매일 방법을 사용하는 것은 어떠세요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q6": {
+    "source": "845c657f",
+    "text": "1개월 또는 3개월마다 방법을 사용하는 것은 어떠세요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q7": {
+    "source": "0db60d18",
+    "text": "1년에 한 번 또는 그보다 드물게 방법을 사용하는 것은 어떠세요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q8": {
+    "source": "54f787ce",
+    "text": "영구 피임 방법을 사용하는 것은 어떠세요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q9": {
+    "source": "a03cc3f3",
+    "text": "방법을 어떻게 사용하는지가 얼마나 중요한가요? (예: 입으로 먹기, 자궁 안에 넣기, 주사)",
+    "draft": true
+  },
+  "familyPlanning.questions.q10": {
+    "source": "4f5fb87a",
+    "text": "입으로 먹는 방법은 어떠세요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q11": {
+    "source": "5be0230c",
+    "text": "주사로 맞는 방법은 어떠세요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q12": {
+    "source": "2a81f21f",
+    "text": "자궁 안에 넣는 방법은 어떠세요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q13": {
+    "source": "ffd6567f",
+    "text": "팔 피부 아래에 넣는 방법은 어떠세요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q14": {
+    "source": "24adedae",
+    "text": "나팔관을 자르거나 막는 방법은 어떠세요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q15": {
+    "source": "14d4e341",
+    "text": "부정 출혈이나 불규칙한 출혈은 어떠세요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q16": {
+    "source": "b92e10e1",
+    "text": "생리를 하지 않는 것은 어떠세요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q17": {
+    "source": "f50c5420",
+    "text": "생리량이 많아지거나 생리통이 심해지는 것은 어떠세요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q18": {
+    "source": "b6012081",
+    "text": "체중 증가는 어떠세요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q19": {
+    "source": "e6b5ce93",
+    "text": "여드름이 줄어드는 것은 어떠세요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q20": {
+    "source": "d28901e9",
+    "text": "생리통이 줄어드는 것은 어떠세요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q21": {
+    "source": "62cb0b98",
+    "text": "생리량이 줄어드는 것은 어떠세요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q22": {
+    "source": "95beaf03",
+    "text": "예전에 사용해 본 방법을 아래에서 모두 골라 주세요.",
+    "draft": true
+  },
+  "familyPlanning.questions.q22Subtitle": {
+    "source": "2d9bb5d5",
+    "text": "예전에 어떤 방법을 사용했고 어떻게 느꼈는지 알면 도움이 돼요.",
+    "draft": true
+  },
+  "familyPlanning.questions.q23": {
+    "source": "f57695ed",
+    "text": "여성용 콘돔을 사용해 보니 어땠나요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q24": {
+    "source": "25360364",
+    "text": "남성용 콘돔을 사용해 보니 어땠나요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q25": {
+    "source": "ee04ad89",
+    "text": "피임 주사를 맞아 보니 어땠나요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q26": {
+    "source": "ae65a90f",
+    "text": "피임약을 먹어 보니 어땠나요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q27": {
+    "source": "a5b20020",
+    "text": "피임 임플란트를 사용해 보니 어땠나요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q28": {
+    "source": "45cbcab2",
+    "text": "자궁 내 장치를 사용해 보니 어땠나요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q29": {
+    "source": "9bca0c7a",
+    "text": "불임 시술은 어땠나요?",
+    "draft": true
+  },
+  "familyPlanning.questions.q30": {
+    "source": "f9349fbd",
+    "text": "다음 중 해당하는 것이 있나요? (해당하는 것을 모두 고르세요)",
+    "draft": true
+  },
+  "familyPlanning.questions.q31": {
+    "source": "9c1a9ee9",
+    "text": "편두통이 오기 전에 다음 중 겪은 적이 있나요? (해당하는 것을 모두 고르세요)",
+    "draft": true
+  },
+  "familyPlanning.scale.careALot": {
+    "source": "0a3db04b",
+    "text": "아주 중요해요",
+    "draft": true
+  },
+  "familyPlanning.scale.careALittle": {
+    "source": "8b6c2865",
+    "text": "조금 중요해요",
+    "draft": true
+  },
+  "familyPlanning.scale.dontCare": {
+    "source": "39f81be0",
+    "text": "상관없어요",
+    "draft": true
+  },
+  "familyPlanning.scale.loveIt": {
+    "source": "f77124c3",
+    "text": "아주 좋아요",
+    "draft": true
+  },
+  "familyPlanning.scale.fineEitherWay": {
+    "source": "f389d8eb",
+    "text": "어느 쪽이든 괜찮아요",
+    "draft": true
+  },
+  "familyPlanning.scale.bothersMe": {
+    "source": "d797e8f9",
+    "text": "조금 신경 쓰여요",
+    "draft": true
+  },
+  "familyPlanning.scale.dontWantIt": {
+    "source": "7d0fb6da",
+    "text": "원하지 않아요",
+    "draft": true
+  },
+  "familyPlanning.scale.likedIt": {
+    "source": "20cdd216",
+    "text": "좋았어요",
+    "draft": true
+  },
+  "familyPlanning.scale.itWasOk": {
+    "source": "d715d7c0",
+    "text": "괜찮았어요",
+    "draft": true
+  },
+  "familyPlanning.scale.didntLikeIt": {
+    "source": "6fa604b8",
+    "text": "싫었어요",
+    "draft": true
+  },
+  "familyPlanning.methods.internalCondom": {
+    "source": "2ddf3be4",
+    "text": "여성용 콘돔",
+    "draft": true
+  },
+  "familyPlanning.methods.maleCondom": {
+    "source": "49be8b95",
+    "text": "남성용 콘돔",
+    "draft": true
+  },
+  "familyPlanning.methods.pill": {
+    "source": "92d2eb2a",
+    "text": "피임약",
+    "draft": true
+  },
+  "familyPlanning.methods.injection": {
+    "source": "b5a7b496",
+    "text": "피임 주사",
+    "draft": true
+  },
+  "familyPlanning.methods.implant": {
+    "source": "2b6b77ab",
+    "text": "피임 임플란트",
+    "draft": true
+  },
+  "familyPlanning.methods.iud": {
+    "source": "6f501974",
+    "text": "자궁 내 장치",
+    "draft": true
+  },
+  "familyPlanning.methods.sterilization": {
+    "source": "8deb8827",
+    "text": "불임 시술",
+    "draft": true
+  },
+  "familyPlanning.methods.never": {
+    "source": "7235955b",
+    "text": "사용해 본 방법이 없어요",
+    "draft": true
+  },
+  "familyPlanning.conditions.bloodClots": {
+    "source": "5a9656bf",
+    "text": "혈전",
+    "draft": true
+  },
+  "familyPlanning.conditions.highBloodPressure": {
+    "source": "dccf72d9",
+    "text": "고혈압",
+    "draft": true
+  },
+  "familyPlanning.conditions.over35": {
+    "source": "781feeb7",
+    "text": "35세 이상",
+    "draft": true
+  },
+  "familyPlanning.conditions.smoker": {
+    "source": "119096d2",
+    "text": "흡연자",
+    "draft": true
+  },
+  "familyPlanning.conditions.migraines": {
+    "source": "e18c7146",
+    "text": "편두통",
+    "draft": true
+  },
+  "familyPlanning.conditions.none": {
+    "source": "161f67ca",
+    "text": "해당 없음",
+    "draft": true
+  },
+  "familyPlanning.migraineSigns.brightLights": {
+    "source": "6d989177",
+    "text": "눈앞에 밝은 빛이 보임",
+    "draft": true
+  },
+  "familyPlanning.migraineSigns.spots": {
+    "source": "c6cb4f59",
+    "text": "시야에 점이 보임",
+    "draft": true
+  },
+  "familyPlanning.migraineSigns.numbness": {
+    "source": "0142848e",
+    "text": "저림이나 따끔거림",
+    "draft": true
+  },
+  "familyPlanning.migraineSigns.speaking": {
+    "source": "30579784",
+    "text": "말하기 어려움",
+    "draft": true
+  },
+  "familyPlanning.migraineSigns.weakness": {
+    "source": "f3e0689e",
+    "text": "힘이 빠짐",
+    "draft": true
+  },
+  "familyPlanning.migraineSigns.none": {
+    "source": "161f67ca",
+    "text": "해당 없음",
+    "draft": true
+  },
+  "familyPlanning.summary.title": {
+    "source": "4a2c30b7",
+    "text": "나의 가족계획 요약",
+    "draft": true
+  },
+  "familyPlanning.summary.intro": {
+    "source": "d4a6c10b",
+    "text": "알려 주신 정보를 요약했어요.",
+    "draft": true
+  },
+  "familyPlanning.summary.youSaid": {
+    "source": "787cf845",
+    "text": "내 답",
+    "draft": true
+  },
+  "familyPlanning.summary.groups.pregnancy": {
+    "source": "fc18e3ce",
+    "text": "임신 예방",
+    "draft": true
+  },
+  "familyPlanning.summary.groups.frequency": {
+    "source": "c77351a9",
+    "text": "사용 빈도",
+    "draft": true
+  },
+  "familyPlanning.summary.groups.howUsed": {
+    "source": "c7ee9e10",
+    "text": "사용 방식",
+    "draft": true
+  },
+  "familyPlanning.summary.groups.changes": {
+    "source": "bbd4b6a8",
+    "text": "몸의 변화",
+    "draft": true
+  },
+  "familyPlanning.summary.groups.pastMethods": {
+    "source": "d66168cf",
+    "text": "사용해 본 방법",
+    "draft": true
+  },
+  "familyPlanning.summary.groups.providerConcerns": {
+    "source": "c7683f33",
+    "text": "의료진과 상의할 점",
+    "draft": true
+  },
+  "familyPlanning.summary.startOver": {
+    "source": "09d37c7e",
+    "text": "처음부터 다시",
+    "draft": true
+  },
+  "familyPlanning.summary.mainMenu": {
+    "source": "0d868c79",
+    "text": "메인 메뉴로 돌아가기",
     "draft": true
   }
 }

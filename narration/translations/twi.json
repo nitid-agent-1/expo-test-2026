@@ -69,19 +69,389 @@
     "text": "Paw mmuaeɛ a ɛfa wo ho yie. Mia mmuaeɛ bi so na tie sɛ wɔkenkan bio. Sɛ woasiesie wo ho a, mia «Next» so.",
     "draft": true
   },
-  "familyPlanning.done.title": {
-    "source": "3afdda2c",
-    "text": "Meda wo ase!",
+  "familyPlanning.intro.title": {
+    "source": "c71cabe0",
+    "text": "Afei yɛpɛ sɛ yebisa wo nsɛmmisa kakra...",
     "draft": true
   },
-  "familyPlanning.done.body": {
-    "source": "7a0d18c1",
-    "text": "Nsɛmmisa foforɔ reba nnansa yi ara.",
+  "familyPlanning.intro.body": {
+    "source": "e0ab6b5e",
+    "text": "Ɔfa yi bɛboa wo ma woahu nea ɛho hia wo wɔ w’abusua nhyehyɛe kwan ho. Sɛ wodwene nea ɛho hia wo ho a, wubehu kwan a ɛfata wo yiye.",
     "draft": true
   },
-  "familyPlanning.done.backHome": {
-    "source": "eec78426",
-    "text": "San kɔ Fie",
+  "familyPlanning.intro.soundQuestion": {
+    "source": "236ff599",
+    "text": "Wopɛ sɛ yɛkenkan nsɛmmisa ne mmuae no den ma wo?",
+    "draft": true
+  },
+  "familyPlanning.intro.soundOff": {
+    "source": "4adcbeb2",
+    "text": "Daabi, dum nne no",
+    "draft": true
+  },
+  "familyPlanning.intro.soundOn": {
+    "source": "97a4aa6a",
+    "text": "Aane, sɔ nne no",
+    "draft": true
+  },
+  "familyPlanning.intro.time": {
+    "source": "76d5d6af",
+    "text": "Ɛrenni simma anum mpo.",
+    "draft": true
+  },
+  "familyPlanning.questions.q3": {
+    "source": "e7611a6f",
+    "text": "Ɛho hia wo sɛnea wode wo kwan no di dwuma mpɛn dodow? (sɛ nhwɛso no, da biara, bosome biara, mfe anum biara)",
+    "draft": true
+  },
+  "familyPlanning.questions.q4": {
+    "source": "ca7fd4bc",
+    "text": "Ɛte wo dɛn sɛ wode kwan bɛdi dwuma bere biara a wo ne obi bɛda?",
+    "draft": true
+  },
+  "familyPlanning.questions.q5": {
+    "source": "7774cd70",
+    "text": "Ɛte wo dɛn sɛ wode kwan bɛdi dwuma da biara?",
+    "draft": true
+  },
+  "familyPlanning.questions.q6": {
+    "source": "845c657f",
+    "text": "Ɛte wo dɛn sɛ wode kwan bɛdi dwuma bosome baako anaa abiɛsa biara?",
+    "draft": true
+  },
+  "familyPlanning.questions.q7": {
+    "source": "0db60d18",
+    "text": "Ɛte wo dɛn sɛ wode kwan bɛdi dwuma afe biara anaa nea ɛboro saa?",
+    "draft": true
+  },
+  "familyPlanning.questions.q8": {
+    "source": "54f787ce",
+    "text": "Ɛte wo dɛn sɛ wode awo-si akwan a ɛtena hɔ daa bɛdi dwuma?",
+    "draft": true
+  },
+  "familyPlanning.questions.q9": {
+    "source": "a03cc3f3",
+    "text": "Ɛho hia wo sɛnea wɔde kwan no di dwuma? (sɛ nhwɛso no, wɔmene, wɔde hyɛ awotwaa mu, anaa paane)",
+    "draft": true
+  },
+  "familyPlanning.questions.q10": {
+    "source": "4f5fb87a",
+    "text": "Ɛte wo dɛn sɛ wode kwan a wɔmene bɛdi dwuma?",
+    "draft": true
+  },
+  "familyPlanning.questions.q11": {
+    "source": "5be0230c",
+    "text": "Ɛte wo dɛn sɛ wode paane kwan bɛdi dwuma?",
+    "draft": true
+  },
+  "familyPlanning.questions.q12": {
+    "source": "2a81f21f",
+    "text": "Ɛte wo dɛn sɛ wɔde kwan bɛhyɛ w’awotwaa mu?",
+    "draft": true
+  },
+  "familyPlanning.questions.q13": {
+    "source": "ffd6567f",
+    "text": "Ɛte wo dɛn sɛ wɔde kwan bɛhyɛ wo basa honam ase?",
+    "draft": true
+  },
+  "familyPlanning.questions.q14": {
+    "source": "24adedae",
+    "text": "Ɛte wo dɛn sɛ kwan bi bɛtwa anaa asiw wo ntini a ɛfa awo ho?",
+    "draft": true
+  },
+  "familyPlanning.questions.q15": {
+    "source": "14d4e341",
+    "text": "Ɛte wo dɛn wɔ mogya kakra anaa bosome mogya a ɛnkɔ pɛpɛɛpɛ ho?",
+    "draft": true
+  },
+  "familyPlanning.questions.q16": {
+    "source": "b92e10e1",
+    "text": "Ɛte wo dɛn sɛ wonhu wo bosome mogya?",
+    "draft": true
+  },
+  "familyPlanning.questions.q17": {
+    "source": "f50c5420",
+    "text": "Ɛte wo dɛn wɔ bosome mogya pii anaa bosome yaw a ɛyɛ den ho?",
+    "draft": true
+  },
+  "familyPlanning.questions.q18": {
+    "source": "b6012081",
+    "text": "Ɛte wo dɛn sɛ wo mu bɛyɛ duru?",
+    "draft": true
+  },
+  "familyPlanning.questions.q19": {
+    "source": "e6b5ce93",
+    "text": "Ɛte wo dɛn sɛ nkuku a ɛba w’anim so bɛtew so?",
+    "draft": true
+  },
+  "familyPlanning.questions.q20": {
+    "source": "d28901e9",
+    "text": "Ɛte wo dɛn sɛ bosome yaw bɛtew so?",
+    "draft": true
+  },
+  "familyPlanning.questions.q21": {
+    "source": "62cb0b98",
+    "text": "Ɛte wo dɛn sɛ bosome mogya bɛtew so?",
+    "draft": true
+  },
+  "familyPlanning.questions.q22": {
+    "source": "95beaf03",
+    "text": "Yɛsrɛ wo, yi akwan a woade adi dwuma pɛn nyinaa wɔ ase ha.",
+    "draft": true
+  },
+  "familyPlanning.questions.q22Subtitle": {
+    "source": "2d9bb5d5",
+    "text": "Ɛboa sɛ yebehu akwan a woade adi dwuma pɛn, ne sɛnea na ɛte wo.",
+    "draft": true
+  },
+  "familyPlanning.questions.q23": {
+    "source": "f57695ed",
+    "text": "Na ɛte wo dɛn bere a wode mmaa kɔndɔm dii dwuma?",
+    "draft": true
+  },
+  "familyPlanning.questions.q24": {
+    "source": "25360364",
+    "text": "Na ɛte wo dɛn bere a wode mmarima kɔndɔm dii dwuma?",
+    "draft": true
+  },
+  "familyPlanning.questions.q25": {
+    "source": "ee04ad89",
+    "text": "Na ɛte wo dɛn bere a wɔwɔɔ wo paane no?",
+    "draft": true
+  },
+  "familyPlanning.questions.q26": {
+    "source": "ae65a90f",
+    "text": "Na ɛte wo dɛn bere a womenee nnuru no?",
+    "draft": true
+  },
+  "familyPlanning.questions.q27": {
+    "source": "a5b20020",
+    "text": "Na ɛte wo dɛn bere a wode implant no dii dwuma?",
+    "draft": true
+  },
+  "familyPlanning.questions.q28": {
+    "source": "45cbcab2",
+    "text": "Na ɛte wo dɛn bere a wode IUD dii dwuma?",
+    "draft": true
+  },
+  "familyPlanning.questions.q29": {
+    "source": "9bca0c7a",
+    "text": "Na ɛte wo dɛn wɔ awo-si oprehyɛn no ho?",
+    "draft": true
+  },
+  "familyPlanning.questions.q30": {
+    "source": "f9349fbd",
+    "text": "Eyinom mu bi fa wo ho? (Yi nea ɛfa wo ho nyinaa)",
+    "draft": true
+  },
+  "familyPlanning.questions.q31": {
+    "source": "9c1a9ee9",
+    "text": "Wo ti pae a ɛyɛ den no ansa na aba no, woahu eyinom mu bi pɛn? (Yi nea ɛfa wo ho nyinaa)",
+    "draft": true
+  },
+  "familyPlanning.scale.careALot": {
+    "source": "0a3db04b",
+    "text": "Ɛho hia me paa",
+    "draft": true
+  },
+  "familyPlanning.scale.careALittle": {
+    "source": "8b6c2865",
+    "text": "Ɛho hia me kakra",
+    "draft": true
+  },
+  "familyPlanning.scale.dontCare": {
+    "source": "39f81be0",
+    "text": "Ɛho nhia me",
+    "draft": true
+  },
+  "familyPlanning.scale.loveIt": {
+    "source": "f77124c3",
+    "text": "Mepɛ paa",
+    "draft": true
+  },
+  "familyPlanning.scale.fineEitherWay": {
+    "source": "f389d8eb",
+    "text": "Biara yɛ",
+    "draft": true
+  },
+  "familyPlanning.scale.bothersMe": {
+    "source": "d797e8f9",
+    "text": "Ɛhaw me kakra",
+    "draft": true
+  },
+  "familyPlanning.scale.dontWantIt": {
+    "source": "7d0fb6da",
+    "text": "Mempɛ",
+    "draft": true
+  },
+  "familyPlanning.scale.likedIt": {
+    "source": "20cdd216",
+    "text": "Na mepɛ",
+    "draft": true
+  },
+  "familyPlanning.scale.itWasOk": {
+    "source": "d715d7c0",
+    "text": "Na ɛyɛ",
+    "draft": true
+  },
+  "familyPlanning.scale.didntLikeIt": {
+    "source": "6fa604b8",
+    "text": "Na mempɛ",
+    "draft": true
+  },
+  "familyPlanning.methods.internalCondom": {
+    "source": "2ddf3be4",
+    "text": "Mmaa kɔndɔm",
+    "draft": true
+  },
+  "familyPlanning.methods.maleCondom": {
+    "source": "49be8b95",
+    "text": "Mmarima kɔndɔm",
+    "draft": true
+  },
+  "familyPlanning.methods.pill": {
+    "source": "92d2eb2a",
+    "text": "Nnuru a wɔmene",
+    "draft": true
+  },
+  "familyPlanning.methods.injection": {
+    "source": "b5a7b496",
+    "text": "Paane",
+    "draft": true
+  },
+  "familyPlanning.methods.implant": {
+    "source": "2b6b77ab",
+    "text": "Implant",
+    "draft": true
+  },
+  "familyPlanning.methods.iud": {
+    "source": "6f501974",
+    "text": "IUD",
+    "draft": true
+  },
+  "familyPlanning.methods.sterilization": {
+    "source": "8deb8827",
+    "text": "Awo-si oprehyɛn",
+    "draft": true
+  },
+  "familyPlanning.methods.never": {
+    "source": "7235955b",
+    "text": "Mmfa kwan biara nnii dwuma pɛn",
+    "draft": true
+  },
+  "familyPlanning.conditions.bloodClots": {
+    "source": "5a9656bf",
+    "text": "Mogya a ɛkyekyere",
+    "draft": true
+  },
+  "familyPlanning.conditions.highBloodPressure": {
+    "source": "dccf72d9",
+    "text": "Mogya mmoroso",
+    "draft": true
+  },
+  "familyPlanning.conditions.over35": {
+    "source": "781feeb7",
+    "text": "Mfe aduasa anum ne nea ɛboro saa",
+    "draft": true
+  },
+  "familyPlanning.conditions.smoker": {
+    "source": "119096d2",
+    "text": "Menom sigaret",
+    "draft": true
+  },
+  "familyPlanning.conditions.migraines": {
+    "source": "e18c7146",
+    "text": "Ti pae a ɛyɛ den",
+    "draft": true
+  },
+  "familyPlanning.conditions.none": {
+    "source": "161f67ca",
+    "text": "Eyinom mu biara nni hɔ",
+    "draft": true
+  },
+  "familyPlanning.migraineSigns.brightLights": {
+    "source": "6d989177",
+    "text": "Hann a ɛhyerɛn w’ani mu",
+    "draft": true
+  },
+  "familyPlanning.migraineSigns.spots": {
+    "source": "c6cb4f59",
+    "text": "Nsensanee wɔ w’ani mu",
+    "draft": true
+  },
+  "familyPlanning.migraineSigns.numbness": {
+    "source": "0142848e",
+    "text": "Honam a ɛwu anaa ɛkeka",
+    "draft": true
+  },
+  "familyPlanning.migraineSigns.speaking": {
+    "source": "30579784",
+    "text": "Ɛyɛ den sɛ wobɛkasa",
+    "draft": true
+  },
+  "familyPlanning.migraineSigns.weakness": {
+    "source": "f3e0689e",
+    "text": "Mmerɛwyɛ",
+    "draft": true
+  },
+  "familyPlanning.migraineSigns.none": {
+    "source": "161f67ca",
+    "text": "Eyinom mu biara nni hɔ",
+    "draft": true
+  },
+  "familyPlanning.summary.title": {
+    "source": "4a2c30b7",
+    "text": "W’abusua nhyehyɛe ho nsɛm tiawa",
+    "draft": true
+  },
+  "familyPlanning.summary.intro": {
+    "source": "d4a6c10b",
+    "text": "Nsɛm a wode kyɛɛ yɛn no tiawa ni.",
+    "draft": true
+  },
+  "familyPlanning.summary.youSaid": {
+    "source": "787cf845",
+    "text": "Wokae sɛ",
+    "draft": true
+  },
+  "familyPlanning.summary.groups.pregnancy": {
+    "source": "fc18e3ce",
+    "text": "Nyinsɛn ho banbɔ",
+    "draft": true
+  },
+  "familyPlanning.summary.groups.frequency": {
+    "source": "c77351a9",
+    "text": "Mpɛn dodow a wode di dwuma",
+    "draft": true
+  },
+  "familyPlanning.summary.groups.howUsed": {
+    "source": "c7ee9e10",
+    "text": "Sɛnea wɔde kwan no di dwuma",
+    "draft": true
+  },
+  "familyPlanning.summary.groups.changes": {
+    "source": "bbd4b6a8",
+    "text": "Nsakrae",
+    "draft": true
+  },
+  "familyPlanning.summary.groups.pastMethods": {
+    "source": "d66168cf",
+    "text": "Akwan a woade adi dwuma",
+    "draft": true
+  },
+  "familyPlanning.summary.groups.providerConcerns": {
+    "source": "c7683f33",
+    "text": "Nsɛm a ɛsɛ sɛ wo ne ayaresafo ka ho asɛm",
+    "draft": true
+  },
+  "familyPlanning.summary.startOver": {
+    "source": "09d37c7e",
+    "text": "Hyɛ aseɛ bio",
+    "draft": true
+  },
+  "familyPlanning.summary.mainMenu": {
+    "source": "0d868c79",
+    "text": "San kɔ fie",
     "draft": true
   }
 }

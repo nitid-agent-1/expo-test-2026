@@ -69,19 +69,389 @@
     "text": "Elige la respuesta que mejor se ajuste a ti. Toca una respuesta para volver a escucharla en voz alta. Cuando estés lista, toca el botón «Next».",
     "draft": true
   },
-  "familyPlanning.done.title": {
-    "source": "3afdda2c",
-    "text": "¡Gracias!",
+  "familyPlanning.intro.title": {
+    "source": "c71cabe0",
+    "text": "Ahora nos gustaría hacerte algunas preguntas...",
     "draft": true
   },
-  "familyPlanning.done.body": {
-    "source": "7a0d18c1",
-    "text": "Pronto habrá más preguntas.",
+  "familyPlanning.intro.body": {
+    "source": "e0ab6b5e",
+    "text": "Esta sección te ayudará a identificar lo que es importante para ti en tu método de planificación familiar. Al pensar en lo que te importa, podrás encontrar el método que mejor se adapte a ti.",
     "draft": true
   },
-  "familyPlanning.done.backHome": {
-    "source": "eec78426",
-    "text": "Volver al inicio",
+  "familyPlanning.intro.soundQuestion": {
+    "source": "236ff599",
+    "text": "¿Quieres que las preguntas y respuestas se lean en voz alta automáticamente?",
+    "draft": true
+  },
+  "familyPlanning.intro.soundOff": {
+    "source": "4adcbeb2",
+    "text": "No, sin sonido",
+    "draft": true
+  },
+  "familyPlanning.intro.soundOn": {
+    "source": "97a4aa6a",
+    "text": "Sí, con sonido",
+    "draft": true
+  },
+  "familyPlanning.intro.time": {
+    "source": "76d5d6af",
+    "text": "Esto tomará menos de 5 minutos.",
+    "draft": true
+  },
+  "familyPlanning.questions.q3": {
+    "source": "e7611a6f",
+    "text": "¿Te importa con qué frecuencia usas tu método? (por ejemplo, todos los días, cada mes, cada 5 años)",
+    "draft": true
+  },
+  "familyPlanning.questions.q4": {
+    "source": "ca7fd4bc",
+    "text": "¿Qué opinas de usar un método cada vez que tienes relaciones sexuales?",
+    "draft": true
+  },
+  "familyPlanning.questions.q5": {
+    "source": "7774cd70",
+    "text": "¿Qué opinas de usar un método todos los días?",
+    "draft": true
+  },
+  "familyPlanning.questions.q6": {
+    "source": "845c657f",
+    "text": "¿Qué opinas de usar un método cada 1 o 3 meses?",
+    "draft": true
+  },
+  "familyPlanning.questions.q7": {
+    "source": "0db60d18",
+    "text": "¿Qué opinas de usar un método cada año o con menos frecuencia?",
+    "draft": true
+  },
+  "familyPlanning.questions.q8": {
+    "source": "54f787ce",
+    "text": "¿Qué opinas de usar métodos anticonceptivos permanentes?",
+    "draft": true
+  },
+  "familyPlanning.questions.q9": {
+    "source": "a03cc3f3",
+    "text": "¿Cuánto te importa cómo se usa el método? (por ejemplo, por la boca, en el útero, con una inyección)",
+    "draft": true
+  },
+  "familyPlanning.questions.q10": {
+    "source": "4f5fb87a",
+    "text": "¿Qué opinas de usar un método por la boca?",
+    "draft": true
+  },
+  "familyPlanning.questions.q11": {
+    "source": "5be0230c",
+    "text": "¿Qué opinas de usar un método inyectable?",
+    "draft": true
+  },
+  "familyPlanning.questions.q12": {
+    "source": "2a81f21f",
+    "text": "¿Qué opinas de que te coloquen un método en el útero?",
+    "draft": true
+  },
+  "familyPlanning.questions.q13": {
+    "source": "ffd6567f",
+    "text": "¿Qué opinas de usar un método colocado bajo la piel del brazo?",
+    "draft": true
+  },
+  "familyPlanning.questions.q14": {
+    "source": "24adedae",
+    "text": "¿Qué opinas de un método que corta o bloquea las trompas?",
+    "draft": true
+  },
+  "familyPlanning.questions.q15": {
+    "source": "14d4e341",
+    "text": "¿Qué opinas del manchado o del sangrado irregular?",
+    "draft": true
+  },
+  "familyPlanning.questions.q16": {
+    "source": "b92e10e1",
+    "text": "¿Qué opinas de no tener tu sangrado?",
+    "draft": true
+  },
+  "familyPlanning.questions.q17": {
+    "source": "f50c5420",
+    "text": "¿Qué opinas de un sangrado más abundante o más dolor menstrual?",
+    "draft": true
+  },
+  "familyPlanning.questions.q18": {
+    "source": "b6012081",
+    "text": "¿Qué opinas del aumento de peso?",
+    "draft": true
+  },
+  "familyPlanning.questions.q19": {
+    "source": "e6b5ce93",
+    "text": "¿Qué opinas de tener menos granos?",
+    "draft": true
+  },
+  "familyPlanning.questions.q20": {
+    "source": "d28901e9",
+    "text": "¿Qué opinas de tener menos dolor menstrual?",
+    "draft": true
+  },
+  "familyPlanning.questions.q21": {
+    "source": "62cb0b98",
+    "text": "¿Qué opinas de tener menos sangrado menstrual?",
+    "draft": true
+  },
+  "familyPlanning.questions.q22": {
+    "source": "95beaf03",
+    "text": "Selecciona abajo todos los métodos que hayas usado en el pasado.",
+    "draft": true
+  },
+  "familyPlanning.questions.q22Subtitle": {
+    "source": "2d9bb5d5",
+    "text": "Es útil saber qué métodos has usado en el pasado y cómo te sentiste con ellos.",
+    "draft": true
+  },
+  "familyPlanning.questions.q23": {
+    "source": "f57695ed",
+    "text": "¿Cómo te sentiste al usar un condón interno?",
+    "draft": true
+  },
+  "familyPlanning.questions.q24": {
+    "source": "25360364",
+    "text": "¿Cómo te sentiste al usar un condón masculino?",
+    "draft": true
+  },
+  "familyPlanning.questions.q25": {
+    "source": "ee04ad89",
+    "text": "¿Cómo te sentiste al recibir la inyección?",
+    "draft": true
+  },
+  "familyPlanning.questions.q26": {
+    "source": "ae65a90f",
+    "text": "¿Cómo te sentiste al tomar la píldora?",
+    "draft": true
+  },
+  "familyPlanning.questions.q27": {
+    "source": "a5b20020",
+    "text": "¿Cómo te sentiste al usar el implante?",
+    "draft": true
+  },
+  "familyPlanning.questions.q28": {
+    "source": "45cbcab2",
+    "text": "¿Cómo te sentiste al usar un DIU?",
+    "draft": true
+  },
+  "familyPlanning.questions.q29": {
+    "source": "9bca0c7a",
+    "text": "¿Cómo te sentiste con la esterilización?",
+    "draft": true
+  },
+  "familyPlanning.questions.q30": {
+    "source": "f9349fbd",
+    "text": "¿Te aplica alguno de los siguientes? (Marca todos los que correspondan)",
+    "draft": true
+  },
+  "familyPlanning.questions.q31": {
+    "source": "9c1a9ee9",
+    "text": "¿Alguna vez has tenido alguno de los siguientes antes de una migraña? (Marca todos los que correspondan)",
+    "draft": true
+  },
+  "familyPlanning.scale.careALot": {
+    "source": "0a3db04b",
+    "text": "Me importa mucho",
+    "draft": true
+  },
+  "familyPlanning.scale.careALittle": {
+    "source": "8b6c2865",
+    "text": "Me importa un poco",
+    "draft": true
+  },
+  "familyPlanning.scale.dontCare": {
+    "source": "39f81be0",
+    "text": "No me importa",
+    "draft": true
+  },
+  "familyPlanning.scale.loveIt": {
+    "source": "f77124c3",
+    "text": "Me encanta",
+    "draft": true
+  },
+  "familyPlanning.scale.fineEitherWay": {
+    "source": "f389d8eb",
+    "text": "Me da igual",
+    "draft": true
+  },
+  "familyPlanning.scale.bothersMe": {
+    "source": "d797e8f9",
+    "text": "Me molesta un poco",
+    "draft": true
+  },
+  "familyPlanning.scale.dontWantIt": {
+    "source": "7d0fb6da",
+    "text": "No lo quiero",
+    "draft": true
+  },
+  "familyPlanning.scale.likedIt": {
+    "source": "20cdd216",
+    "text": "Me gustó",
+    "draft": true
+  },
+  "familyPlanning.scale.itWasOk": {
+    "source": "d715d7c0",
+    "text": "Estuvo bien",
+    "draft": true
+  },
+  "familyPlanning.scale.didntLikeIt": {
+    "source": "6fa604b8",
+    "text": "No me gustó",
+    "draft": true
+  },
+  "familyPlanning.methods.internalCondom": {
+    "source": "2ddf3be4",
+    "text": "Condón interno",
+    "draft": true
+  },
+  "familyPlanning.methods.maleCondom": {
+    "source": "49be8b95",
+    "text": "Condón masculino",
+    "draft": true
+  },
+  "familyPlanning.methods.pill": {
+    "source": "92d2eb2a",
+    "text": "La píldora",
+    "draft": true
+  },
+  "familyPlanning.methods.injection": {
+    "source": "b5a7b496",
+    "text": "La inyección",
+    "draft": true
+  },
+  "familyPlanning.methods.implant": {
+    "source": "2b6b77ab",
+    "text": "El implante",
+    "draft": true
+  },
+  "familyPlanning.methods.iud": {
+    "source": "6f501974",
+    "text": "DIU",
+    "draft": true
+  },
+  "familyPlanning.methods.sterilization": {
+    "source": "8deb8827",
+    "text": "Esterilización",
+    "draft": true
+  },
+  "familyPlanning.methods.never": {
+    "source": "7235955b",
+    "text": "Nunca he usado un método",
+    "draft": true
+  },
+  "familyPlanning.conditions.bloodClots": {
+    "source": "5a9656bf",
+    "text": "Coágulos de sangre",
+    "draft": true
+  },
+  "familyPlanning.conditions.highBloodPressure": {
+    "source": "dccf72d9",
+    "text": "Presión arterial alta",
+    "draft": true
+  },
+  "familyPlanning.conditions.over35": {
+    "source": "781feeb7",
+    "text": "Mayor de 35 años",
+    "draft": true
+  },
+  "familyPlanning.conditions.smoker": {
+    "source": "119096d2",
+    "text": "Fumadora",
+    "draft": true
+  },
+  "familyPlanning.conditions.migraines": {
+    "source": "e18c7146",
+    "text": "Migrañas",
+    "draft": true
+  },
+  "familyPlanning.conditions.none": {
+    "source": "161f67ca",
+    "text": "Ninguno de estos",
+    "draft": true
+  },
+  "familyPlanning.migraineSigns.brightLights": {
+    "source": "6d989177",
+    "text": "Luces brillantes en los ojos",
+    "draft": true
+  },
+  "familyPlanning.migraineSigns.spots": {
+    "source": "c6cb4f59",
+    "text": "Manchas en la vista",
+    "draft": true
+  },
+  "familyPlanning.migraineSigns.numbness": {
+    "source": "0142848e",
+    "text": "Entumecimiento u hormigueo",
+    "draft": true
+  },
+  "familyPlanning.migraineSigns.speaking": {
+    "source": "30579784",
+    "text": "Problemas para hablar",
+    "draft": true
+  },
+  "familyPlanning.migraineSigns.weakness": {
+    "source": "f3e0689e",
+    "text": "Debilidad",
+    "draft": true
+  },
+  "familyPlanning.migraineSigns.none": {
+    "source": "161f67ca",
+    "text": "Ninguno de estos",
+    "draft": true
+  },
+  "familyPlanning.summary.title": {
+    "source": "4a2c30b7",
+    "text": "Resumen de tu planificación familiar",
+    "draft": true
+  },
+  "familyPlanning.summary.intro": {
+    "source": "d4a6c10b",
+    "text": "Este es un resumen de la información que compartiste con nosotros.",
+    "draft": true
+  },
+  "familyPlanning.summary.youSaid": {
+    "source": "787cf845",
+    "text": "Dijiste",
+    "draft": true
+  },
+  "familyPlanning.summary.groups.pregnancy": {
+    "source": "fc18e3ce",
+    "text": "Prevención del embarazo",
+    "draft": true
+  },
+  "familyPlanning.summary.groups.frequency": {
+    "source": "c77351a9",
+    "text": "Con qué frecuencia lo usas",
+    "draft": true
+  },
+  "familyPlanning.summary.groups.howUsed": {
+    "source": "c7ee9e10",
+    "text": "Cómo se usa el método",
+    "draft": true
+  },
+  "familyPlanning.summary.groups.changes": {
+    "source": "bbd4b6a8",
+    "text": "Cambios",
+    "draft": true
+  },
+  "familyPlanning.summary.groups.pastMethods": {
+    "source": "d66168cf",
+    "text": "Métodos que has usado",
+    "draft": true
+  },
+  "familyPlanning.summary.groups.providerConcerns": {
+    "source": "c7683f33",
+    "text": "Temas para el personal de salud",
+    "draft": true
+  },
+  "familyPlanning.summary.startOver": {
+    "source": "09d37c7e",
+    "text": "Empezar de nuevo",
+    "draft": true
+  },
+  "familyPlanning.summary.mainMenu": {
+    "source": "0d868c79",
+    "text": "Volver al menú principal",
     "draft": true
   }
 }

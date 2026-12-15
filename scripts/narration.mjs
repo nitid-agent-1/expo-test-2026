@@ -121,7 +121,16 @@ const CONTEXT = [
   ['familyPlanning.answers.', 'My Family Planning, question 1: an answer (also replayed when tapped)'],
   ['familyPlanning.tapHint', 'My Family Planning question screens: instruction below the answers'],
   ['familyPlanning.help.', 'My Family Planning Help sheet'],
-  ['familyPlanning.done.', 'My Family Planning, Thank-you screen'],
+  ['familyPlanning.intro.', 'My Family Planning, intro screen before question 1'],
+  ['familyPlanning.questions.q22Subtitle', 'My Family Planning, question 22: text under the question'],
+  ['familyPlanning.questions.', 'My Family Planning: a question (heading of its screen; also read on the summary)'],
+  ['familyPlanning.scale.', 'My Family Planning: an answer used by several questions (also replayed when tapped, and read on the summary after "You said")'],
+  ['familyPlanning.methods.', 'My Family Planning, question 22: a birth control method under its picture (also read on the summary)'],
+  ['familyPlanning.conditions.', 'My Family Planning, question 30: a health condition (check all that apply)'],
+  ['familyPlanning.migraineSigns.', 'My Family Planning, question 31: a migraine warning sign (check all that apply)'],
+  ['familyPlanning.summary.youSaid', 'Summary screen: said between a question and the answer given, e.g. question, "You said", answer'],
+  ['familyPlanning.summary.groups.', 'Summary screen: heading of a group of answers'],
+  ['familyPlanning.summary.', 'Summary screen'],
   ['familyPlanning.', 'My Family Planning, question 1'],
 ];
 const whereHeard = (key) => CONTEXT.find(([prefix]) => key === prefix || key.startsWith(prefix))?.[1] ?? '';

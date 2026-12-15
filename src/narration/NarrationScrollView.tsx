@@ -60,7 +60,9 @@ export function NarrationScrollView({ children, style, contentContainerStyle, no
   };
 
   const onScroll = useCallback((e: NativeSyntheticEvent<NativeScrollEvent>) => {
-    const { contentOffset, contentInset } = e.nativeEvent;
+    const { contentOffset } = e.nativeEvent;
+    // iOS always reports contentInset; web and Android may not.
+    const contentInset = e.nativeEvent.contentInset ?? { top: 0, bottom: 0, left: 0, right: 0 };
     insets.current = { top: contentInset.top, bottom: contentInset.bottom };
     const next = contentOffset.y + contentInset.top;
     const previous = scrolledBy.current;

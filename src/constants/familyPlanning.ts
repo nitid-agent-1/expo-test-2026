@@ -1,7 +1,5 @@
 import { useWindowDimensions } from 'react-native';
 
-import { copy } from '@/copy';
-
 /** Colours and type for the My Family Planning branch, taken from the Figma export. */
 export const fp = {
   green: '#00672D',
@@ -28,25 +26,6 @@ export const fp = {
     bold: 'Poppins_700Bold',
   },
 } as const;
-
-/** Stable answer ids for "When do you think you might want to get pregnant?". */
-export const FAMILY_PLANNING_ANSWERS = ['yearOrMore', 'yearOrLess', 'never', 'notSure'] as const;
-export type FamilyPlanningAnswer = (typeof FAMILY_PLANNING_ANSWERS)[number];
-
-export const familyPlanningAnswerLabel = (id: FamilyPlanningAnswer) => copy.familyPlanning.answers[id];
-
-/** Importance answers, most to least, with how many of the three dots each fills. */
-export const IMPORTANCE_LEVELS = [
-  { id: 'veryImportant', dots: 3 },
-  { id: 'somewhatImportant', dots: 2 },
-  { id: 'notImportant', dots: 1 },
-] as const;
-export type Importance = (typeof IMPORTANCE_LEVELS)[number]['id'];
-
-export const effectivenessAnswerLabel = (id: Importance) => copy.familyPlanning.effectiveness.answers[id];
-
-/** Overall questionnaire progress shown at the bottom of each question screen. */
-export const FAMILY_PLANNING_PROGRESS = { pregnancyTiming: 5, effectiveness: 8 } as const;
 
 /**
  * Sizes for phones and for tablets. Tablet values come from the Figma tablet
@@ -107,6 +86,16 @@ const PHONE = {
   bodyText: 18,
   bodyLine: 27,
   halo: 1,
+  subhead: 16,
+  subheadLine: 24,
+  tileGap: 14,
+  tileLabel: 13,
+  tileLabelLine: 18,
+  checkbox: 22,
+  summaryCardTitle: 18,
+  summaryQuestion: 15,
+  summaryAnswer: 13,
+  summaryLink: 13,
 };
 
 const TABLET: typeof PHONE = {
@@ -162,6 +151,16 @@ const TABLET: typeof PHONE = {
   bodyText: 28,
   bodyLine: 40,
   halo: 1.6,
+  subhead: 24,
+  subheadLine: 40,
+  tileGap: 24,
+  tileLabel: 18,
+  tileLabelLine: 28,
+  checkbox: 36,
+  summaryCardTitle: 28,
+  summaryQuestion: 24,
+  summaryAnswer: 18,
+  summaryLink: 18,
 };
 
 export type FpLayout = typeof PHONE;

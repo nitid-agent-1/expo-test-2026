@@ -32,7 +32,7 @@ export default function StartScreen() {
 
   const begin = () => {
     resetAnswers();
-    router.push('/family-planning');
+    router.push('/intro');
   };
 
   const confirmReset = () =>
@@ -57,7 +57,11 @@ export default function StartScreen() {
         style={styles.scroll}
         contentContainerStyle={[
           styles.content,
-          { paddingHorizontal: L.gutter, paddingTop: L.tablet ? 85 : 40, maxWidth: L.maxContentWidth },
+          {
+            paddingHorizontal: L.gutter,
+            paddingTop: L.tablet ? 85 : 40,
+            maxWidth: L.maxContentWidth,
+          },
         ]}
         noNativeHeader>
         <NarrationSection id="start.title">
@@ -94,13 +98,19 @@ export default function StartScreen() {
             </Text>
             <Image
               source={CHEVRON}
-              style={{ width: L.chevron, height: L.chevron, transform: [{ rotate: open ? '180deg' : '0deg' }] }}
+              style={{
+                width: L.chevron,
+                height: L.chevron,
+                transform: [{ rotate: open ? '180deg' : '0deg' }],
+              }}
               contentFit="contain"
             />
           </Pressable>
 
           {open && (
-            <View style={[styles.list, { borderRadius: L.cardRadius, borderWidth: L.cardBorder }]} accessibilityRole="radiogroup">
+            <View
+              style={[styles.list, { borderRadius: L.cardRadius, borderWidth: L.cardBorder }]}
+              accessibilityRole="radiogroup">
               {LANGUAGES_WITH_AUDIO.map((l, i) => {
                 const selected = languageChosen && l.code === language;
                 return (
@@ -114,14 +124,27 @@ export default function StartScreen() {
                     }}
                     style={({ pressed }) => [
                       styles.option,
-                      { minHeight: L.tablet ? 72 : 48, paddingHorizontal: L.tablet ? 43 : 20 },
+                      {
+                        minHeight: L.tablet ? 72 : 48,
+                        paddingHorizontal: L.tablet ? 43 : 20,
+                      },
                       i > 0 && styles.optionDivider,
                       selected && styles.optionSelected,
                       pressed && styles.pressed,
                     ]}>
-                    <Text style={[styles.optionText, { fontSize: L.fieldText }, selected && styles.optionTextSelected]}>{l.name}</Text>
+                    <Text style={[styles.optionText, { fontSize: L.fieldText }, selected && styles.optionTextSelected]}>
+                      {l.name}
+                    </Text>
                     {selected && (
-                      <SymbolView name={{ ios: 'checkmark', android: 'check', web: 'check' }} size={L.tablet ? 28 : 18} tintColor={fp.white} />
+                      <SymbolView
+                        name={{
+                          ios: 'checkmark',
+                          android: 'check',
+                          web: 'check',
+                        }}
+                        size={L.tablet ? 28 : 18}
+                        tintColor={fp.white}
+                      />
                     )}
                   </Pressable>
                 );
@@ -146,7 +169,11 @@ export default function StartScreen() {
             {/* The design's backspace arrow, turned to point right. */}
             <Image
               source={ARROW}
-              style={{ width: L.buttonIcon, height: L.buttonIcon, transform: [{ rotate: '180deg' }] }}
+              style={{
+                width: L.buttonIcon,
+                height: L.buttonIcon,
+                transform: [{ rotate: '180deg' }],
+              }}
               contentFit="contain"
             />
           </Pressable>
@@ -157,7 +184,9 @@ export default function StartScreen() {
           onPress={confirmReset}
           hitSlop={10}
           style={({ pressed }) => [styles.reset, { marginTop: L.tablet ? 50 : 28 }, pressed && styles.pressed]}>
-          <Text style={[styles.resetLabel, { fontSize: L.label, lineHeight: L.labelLine }]}>{copy.familyPlanning.ui.resetApp}</Text>
+          <Text style={[styles.resetLabel, { fontSize: L.label, lineHeight: L.labelLine }]}>
+            {copy.familyPlanning.ui.resetApp}
+          </Text>
         </Pressable>
       </NarrationScrollView>
     </View>
@@ -180,15 +209,33 @@ const styles = StyleSheet.create({
   },
   fieldText: { flexShrink: 1, fontFamily: fp.font.regular, color: fp.text },
   placeholder: { color: fp.disabled },
-  list: { borderColor: fp.green, backgroundColor: fp.white, overflow: 'hidden' },
-  option: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  list: {
+    borderColor: fp.green,
+    backgroundColor: fp.white,
+    overflow: 'hidden',
+  },
+  option: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+  },
   optionDivider: { borderTopWidth: 1, borderTopColor: fp.cardFill },
   optionSelected: { backgroundColor: fp.green },
   optionText: { fontFamily: fp.font.medium, color: fp.text },
   optionTextSelected: { color: fp.white },
-  begin: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 12, backgroundColor: fp.green },
+  begin: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 12,
+    backgroundColor: fp.green,
+  },
   beginDisabled: { backgroundColor: fp.disabled },
   beginLabel: { fontFamily: fp.font.semibold, color: fp.white },
   reset: { alignSelf: 'center' },
-  resetLabel: { fontFamily: fp.font.semibold, color: fp.green, textDecorationLine: 'underline' },
+  resetLabel: {
+    fontFamily: fp.font.semibold,
+    color: fp.green,
+    textDecorationLine: 'underline',
+  },
 });

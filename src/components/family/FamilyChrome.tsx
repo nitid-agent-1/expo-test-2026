@@ -24,7 +24,11 @@ export function FamilyTopBar() {
           hitSlop={HIT_SLOP}
           onPress={() => router.dismissTo('/')}
           style={({ pressed }) => [styles.side, { width: L.topLabelSide }, pressed && styles.pressed]}>
-          <SymbolView name={{ ios: 'house.fill', android: 'home', web: 'home' }} size={L.homeIcon} tintColor={fp.green} />
+          <SymbolView
+            name={{ ios: 'house.fill', android: 'home', web: 'home' }}
+            size={L.homeIcon}
+            tintColor={fp.green}
+          />
           <Text style={[styles.label, { fontSize: L.topLabel }]}>{copy.familyPlanning.ui.home}</Text>
         </Pressable>
         <Text style={[styles.appTitle, { fontSize: L.appTitle }]} accessibilityRole="header" numberOfLines={1}>
@@ -41,8 +45,16 @@ export function FamilyTopBar() {
           <SymbolView
             name={
               soundOn
-                ? { ios: 'speaker.wave.2.fill', android: 'volume_up', web: 'volume_up' }
-                : { ios: 'speaker.slash.fill', android: 'volume_off', web: 'volume_off' }
+                ? {
+                    ios: 'speaker.wave.2.fill',
+                    android: 'volume_up',
+                    web: 'volume_up',
+                  }
+                : {
+                    ios: 'speaker.slash.fill',
+                    android: 'volume_off',
+                    web: 'volume_off',
+                  }
             }
             size={L.soundIcon}
             tintColor={fp.green}
@@ -58,7 +70,9 @@ export function FamilyTopBar() {
 }
 
 // Fixed bar heights for the waveform (a decorative pattern, not real audio levels).
-const WAVE = [6, 10, 7, 14, 9, 16, 11, 8, 15, 12, 6, 13, 17, 9, 12, 7, 15, 10, 14, 8, 11, 16, 9, 13, 7, 12, 15, 8, 10, 6];
+const WAVE = [
+  6, 10, 7, 14, 9, 16, 11, 8, 15, 12, 6, 13, 17, 9, 12, 7, 15, 10, 14, 8, 11, 16, 9, 13, 7, 12, 15, 8, 10, 6,
+];
 
 /** Waveform that fills in green, with a knob, as the screen is narrated. */
 function Waveform() {
@@ -87,7 +101,13 @@ function Waveform() {
       <View
         style={[
           styles.knob,
-          { left: `${progress * 100}%`, width: L.knob, height: L.knob, marginLeft: -L.knob / 2, borderRadius: L.knob / 2 },
+          {
+            left: `${progress * 100}%`,
+            width: L.knob,
+            height: L.knob,
+            marginLeft: -L.knob / 2,
+            borderRadius: L.knob / 2,
+          },
         ]}
       />
     </View>
@@ -116,7 +136,11 @@ export function FamilySubBar({ onBack, showHelp = true, empty = false }: SubBarP
         hitSlop={HIT_SLOP}
         onPress={onBack ?? (() => router.back())}
         style={({ pressed }) => [styles.side, { width: L.subSide }, pressed && styles.pressed]}>
-        <SymbolView name={{ ios: 'arrow.left', android: 'arrow_back', web: 'arrow_back' }} size={L.backIcon} tintColor={fp.green} />
+        <SymbolView
+          name={{ ios: 'arrow.left', android: 'arrow_back', web: 'arrow_back' }}
+          size={L.backIcon}
+          tintColor={fp.green}
+        />
         <Text style={[styles.label, { fontSize: L.subLabel }]}>{copy.familyPlanning.ui.back}</Text>
       </Pressable>
 
@@ -128,7 +152,11 @@ export function FamilySubBar({ onBack, showHelp = true, empty = false }: SubBarP
           onPress={running ? stopScreen : restart}
           style={({ pressed }) => [
             styles.stopButton,
-            { width: L.stopButton, height: L.stopButton, borderRadius: L.stopButton / 2 },
+            {
+              width: L.stopButton,
+              height: L.stopButton,
+              borderRadius: L.stopButton / 2,
+            },
             pressed && styles.pressed,
           ]}>
           <SymbolView
@@ -151,7 +179,11 @@ export function FamilySubBar({ onBack, showHelp = true, empty = false }: SubBarP
           onPress={() => router.push('/family-planning-help')}
           style={({ pressed }) => [styles.side, styles.right, { width: L.subSide }, pressed && styles.pressed]}>
           <SymbolView
-            name={{ ios: 'questionmark.circle.fill', android: 'help', web: 'help' }}
+            name={{
+              ios: 'questionmark.circle.fill',
+              android: 'help',
+              web: 'help',
+            }}
             size={L.helpIcon}
             tintColor={fp.green}
           />
@@ -171,9 +203,24 @@ const styles = StyleSheet.create({
   side: { minHeight: 44, flexDirection: 'row', alignItems: 'center', gap: 6 },
   right: { justifyContent: 'flex-end' },
   label: { fontFamily: fp.font.bold, color: fp.green },
-  appTitle: { flex: 1, textAlign: 'center', fontFamily: fp.font.bold, color: fp.green },
-  subBar: { flexDirection: 'row', alignItems: 'center', backgroundColor: fp.barGrey },
-  player: { flex: 1, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6 },
+  appTitle: {
+    flex: 1,
+    textAlign: 'center',
+    fontFamily: fp.font.bold,
+    color: fp.green,
+  },
+  subBar: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: fp.barGrey,
+  },
+  player: {
+    flex: 1,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 6,
+  },
   stopButton: {
     borderWidth: 2,
     borderColor: fp.green,
@@ -181,6 +228,10 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  wave: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  wave: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+  },
   knob: { position: 'absolute', backgroundColor: fp.green },
 });
