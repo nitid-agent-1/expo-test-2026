@@ -1,0 +1,548 @@
+{
+  "start.title": {
+    "source": "23d947e5",
+    "text": "Tinim’ pɔi ka ti naanyi gbaai...",
+    "draft": true,
+    "by": "khaya"
+  },
+  "start.selectLanguage": {
+    "source": "2d8f9954",
+    "text": "Piimiya zilima.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "start.begin": {
+    "source": "09b538d1",
+    "text": "Tummi.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.question": {
+    "source": "5c1a8f02",
+    "text": "BƆ SAHA N SIMDI NI BƐ CHIHI BIA CHIHIRO-CHIHIRO?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.answers.yearOrMore": {
+    "source": "d389ef43",
+    "text": "Yuunila bee yuma din pahi yuuni puuni.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.answers.yearOrLess": {
+    "source": "e4843230",
+    "text": "Yuunila bee yuunila yim.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.answers.never": {
+    "source": "6300ef80",
+    "text": "Naɣila nyɛvili.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.answers.notSure": {
+    "source": "dca5fa43",
+    "text": "Pa ni ashiloni biɛhigu.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.tapHint": {
+    "source": "5b303026",
+    "text": "Tɔb’ labisi ni o wum di shɛli maa lahi karindimi pam.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.effectiveness.question": {
+    "source": "366e42aa",
+    "text": "Di simdi ka a ni soli doli n-chɛ ka puli niŋ viɛnyɛliŋga?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.effectiveness.answers.veryImportant": {
+    "source": "a280694e",
+    "text": "Talahi n-nyɛ li.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.effectiveness.answers.somewhatImportant": {
+    "source": "7aa1b843",
+    "text": "Talahi n-nyɛ shɛli.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.effectiveness.answers.notImportant": {
+    "source": "3e5286f8",
+    "text": "Ka bukaata.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.intro.title": {
+    "source": "c71cabe0",
+    "text": "Pumpɔŋɔ ti bɔri ni ti bɔh’ a bɔhigu biɛla...",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.intro.body": {
+    "source": "e0ab6b5e",
+    "text": "Yaɣili ŋɔ n-yɛn sɔŋ ka a baŋ din be a yili pulaani soli zuɣu. Din yɛla yi niŋ a, a ni tooi baŋ di viɛnyɛliŋga din be a sani.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.intro.soundQuestion": {
+    "source": "236ff599",
+    "text": "A ni bɔri bɔhisi vɔɣu ka labisi?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.intro.soundOff": {
+    "source": "4adcbeb2",
+    "text": "Aai, vurimi.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.intro.soundOn": {
+    "source": "97a4aa6a",
+    "text": "To, vuri n-kul bala.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.intro.time": {
+    "source": "76d5d6af",
+    "text": "Dimbɔŋɔ ni di pɔri n-gari mita anu.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q3": {
+    "source": "e7611a6f",
+    "text": "A baɣa ni a ni zaŋdi a soli waawaayili shee? (Ŋmahinli dabisili kam, goli biɛɣu kam, yuma anu kam)",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q4": {
+    "source": "ca7fd4bc",
+    "text": "So’shɛli kam zaŋ nyɛbili n-nyɛlindi nyɛ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q5": {
+    "source": "7774cd70",
+    "text": "Soli wula n-lee bɔhim a dabisili kam zaŋ chaŋ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q6": {
+    "source": "845c657f",
+    "text": "Wula ka a lee zaŋ sɔŋdi chira ayɔbu bee chira ata kam zaŋ chaŋ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q7": {
+    "source": "0db60d18",
+    "text": "Wula ka a lee zaŋ sɔŋ yuuni kam bee hali n-lee bɔhiri waawaayili?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q8": {
+    "source": "54f787ce",
+    "text": "Wula ka a niŋdi dɔɣim soya zaŋ kpalim wuhibu?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q9": {
+    "source": "a03cc3f3",
+    "text": "Soli maa baɣa ni a nyɛla wula? (Ŋamli noli ni, pumpɔrinchiya)",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q10": {
+    "source": "4f5fb87a",
+    "text": "Wula ka a lee zaŋ sɔŋ sɔŋbu n-lee bɔhindi a?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q11": {
+    "source": "5be0230c",
+    "text": "Wula ka a lee zaŋ sɔŋ sɔŋbu zuɣu?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q12": {
+    "source": "2a81f21f",
+    "text": "So’ shɛli din be a pul’ ni la wula?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q13": {
+    "source": "ffd6567f",
+    "text": "So’ shɛli din lɔ a bɔɣu ŋɔ ni ŋɔ lee nyɛla wula?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q14": {
+    "source": "24adedae",
+    "text": "So’ ŋmabu bee so ŋari a noya ni nyɛ shɛm wula?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q15": {
+    "source": "14d4e341",
+    "text": "Bɔ ka a lee zahim ʒim bee n-ʒim ka a lee bɔhira?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q16": {
+    "source": "b92e10e1",
+    "text": "Wula ka a lee zahim ʒim je?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q17": {
+    "source": "f50c5420",
+    "text": "Bɔ ka a lee niŋdi ʒim biɛrim yɛla pahi?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q18": {
+    "source": "b6012081",
+    "text": "Bɔ ka a niŋdi din niŋgbuŋ naara?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q19": {
+    "source": "e6b5ce93",
+    "text": "Niŋgbun duɣili fiɛɣu ka a lee bɔhira?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q20": {
+    "source": "d28901e9",
+    "text": "Wula ka a lee zahim ʒiɛm’ biɛri ŋɔ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q21": {
+    "source": "62cb0b98",
+    "text": "Wula ka a lee zahim ʒim je?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q22": {
+    "source": "95beaf03",
+    "text": "Dim suɣulo, piim’ a ni zali soya shɛŋa din pun gari gbunni ŋɔ.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q22Subtitle": {
+    "source": "2d9bb5d5",
+    "text": "Baŋmi a ni zaŋ so shɛŋa gam saha shɛli mini baŋsim ni nyɛ shɛm zaŋ chaŋ di polo.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q23": {
+    "source": "f57695ed",
+    "text": "Bɔ ka a lee zaŋ ninsal’ puuni kondom?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q24": {
+    "source": "25360364",
+    "text": "Bɔ ka a lee zaŋ ŋ-ŋmaai condom?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q25": {
+    "source": "ee04ad89",
+    "text": "Wula ka a lee zahim tulaale zim maa?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q26": {
+    "source": "ae65a90f",
+    "text": "Wula ka a lee zaŋ baŋdi maa?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q27": {
+    "source": "a5b20020",
+    "text": "Wula ka a lee zaŋ ŋ-ŋmɛlim tulaale zim maa?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q28": {
+    "source": "45cbcab2",
+    "text": "Wula ka a lee zaŋ baŋdi zaŋ kpaliŋga ni?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q29": {
+    "source": "9bca0c7a",
+    "text": "Wula ka a lee zahim piribu shili?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q30": {
+    "source": "f9349fbd",
+    "text": "Dimbɔŋɔnim’ maa shɛb’ nyɛla din gbinni nyɛ a? (Kpahimmi din kpalim zaa)",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q31": {
+    "source": "9c1a9ee9",
+    "text": "Yi na ʒi n-nya ka dimbɔŋɔnim’ naanyi paai? (Kpahimmi din kpalim zaa)",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.careALot": {
+    "source": "0a3db04b",
+    "text": "N suhuri maa galisi pam.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.careALittle": {
+    "source": "8b6c2865",
+    "text": "N kpalimdila biɛlabiɛla.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.dontCare": {
+    "source": "39f81be0",
+    "text": "N je ma.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.loveIt": {
+    "source": "f77124c3",
+    "text": "Yumi li.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.fineEitherWay": {
+    "source": "f389d8eb",
+    "text": "So’ shɛli din viɛla.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.bothersMe": {
+    "source": "d797e8f9",
+    "text": "Biɛlabiɛla n-nyɛ ma.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.dontWantIt": {
+    "source": "7d0fb6da",
+    "text": "Di bɔri li.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.likedIt": {
+    "source": "20cdd216",
+    "text": "Bɛ ni yu li pam.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.itWasOk": {
+    "source": "d715d7c0",
+    "text": "Di miimi.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.didntLikeIt": {
+    "source": "6fa604b8",
+    "text": "Di bi bɔri li.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.internalCondom": {
+    "source": "2ddf3be4",
+    "text": "puuni kootulim.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.maleCondom": {
+    "source": "49be8b95",
+    "text": "Do’ jilima.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.pill": {
+    "source": "92d2eb2a",
+    "text": "Piɛlaa maa.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.injection": {
+    "source": "b5a7b496",
+    "text": "Zabiliga.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.implant": {
+    "source": "2b6b77ab",
+    "text": "Ŋariŋ maa zaashee.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.iud": {
+    "source": "6f501974",
+    "text": "Ɛhud.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.sterilization": {
+    "source": "8deb8827",
+    "text": "Bɛ ni ŋmahim shɛm la.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.never": {
+    "source": "7235955b",
+    "text": "N na ʒi n-zaŋ sɔŋ.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.conditions.bloodClots": {
+    "source": "5a9656bf",
+    "text": "Ʒim chihi.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.conditions.highBloodPressure": {
+    "source": "dccf72d9",
+    "text": "ʒim muɣisigu din du pam.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.conditions.over35": {
+    "source": "781feeb7",
+    "text": "Ʒiɛmani din paai yuun’ 35 zuɣu.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.conditions.smoker": {
+    "source": "119096d2",
+    "text": "Shigaari nyuriba.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.conditions.migraines": {
+    "source": "e18c7146",
+    "text": "Miriyanima.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.conditions.none": {
+    "source": "161f67ca",
+    "text": "Dimbɔŋɔnim' ni so shɛlɔrigu bi mali chaŋ.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.migraineSigns.brightLights": {
+    "source": "6d989177",
+    "text": "Neesim din ne pam a nina ni.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.migraineSigns.spots": {
+    "source": "c6cb4f59",
+    "text": "Ʒiɛmi a ʒii puuni.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.migraineSigns.numbness": {
+    "source": "0142848e",
+    "text": "Kahigibu bee ʒiɛmbu.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.migraineSigns.speaking": {
+    "source": "30579784",
+    "text": "Muɣisigu yɛtɔɣa n-nyɛ yɛtɔɣa.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.migraineSigns.weakness": {
+    "source": "f3e0689e",
+    "text": "Chɔɣima.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.migraineSigns.none": {
+    "source": "161f67ca",
+    "text": "Dimbɔŋɔnim' ni so shɛlɔrigu bi mali chaŋ.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.title": {
+    "source": "4a2c30b7",
+    "text": "A dɔɣiripaɣ’ kpalibu yɛla.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.intro": {
+    "source": "d4a6c10b",
+    "text": "A ni daa pirigi yɛtɔɣa shɛli ti maa jia ŋɔ m-bɔŋɔ.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.youSaid": {
+    "source": "787cf845",
+    "text": "A ni yɛli shɛm ŋɔ.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.groups.pregnancy": {
+    "source": "fc18e3ce",
+    "text": "PAƔIPULI.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.groups.frequency": {
+    "source": "c77351a9",
+    "text": "A ni zaŋ li bushɛm waawaayili.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.groups.howUsed": {
+    "source": "c7ee9e10",
+    "text": "Soli maa ni mali shɛm.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.groups.changes": {
+    "source": "bbd4b6a8",
+    "text": "Talahi n-su.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.groups.pastMethods": {
+    "source": "d66168cf",
+    "text": "A ni zali soya shɛŋa.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.groups.providerConcerns": {
+    "source": "c7683f33",
+    "text": "Tambari' biɛhigu yɛla.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.startOver": {
+    "source": "09d37c7e",
+    "text": "Pilimiya zuɣu.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.mainMenu": {
+    "source": "0d868c79",
+    "text": "Zaŋ chaŋ dihili polo.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.help.body": {
+    "source": "5ca849b1",
+    "text": "Piim’ a gabiga. Tɔb’a ziliŋkom ni o lan wum li kariŋ pam. A yi biɛni, nyin’ zaŋmiya li nyo buɣim.",
+    "draft": true,
+    "by": "khaya"
+  }
+}

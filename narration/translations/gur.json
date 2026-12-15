@@ -1,0 +1,548 @@
+{
+  "start.title": {
+    "source": "23d947e5",
+    "text": "Tu pɔsɛ pɔsɛ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "start.selectLanguage": {
+    "source": "2d8f9954",
+    "text": "Loe yetɔgum",
+    "draft": true,
+    "by": "khaya"
+  },
+  "start.begin": {
+    "source": "09b538d1",
+    "text": "pɔsɛ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.question": {
+    "source": "5c1a8f02",
+    "text": "Ŋwani ma'a ti fum ti'isɛ ti fum wan bɔta ti fu nyɛ puurɛ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.answers.yearOrMore": {
+    "source": "d389ef43",
+    "text": "Yuunɛ bii yuunɛ puan.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.answers.yearOrLess": {
+    "source": "e4843230",
+    "text": "Yuunɛ puan bii yuumpinuu puan.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.answers.never": {
+    "source": "6300ef80",
+    "text": "se'em ka boi n bala.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.answers.notSure": {
+    "source": "dca5fa43",
+    "text": "Dagi sira sakerɛ.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.tapHint": {
+    "source": "5b303026",
+    "text": "Tap lebesego la le wum ti lebesego la le kãalɛ voole.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.effectiveness.question": {
+    "source": "366e42aa",
+    "text": "La de la bem tuunɛ ti fu sɔ̃sega la basɛ ti puurɛ basɛ ti puurɛ basɛ suŋa suŋa?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.effectiveness.answers.veryImportant": {
+    "source": "a280694e",
+    "text": "La de la nimmɔ'ɔrɛ paa.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.effectiveness.answers.somewhatImportant": {
+    "source": "7aa1b843",
+    "text": "Sɛla n de nimmu'urɛ.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.effectiveness.answers.notImportant": {
+    "source": "3e5286f8",
+    "text": "Dagi nimmu'urɛ.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.intro.title": {
+    "source": "c71cabe0",
+    "text": "Nananewa tu wan bɔta ti tu soke fu sokere duma fii...",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.intro.body": {
+    "source": "e0ab6b5e",
+    "text": "Yeledina wa wan suŋɛ fum ti fu baŋɛ sɛla nimmu'urɛ bɔ'ɔra fu yire tuuma puan. Fu san tĩ’is sla n de sla bɔ’ɔra fu, fu wan ta’am ny sla n nari fu.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.intro.soundQuestion": {
+    "source": "236ff599",
+    "text": "Fu wan bɔta sokere la gee lebese kɔ'ɔm kaalɛ voole?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.intro.soundOff": {
+    "source": "4adcbeb2",
+    "text": "Aayi, aayi",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.intro.soundOn": {
+    "source": "97a4aa6a",
+    "text": "ɛɛ, voole",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.intro.time": {
+    "source": "76d5d6af",
+    "text": "Dina wam paɛ mita anuu.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q3": {
+    "source": "e7611a6f",
+    "text": "La pakɛ fu mɛ la fum n dikɛ fu se'em ta'am tum fu sore se'em? Ŋmareba woo n ŋmaresi woo, yuuma anuu woo",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q4": {
+    "source": "ca7fd4bc",
+    "text": "La ani fu ŋwani la fu san pugum nyɛta nyɛta se'em saŋa woo?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q5": {
+    "source": "7774cd70",
+    "text": "La ani fu la ŋwani la fum n dikɛ sɔ̃sega bɔ'ɔra fumiŋa dabeserɛ woo?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q6": {
+    "source": "845c657f",
+    "text": "La ani fu ŋwani la fu san dikɛ sɔ̃sega ŋmaresi sitã woo?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q7": {
+    "source": "0db60d18",
+    "text": "La ani fum la ŋwani la fu san dikɛ solemitiŋa yuunɛ woo bii saŋa fii wa?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q8": {
+    "source": "54f787ce",
+    "text": "La ani fu la ŋwani la fu san dikɛ bagaŋɛ dɔgum matɔka la.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q9": {
+    "source": "a03cc3f3",
+    "text": "La pakɛ fu la ŋwani la ba tuni se'em la? La de la na'asegɔ puan",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q10": {
+    "source": "4f5fb87a",
+    "text": "La ani fu ŋwani la fu san dikɛ sɔ̃sega bɔ fu nuurɛ la?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q11": {
+    "source": "5be0230c",
+    "text": "La ani fu ŋwani la fu san dikɛ sɔ̃sega taaba?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q12": {
+    "source": "2a81f21f",
+    "text": "La ani fum la ŋwani la ma'a ti fu dikɛ sɔ̃sega bɔ fu puurɛ la puan?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q13": {
+    "source": "ffd6567f",
+    "text": "La ani fu ŋwani la fu san dikɛ sɔ̃sega bɔ fu nu'o la leŋum?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q14": {
+    "source": "24adedae",
+    "text": "La ani fum la ŋwani la ŋmaaŋa bii lagefɔ n gu fu lɔgerɔ la?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q15": {
+    "source": "14d4e341",
+    "text": "La ani fum la ŋwani la yelese'ere n ka iŋɛ bii yele ziim la.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q16": {
+    "source": "b92e10e1",
+    "text": "La ani fum la ŋwani la fu ka yese fu ziim la?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q17": {
+    "source": "f50c5420",
+    "text": "La ani fum la ŋwani la yelesum ti ba tita'am ti basɛ ti la dɛna yelekirega bɔ'ɔra fu?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q18": {
+    "source": "b6012081",
+    "text": "La ani fu ŋwani la tibesum la nyɛkɛ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q19": {
+    "source": "e6b5ce93",
+    "text": "La ani fum la ŋwani la gila fii wa?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q20": {
+    "source": "d28901e9",
+    "text": "La ani fum la ŋwani la yele fii wa la wuŋerɛ puan?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q21": {
+    "source": "62cb0b98",
+    "text": "La ani fu ŋwani la yele fii wa la yele?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q22": {
+    "source": "95beaf03",
+    "text": "Zaam zaam loe sɔ̃sega la za'a ti fu dikɛ tuna tiŋa la puan.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q22Subtitle": {
+    "source": "2d9bb5d5",
+    "text": "La de la suŋerɛ ti fu baŋɛ sɛla ti fu dikɛ iŋɛ saŋa n tole la fu ani se'em ba la.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q23": {
+    "source": "f57695ed",
+    "text": "La ani fum la ŋwani la eŋa n tari 'condom' puan la?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q24": {
+    "source": "25360364",
+    "text": "La ani fum la ŋwani la eŋa n tari 'condom' la?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q25": {
+    "source": "ee04ad89",
+    "text": "La ani fu ŋwani la fu nyɛ pãnia la?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q26": {
+    "source": "ae65a90f",
+    "text": "La ani fum la ŋwani la fu iŋa la?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q27": {
+    "source": "a5b20020",
+    "text": "La ani fu ŋwani la fu iŋa la imma'asum la?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q28": {
+    "source": "45cbcab2",
+    "text": "La ani fum la ŋwani la fu iŋa la?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q29": {
+    "source": "9bca0c7a",
+    "text": "La ani fum la ŋwani la yelese'ere n sagum la?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q30": {
+    "source": "f9349fbd",
+    "text": "Sɛla ayima n boi n bala la de la fu dinɛ? (bisɛ sɛla za'a n boi",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q31": {
+    "source": "9c1a9ee9",
+    "text": "Fum tabelɛ nyɛ sɛla n wan iŋɛ dee nyaa nyɛ Minaia? (bisɛ sɛla za'a n boi",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.careALot": {
+    "source": "0a3db04b",
+    "text": "Mam ba'am bɔta mɛ zo'e zo'e.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.careALittle": {
+    "source": "8b6c2865",
+    "text": "Mam kɔ'ɔm bɔta la fii.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.dontCare": {
+    "source": "39f81be0",
+    "text": "La ka pakɛ mam.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.loveIt": {
+    "source": "f77124c3",
+    "text": "nɔŋɛ e",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.fineEitherWay": {
+    "source": "f389d8eb",
+    "text": "La ani suŋa bɔ'ɔra fumiŋa.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.bothersMe": {
+    "source": "d797e8f9",
+    "text": "Mam za'a de la fii wa.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.dontWantIt": {
+    "source": "7d0fb6da",
+    "text": "Da boti e.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.likedIt": {
+    "source": "20cdd216",
+    "text": "Nɔŋɛ e.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.itWasOk": {
+    "source": "d715d7c0",
+    "text": "La deni la ma'a",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.didntLikeIt": {
+    "source": "6fa604b8",
+    "text": "ka boti e.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.internalCondom": {
+    "source": "2ddf3be4",
+    "text": "' Pumpurugɔ wa'am na",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.maleCondom": {
+    "source": "49be8b95",
+    "text": "Budaa/budaa/budaa/budaasi/budaasi/budaasi/budaasi/budaasi/budaasi/budaasi/budaasi",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.pill": {
+    "source": "92d2eb2a",
+    "text": "Kusebego la",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.injection": {
+    "source": "b5a7b496",
+    "text": "Puti'irɛ la",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.implant": {
+    "source": "2b6b77ab",
+    "text": "Kusebego la",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.iud": {
+    "source": "6f501974",
+    "text": "Ŋmɛregɛ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.sterilization": {
+    "source": "8deb8827",
+    "text": "'Sugeri/ga'aregɔ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.never": {
+    "source": "7235955b",
+    "text": "Mam kelum ka dikɛ sɔɔleŋa.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.conditions.bloodClots": {
+    "source": "5a9656bf",
+    "text": "Zeem dɔɔrɔ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.conditions.highBloodPressure": {
+    "source": "dccf72d9",
+    "text": "Zeem daaŋɔ zo'e zo'e.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.conditions.over35": {
+    "source": "781feeb7",
+    "text": "La gaŋɛ yuuma tusa atã.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.conditions.smoker": {
+    "source": "119096d2",
+    "text": "Tabeyuureba",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.conditions.migraines": {
+    "source": "e18c7146",
+    "text": "Migrains",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.conditions.none": {
+    "source": "161f67ca",
+    "text": "Ina se'em ka boi n bala.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.migraineSigns.brightLights": {
+    "source": "6d989177",
+    "text": "Bugum tibesum n boi fu nini puan.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.migraineSigns.spots": {
+    "source": "c6cb4f59",
+    "text": "Fu boti fu puti'irɛ la puan.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.migraineSigns.numbness": {
+    "source": "0142848e",
+    "text": "Numberɛ bii tu'usegɔ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.migraineSigns.speaking": {
+    "source": "30579784",
+    "text": "Daaŋɔ n tɔgeri.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.migraineSigns.weakness": {
+    "source": "f3e0689e",
+    "text": "Fu san ka tara nyɛlum.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.migraineSigns.none": {
+    "source": "161f67ca",
+    "text": "Ina se'em ka boi n bala.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.title": {
+    "source": "4a2c30b7",
+    "text": "Fu yire duma yelesum yelesum nyɛlum.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.intro": {
+    "source": "d4a6c10b",
+    "text": "Lasebaarɛ la ti fu dikɛ pa'alɛ tumam la tiŋa n ŋwana.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.youSaid": {
+    "source": "787cf845",
+    "text": "Fu yeti",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.groups.pregnancy": {
+    "source": "fc18e3ce",
+    "text": "puurɛ tibegɛ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.groups.frequency": {
+    "source": "c77351a9",
+    "text": "Fu ni dikɛ ka laŋɛ saŋa se'em.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.groups.howUsed": {
+    "source": "c7ee9e10",
+    "text": "Ba ni dikɛ sore la ba'asɛ se'em.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.groups.changes": {
+    "source": "bbd4b6a8",
+    "text": "teeseŋo",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.groups.pastMethods": {
+    "source": "d66168cf",
+    "text": "Ŋwani ma'a ti fu dikɛ tuna.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.groups.providerConcerns": {
+    "source": "c7683f33",
+    "text": "Sɛba n bo'ori sɔsega la sɔke mɛ.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.startOver": {
+    "source": "09d37c7e",
+    "text": "Kɔ'ɔm pɔsɛ bala.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.mainMenu": {
+    "source": "0d868c79",
+    "text": "Lebe zamesegɔ deon la puan.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.help.body": {
+    "source": "5ca849b1",
+    "text": "Loe lebesego la n ani suŋa la. Tap lebesego ti fu le wum la lebe kaalɛ voole. Fu san maasum ba'asɛ, nyɔkɛ nɛnɔ.",
+    "draft": true,
+    "by": "khaya"
+  }
+}

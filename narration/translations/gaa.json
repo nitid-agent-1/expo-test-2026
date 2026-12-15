@@ -1,1 +1,548 @@
-{}
+{
+  "start.title": {
+    "source": "23d947e5",
+    "text": "Dani wɔje shishi...",
+    "draft": true,
+    "by": "khaya"
+  },
+  "start.selectLanguage": {
+    "source": "2d8f9954",
+    "text": "Halamɔ Wiemɔ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "start.begin": {
+    "source": "09b538d1",
+    "text": "Ekoŋŋ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.question": {
+    "source": "5c1a8f02",
+    "text": "Mɛɛ be osusuɔ akɛ obaasumɔ ni eŋɔ hɔ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.answers.yearOrMore": {
+    "source": "d389ef43",
+    "text": "Yɛ afi loo nɔ ni fe nakai mli",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.answers.yearOrLess": {
+    "source": "e4843230",
+    "text": "Yɛ afi kome loo nɔ ni shɛɛɛ nakai mli",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.answers.never": {
+    "source": "6300ef80",
+    "text": "Daabi",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.answers.notSure": {
+    "source": "dca5fa43",
+    "text": "Kwɛmɔ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.tapHint": {
+    "source": "5b303026",
+    "text": "Hetoo ni akɛhaa koni anu hetoo lɛ toi ekoŋŋ.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.effectiveness.question": {
+    "source": "366e42aa",
+    "text": "Te onaa lɛ tɛɛ akɛ gbɛ ni onyiɛɔ nɔ lɛ tsuɔ nii jogbaŋŋ kɛtsiɔ hɔŋɔɔ naa?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.effectiveness.answers.veryImportant": {
+    "source": "a280694e",
+    "text": "Ehe miihia waa",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.effectiveness.answers.somewhatImportant": {
+    "source": "7aa1b843",
+    "text": "Nɔ ko ni he hiaa waa",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.effectiveness.answers.notImportant": {
+    "source": "3e5286f8",
+    "text": "Ehe ehiaaa",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.intro.title": {
+    "source": "c71cabe0",
+    "text": "Agbɛnɛ wɔbaasumɔ ni wɔbi bo saji fioo komɛi...",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.intro.body": {
+    "source": "e0ab6b5e",
+    "text": "Nɛkɛ fã nɛɛ baaye ebua bo ni ole nɔ ni he hiaa bo yɛ oweku he gbɛjianɔtoo lɛ he. Kɛji osusu nɔ ni he hiaa bo lɛ he lɛ, obaanyɛ ona nɔ ni sa bo.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.intro.soundQuestion": {
+    "source": "236ff599",
+    "text": "Ani obaasumɔ sanebimɔi lɛ kɛ hetooi lɛ diɛŋtsɛ akanemɔ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.intro.soundOff": {
+    "source": "4adcbeb2",
+    "text": "Daabi, Gbee Off",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.intro.soundOn": {
+    "source": "97a4aa6a",
+    "text": "Hɛɛ, Gbee yɛ Nɔ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.intro.time": {
+    "source": "76d5d6af",
+    "text": "Enɛ baahe nɔ ni shɛɛɛ minitii enumɔ.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q3": {
+    "source": "e7611a6f",
+    "text": "Ani osusuɔ gbɛ ni otsɔ nɔ lɛ he shii abɔ lɛ? (nɔkwɛmɔnɔ daa gbi, nyɔŋ fɛɛ nyɔŋ nɔ, daa afii enumɔ)",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q4": {
+    "source": "ca7fd4bc",
+    "text": "Te onaa gbɛ ni oootsɔ nɔ okɛ ohe awo bɔlɛnamɔ mli lɛ tɛɛ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q5": {
+    "source": "7774cd70",
+    "text": "Te onaa gbɛ ni atsɔɔ nɔ atsuɔ nii daa gbi lɛ tɛɛ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q6": {
+    "source": "845c657f",
+    "text": "Te onaa gbɛ ni oootsɔ nɔ okɛ nyɔji 1 loo etɛ atsu nii oha tɛŋŋ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q7": {
+    "source": "0db60d18",
+    "text": "Te onaa gbɛ ni atsɔɔ nɔ atsuɔ nii daa afi loo bei pii po lɛ tɛɛ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q8": {
+    "source": "54f787ce",
+    "text": "Te onuɔ he akɛ okɛ gbɛi ni atsɔɔ nɔ akwɛɔ fɔmɔ nɔ daa lɛ tsuɔ nii ohaa tɛŋŋ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q9": {
+    "source": "a03cc3f3",
+    "text": "Enyiɛ ahɔɔ gbɛ ni atsɔɔ nɔ atsuɔ nii lɛ? (nɔkwɛmɔnɔ kɛtsɔ naabu nɔ, yɛ fɔmɔ kotoku mli, tsofa ni akɛwoɔ mɔ mli)",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q10": {
+    "source": "4f5fb87a",
+    "text": "Te onaa gbɛ ni atsɔɔ nɔ akɛ naabu wieɔ lɛ tɛɛ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q11": {
+    "source": "5be0230c",
+    "text": "Te onaa gbɛ ko ni atsɔɔ nɔ akɛwoɔ mɔ mli lɛ tɛɛ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q12": {
+    "source": "2a81f21f",
+    "text": "Te onuɔ he oha tɛŋŋ kɛji ona gbɛ ko ni akɛwo ofufɔ mli?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q13": {
+    "source": "ffd6567f",
+    "text": "Te onaa gbɛ ni atsɔɔ nɔ akɛwoɔ onine shishi lɛ tɛɛ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q14": {
+    "source": "24adedae",
+    "text": "Te onaa gbɛ ko ni oootsɔ nɔ oofo loo otsu otɛlifoŋ lɛ he nii oha tɛŋŋ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q15": {
+    "source": "14d4e341",
+    "text": "Te onuɔ he oha tɛŋŋ yɛ la ni jeɔ ŋma loo lá ni hoɔ yɛ gbɛ ni ejaaa nɔ lɛ he?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q16": {
+    "source": "b92e10e1",
+    "text": "Te onuɔ he oha tɛŋŋ yɛ la ni anáaa lɛ he?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q17": {
+    "source": "f50c5420",
+    "text": "Te onuɔ he oha tɛŋŋ yɛ la ni fa fe nine ni haa mɔ tsui nyɔɔ emli loo piŋmɔ ni naa wa fe tsutsu lɛ he?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q18": {
+    "source": "b6012081",
+    "text": "Te onuɔ he oha tɛŋŋ yɛ mlɛbo hela he?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q19": {
+    "source": "e6b5ce93",
+    "text": "Te onuɔ he ohaa tɛŋŋ yɛ mɛi ni wieɔ shiɔ nii lɛ ateŋ mɛi fioo ko pɛ he?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q20": {
+    "source": "d28901e9",
+    "text": "Te onuɔ he oha tɛŋŋ yɛ piŋmɔ ni baa shi lɛ he?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q21": {
+    "source": "62cb0b98",
+    "text": "Te onuɔ la ni naa wa fioo lɛ he ohaa tɛŋŋ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q22": {
+    "source": "95beaf03",
+    "text": "Ofainɛ halamɔ gbɛi fɛɛ ni okɛtsu nii yɛ be ni eho lɛ mli.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q22Subtitle": {
+    "source": "2d9bb5d5",
+    "text": "Ehi jogbaŋŋ akɛ aaale gbɛi ni otsɔ nɔ otsu nii yɛ be ni eho lɛ mli, kɛ bɔ ni onuɔ he ohaa.",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q23": {
+    "source": "f57695ed",
+    "text": "Te onaa mligbɛ kudăa ni akɛtsuɔ nii tɛɛ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q24": {
+    "source": "25360364",
+    "text": "Te onaa nuu ni okɛtsuɔ nii lɛ tɛɛ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q25": {
+    "source": "ee04ad89",
+    "text": "Te onu he oha tɛŋŋ kɛji onine shɛ nɔ ni akɛwoɔ mɔ mli lɛ nɔ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q26": {
+    "source": "ae65a90f",
+    "text": "Te onaa kane lɛ tɛɛ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q27": {
+    "source": "a5b20020",
+    "text": "Te onaa tsofa ni akɛwoɔ mɔ mli lɛ tɛɛ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q28": {
+    "source": "45cbcab2",
+    "text": "Te onaa nu tɛɛ yɛ nu ni naa wa ni akɛtsuɔ nii lɛ he?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q29": {
+    "source": "9bca0c7a",
+    "text": "Te onaa fɔmɔ nii tɛɛ?",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q30": {
+    "source": "f9349fbd",
+    "text": "Ani nɔ ni nyiɛ sɛɛ nɛɛ eko kɔɔ ohe? (Kwɛmɔ nibii fɛɛ ni kɔɔ he lɛ)",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.questions.q31": {
+    "source": "9c1a9ee9",
+    "text": "Ani ona nɔ ni nyiɛ sɛɛ nɛɛ eko dani onine shɛ nɔ ko nɔ? (Kwɛmɔ nibii fɛɛ ni kɔɔ he lɛ)",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.careALot": {
+    "source": "0a3db04b",
+    "text": "Misusuɔ nii ahe waa",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.careALittle": {
+    "source": "8b6c2865",
+    "text": "Misusuɔ mihe fioo",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.dontCare": {
+    "source": "39f81be0",
+    "text": "Misusuuu he",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.loveIt": {
+    "source": "f77124c3",
+    "text": "Suɔmɔ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.fineEitherWay": {
+    "source": "f389d8eb",
+    "text": "Gbɛ enyɔ lɛ fɛɛ hi",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.bothersMe": {
+    "source": "d797e8f9",
+    "text": "Mɛi enyɔ lɛ fɛɛ mi fioo",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.dontWantIt": {
+    "source": "7d0fb6da",
+    "text": "Kaasumɔ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.likedIt": {
+    "source": "20cdd216",
+    "text": "Tamɔ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.itWasOk": {
+    "source": "d715d7c0",
+    "text": "No ji ok",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.scale.didntLikeIt": {
+    "source": "6fa604b8",
+    "text": "Efeee nakai",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.internalCondom": {
+    "source": "2ddf3be4",
+    "text": "Mligbɛ Kondom",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.maleCondom": {
+    "source": "49be8b95",
+    "text": "Hii Kondom",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.pill": {
+    "source": "92d2eb2a",
+    "text": "Pill lɛ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.injection": {
+    "source": "b5a7b496",
+    "text": "Fã ni Akɛwoɔ Mli lɛ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.implant": {
+    "source": "2b6b77ab",
+    "text": "Kɔɔyɔŋ lɛlɛ lɛ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.iud": {
+    "source": "6f501974",
+    "text": "Kpɔ̃ɔ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.sterilization": {
+    "source": "8deb8827",
+    "text": "Hela",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.methods.never": {
+    "source": "7235955b",
+    "text": "Mikɛ gbɛ ko etsuuu nii pɛŋ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.conditions.bloodClots": {
+    "source": "5a9656bf",
+    "text": "La mli tsɔnei",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.conditions.highBloodPressure": {
+    "source": "dccf72d9",
+    "text": "La ni fa fe nine ni haa mɔ tsui tswaa kpalakpala",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.conditions.over35": {
+    "source": "781feeb7",
+    "text": "Beni eye afii 35",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.conditions.smoker": {
+    "source": "119096d2",
+    "text": "Smoker",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.conditions.migraines": {
+    "source": "e18c7146",
+    "text": "Mikrone",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.conditions.none": {
+    "source": "161f67ca",
+    "text": "Enɛɛmɛi ateŋ eko kwraa bɛ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.migraineSigns.brightLights": {
+    "source": "6d989177",
+    "text": "Kanei ni kpɛɔ yɛ ohiŋmɛii amli",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.migraineSigns.spots": {
+    "source": "c6cb4f59",
+    "text": "Nɔ ni yɔɔ onaa lɛ mli",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.migraineSigns.numbness": {
+    "source": "0142848e",
+    "text": "Nu loo ŋmɔlɔ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.migraineSigns.speaking": {
+    "source": "30579784",
+    "text": "Naagbai ni awieɔ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.migraineSigns.weakness": {
+    "source": "f3e0689e",
+    "text": "Bɔjɔmɔi",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.migraineSigns.none": {
+    "source": "161f67ca",
+    "text": "Enɛɛmɛi ateŋ eko kwraa bɛ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.title": {
+    "source": "4a2c30b7",
+    "text": "Oweku Gbɛjianɔtoo He Saji Amlitsɔɔmɔ",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.intro": {
+    "source": "d4a6c10b",
+    "text": "Naa saji ni okɛ wɔ gba lɛ he sane kuku",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.youSaid": {
+    "source": "787cf845",
+    "text": "Oý",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.groups.pregnancy": {
+    "source": "fc18e3ce",
+    "text": "Pregnancy Gbɛtsii nii",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.groups.frequency": {
+    "source": "c77351a9",
+    "text": "Shii abɔ ni Akɛtsuɔ Nii",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.groups.howUsed": {
+    "source": "c7ee9e10",
+    "text": "Bɔ ni Akɛ Gbɛjianɔtoo lɛ Tsuɔ Nii",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.groups.changes": {
+    "source": "bbd4b6a8",
+    "text": "Tsakemɔi",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.groups.pastMethods": {
+    "source": "d66168cf",
+    "text": "Gbɛi ni Okɛtsu Nii",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.groups.providerConcerns": {
+    "source": "c7683f33",
+    "text": "Mɔ ni kɛ nibii haa lɛ He Saji",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.startOver": {
+    "source": "09d37c7e",
+    "text": "Je shishi",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.summary.mainMenu": {
+    "source": "0d868c79",
+    "text": "Ku sɛɛ kɛya Menu wulu lɛ mli",
+    "draft": true,
+    "by": "khaya"
+  },
+  "familyPlanning.help.body": {
+    "source": "5ca849b1",
+    "text": "Halamɔ hetoo ni sa bo jogbaŋŋ. Hetoo ni akɛha akɛ anu lɛ toi ekoŋŋ. Kɛ ofee klalo lɛ, ŋmaa nɔ ni nyiɛ sɛɛ.",
+    "draft": true,
+    "by": "khaya"
+  }
+}
