@@ -379,14 +379,15 @@ export const CLIPS: Record<string, ClipTable> = {
     "familyPlanning.summary.mainMenu": { source: require('../../assets/narration/twi/familyPlanning.summary.mainMenu.0d868c79.mp3'), weight: 10 },
     "familyPlanning.help.body": { source: require('../../assets/narration/twi/familyPlanning.help.body.5ca849b1.mp3'), weight: 105 },
   },
-  "fat": {
-  },
   "ewe": {
+    "start.title": { source: require('../../assets/narration/ewe/start.title.23d947e5.mp3'), weight: 20 },
   },
   "dag": {
   },
-  "gaa": {
+  "dga": {
   },
-  "ada": {
+  "gur": {
+  },
+  "gaa": {
   },
 };

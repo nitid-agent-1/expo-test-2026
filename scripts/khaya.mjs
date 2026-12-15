@@ -58,10 +58,13 @@ async function call(path, body, accept) {
     });
     if (res.ok) return { res, credits: Number(res.headers.get('x-estimated-credit-cost') ?? 0) };
     const text = await res.text();
-    if (res.status === 429 && attempt < 6) {
+    if (res.status === 429 && attempt < 12) {
+      // Khaya also limits requests per hour (not in its docs); the wait it asks for is in
+      // retry_after_seconds, at the top level or under "detail".
       let retry = 30;
       try {
-        retry = JSON.parse(text).retry_after_seconds ?? retry;
+        const body = JSON.parse(text);
+        retry = body.retry_after_seconds ?? body.detail?.retry_after_seconds ?? retry;
       } catch {}
       console.warn(`rate limited; waiting ${retry}s`);
       await sleep(retry * 1000);
