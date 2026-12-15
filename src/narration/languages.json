@@ -3,9 +3,9 @@
   { "code": "es", "name": "Spanish (Español)", "placeholderVoice": "es-419" },
   { "code": "ko", "name": "Korean (한국어)", "placeholderVoice": "ko" },
   { "code": "twi", "name": "Twi" },
-  { "code": "fat", "name": "Fante" },
   { "code": "ewe", "name": "Ewe" },
   { "code": "dag", "name": "Dagbani" },
-  { "code": "gaa", "name": "Ga" },
-  { "code": "ada", "name": "Dangme" }
+  { "code": "dga", "name": "Daagare" },
+  { "code": "gur", "name": "Frafra" },
+  { "code": "gaa", "name": "Ga" }
 ]
